@@ -2,7 +2,7 @@
 
 | Repository | Now | Next |
 |---|---|---|
-| hmmly-media | screenplay detection merged | mix, qa, instruct, corpus; then hmmly-audio, document extraction |
+| hmmly-media | source classification (19cc566) allowed, PR pending | qa, instruct, corpus; then hmmly-audio, document extraction |
 | hmmly-ml | Tokenizer switch merged; audio loader (a7db2c8) allowed, PR pending | forward pass, sampling, CUDA, EnCodec decoder |
 | hmmly-security | [PR #2](https://github.com/biffjezos/hmmly-security/pull/2) open (HS256 removed) | owner merges and installs CI workflows |
 | fahrstuhlmusik | PR #22 merged (621d508) | import generation and training from hmmly-ml |
@@ -20,3 +20,4 @@
 - D-06: model configuration copy in hmmly-ml until scriptonait adopts it.
 - D-07: scriptonait keeps prep.rs until it adopts hmmly-text.
 - D-08: scriptonait keeps screenplay.rs until it adopts hmmly-text.
+- D-09: scriptonait keeps mix.rs until it adopts hmmly-text.
