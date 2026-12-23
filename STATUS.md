@@ -2,10 +2,10 @@
 
 | Repository | Now | Next |
 |---|---|---|
-| hmmly-media | screenplay detection (e5a4b48) allowed, PR pending | mix, qa, instruct, corpus; then hmmly-audio, document extraction |
+| hmmly-media | screenplay detection merged | mix, qa, instruct, corpus; then hmmly-audio, document extraction |
 | hmmly-ml | Tokenizer switch merged; audio loader (a7db2c8) allowed, PR pending | forward pass, sampling, CUDA, EnCodec decoder |
 | hmmly-security | [PR #2](https://github.com/biffjezos/hmmly-security/pull/2) open (HS256 removed) | owner merges and installs CI workflows |
-| fahrstuhlmusik | Dataset delete and training fixes (9730101) allowed, PR pending | import generation from hmmly-ml |
+| fahrstuhlmusik | PR #22 merged (621d508) | import generation and training from hmmly-ml |
 | scriptonait | License removal allowed (131d6b8), push pending | server token change; adopt libraries |
 | fsd-17 | Test token change requested | import from libraries |
 | bbn | No open request | - |
