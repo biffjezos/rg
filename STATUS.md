@@ -7,7 +7,7 @@
 
 | Repository | Now | Next |
 |---|---|---|
-| hmmly-media | WAV output allowed, PR pending | qa, instruct, corpus; then hmmly-audio, document extraction |
+| hmmly-media | training audio preparation merged (d9a0391); audio decoding next | qa, instruct, corpus; then hmmly-audio, document extraction |
 | hmmly-ml | forward pass merged; CPU generation allowed, PR pending; CUDA next | generation loop, CUDA Pascal inference, EnCodec decoder, training, CUDA training, encoder, capability report |
 | hmmly-security | PR #2 merged, HS256 gone | owner installs CI workflows, then tag v0.7.0 |
 | fahrstuhlmusik | audio milestone merged (PR #25); waiting on the libraries | delete Burn/candle; adopt hmmly-ml |
