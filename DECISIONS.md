@@ -1,0 +1,14 @@
+# Decisions (newest first)
+
+| Date | By | Decision |
+|---|---|---|
+| 2026-12-23 | owner | rg is the source of truth for rules, plan and progress. |
+| 2026-12-23 | owner | No working tokens or credentials in any repository. |
+| 2026-12-23 | gate | App server token standard (see RULES.md). |
+| 2026-12-23 | owner | The gate is the single authority for agent questions. |
+| 2026-12-23 | owner | symphonia's MPL-2.0 is accepted for now, per-crate exceptions for symphonia crates only; the general allow list is unchanged. |
+| 2026-12-23 | owner (relayed by hmmly-media) | EnCodec is neural and belongs to hmmly-ml. |
+| 2026-12-23 | owner approved | Randomness in media crates: the caller supplies a `RandomSource` (trait only in `hmmly-random`, no generator in hmmly-media). |
+| 2026-12-23 | owner | Corpus and text preparation belong to hmmly-media. |
+| 2026-12-23 | owner | Tokenizers move to hmmly-media. Projects with an MIT license remove it and add no other. |
+| 2026-12-23 | owner | Preprocessing and codecs to hmmly-media, models to hmmly-ml; apps import from the libraries. |

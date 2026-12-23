@@ -1,0 +1,20 @@
+# Status (2026-12-23)
+
+| Repository | Now | Next |
+|---|---|---|
+| hmmly-media | Tokenizer and hmmly-random allowed (13a2d91); PR and merge pending | text/corpus code, hmmly-audio, document extraction |
+| hmmly-ml | Allowed up to 64d25d1; push and PR not yet verified | adopt hmmly-tokenizer and hmmly-random, delete own copy |
+| hmmly-security | Round 1 pushed, not yet reviewed; round 2 in progress | review, then PR |
+| fahrstuhlmusik | [PR #21](https://github.com/biffjezos/fahrstuhlmusik/pull/21) open | owner merges; import from libraries |
+| scriptonait | License removal allowed (131d6b8), push pending | server token change; adopt libraries |
+| fsd-17 | Test token change requested | import from libraries |
+| bbn | No open request | - |
+
+## Waiting on the owner
+- fahrstuhlmusik: should it get a real dataset delete?
+- scriptonait: recover or drop the unpushed v25 work?
+
+## Known debts
+- D-01: scriptonait keeps copies of library code (for example bench.rs).
+- D-04: one-row matvec pair in hmmly-ml: delete or re-justify at the SIMD step.
+- D-05: tokenizer copy in hmmly-ml until it adopts hmmly-tokenizer.
