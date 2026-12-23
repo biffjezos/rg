@@ -13,7 +13,6 @@
 ## Waiting on the owner
 - Music generation for fahrstuhlmusik: library only, or temporary code in the app?
 - hmmly-security: remove shared-secret (HS256) tokens?
-- fahrstuhlmusik: should it get a real dataset delete?
 - scriptonait: recover or drop the unpushed v25 work?
 
 ## Known debts
