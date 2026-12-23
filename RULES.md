@@ -1,5 +1,7 @@
 # Rules
 
+> **Temporary (owner):** Miri is off for fahrstuhlmusik and the core libraries until fahrstuhlmusik works. All other checks stay.
+
 Standards only ratchet upward. The baseline is the latest push on each
 repository's default branch.
 

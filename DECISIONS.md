@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-23 | owner | Miri is switched off for fahrstuhlmusik and the core libraries until fahrstuhlmusik works (the owner can train and generate music), then switched back on. |
 | 2026-12-23 | gate | CUDA model kernels live in hmmly-ml-audio-cuda with one private unsafe launch; buffers stay safe in hmmly-compute-cuda. |
 | 2026-12-23 | owner | Every verdict shows duplication, de-coupling and security (templates/verdict.md). Burn and candle are deleted now; the server must use the hmmly-ml replacement before the owner tests the app. |
 | 2026-12-23 | owner | GPU tests run on the owner's GPU. Pascal first, then other NVIDIA classes. Small security fixes in scriptonait and fsd-17 may finish. |

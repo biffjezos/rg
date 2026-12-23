@@ -29,3 +29,4 @@
 - D-10: hmmly-ml-llm-ops also serves audio; rename to a neutral name.
 - D-11: move the kernel launch helper to hmmly-compute-cuda before a second kernel crate needs it.
 - D-12: fahrstuhlmusik keeps its own resampling until it adopts hmmly-audio.
+- D-13: Miri is off (owner). Re-enable when fahrstuhlmusik works and run it over everything added meanwhile.
