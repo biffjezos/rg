@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-23 | gate | CUDA model kernels live in hmmly-ml-audio-cuda with one private unsafe launch; buffers stay safe in hmmly-compute-cuda. |
 | 2026-12-23 | owner | Every verdict shows duplication, de-coupling and security (templates/verdict.md). Burn and candle are deleted now; the server must use the hmmly-ml replacement before the owner tests the app. |
 | 2026-12-23 | owner | GPU tests run on the owner's GPU. Pascal first, then other NVIDIA classes. Small security fixes in scriptonait and fsd-17 may finish. |
 | 2026-12-23 | owner | Highest priority is fahrstuhlmusik (train and generate music on NVIDIA GPUs, optimised kernels within the rules). Token budget goes to it, the core libraries and the gate; other apps only report until it is done. |

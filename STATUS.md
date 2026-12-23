@@ -27,3 +27,4 @@
 - D-08: scriptonait keeps screenplay.rs until it adopts hmmly-text.
 - D-09: scriptonait keeps mix.rs until it adopts hmmly-text.
 - D-10: hmmly-ml-llm-ops also serves audio; rename to a neutral name.
+- D-11: move the kernel launch helper to hmmly-compute-cuda before a second kernel crate needs it.
