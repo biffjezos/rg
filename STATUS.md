@@ -8,7 +8,7 @@
 | Repository | Now | Next |
 |---|---|---|
 | hmmly-media | resampler allowed, PR pending | qa, instruct, corpus; then hmmly-audio, document extraction |
-| hmmly-ml | forward pass (A2) allowed, PR pending | generation loop, CUDA Pascal inference, EnCodec decoder, training, CUDA training, encoder, capability report |
+| hmmly-ml | forward pass merged; CPU generation allowed, PR pending; CUDA next | generation loop, CUDA Pascal inference, EnCodec decoder, training, CUDA training, encoder, capability report |
 | hmmly-security | PR #2 merged, HS256 gone | owner installs CI workflows, then tag v0.7.0 |
 | fahrstuhlmusik | PR #23 merged: Burn/candle gone, Rust model publishing | delete Burn/candle; adopt hmmly-ml |
 | scriptonait | License removal allowed (131d6b8), push pending | server token change; adopt libraries |
@@ -30,3 +30,4 @@
 - D-11: move the kernel launch helper to hmmly-compute-cuda before a second kernel crate needs it.
 - D-12: fahrstuhlmusik keeps its own resampling until it adopts hmmly-audio.
 - D-13: Miri is off (owner). Re-enable when fahrstuhlmusik works and run it over everything added meanwhile.
+- D-14: LLM generation must reuse the audio sampler (one shared one) when it moves to hmmly-ml.
