@@ -7,7 +7,7 @@
 
 | Repository | Now | Next |
 |---|---|---|
-| hmmly-media | source classification (19cc566) allowed, PR pending | qa, instruct, corpus; then hmmly-audio, document extraction |
+| hmmly-media | PR #5 merged; building resample and stereo | qa, instruct, corpus; then hmmly-audio, document extraction |
 | hmmly-ml | forward pass (A2) allowed, PR pending | generation loop, CUDA Pascal inference, EnCodec decoder, training, CUDA training, encoder, capability report |
 | hmmly-security | PR #2 merged, HS256 gone | owner installs CI workflows, then tag v0.7.0 |
 | fahrstuhlmusik | PR #23 merged: Burn/candle gone, Rust model publishing | delete Burn/candle; adopt hmmly-ml |
