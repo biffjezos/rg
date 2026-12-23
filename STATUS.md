@@ -2,7 +2,7 @@
 
 | Repository | Now | Next |
 |---|---|---|
-| hmmly-media | Tokenizer and hmmly-random allowed (13a2d91); PR and merge pending | text/corpus code, hmmly-audio, document extraction |
+| hmmly-media | Tokenizer and hmmly-random merged (432b824) | text and data preparation, then hmmly-audio, document extraction |
 | hmmly-ml | d03281f (model configuration) allowed; PR pending | adopt hmmly-tokenizer and hmmly-random, delete own copy |
 | hmmly-security | Round 1 pushed, not yet reviewed; round 2 in progress | review, then PR |
 | fahrstuhlmusik | [PR #21](https://github.com/biffjezos/fahrstuhlmusik/pull/21) merged | own follow-ups; import from libraries |
