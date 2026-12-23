@@ -17,7 +17,6 @@
 
 ## Waiting on the owner
 
-- May hmmly-media use four MPL-2.0 parts (selectors, cssparser, cssparser-macros, dtoa-short) for finding the main text of a web page?
 - scriptonait: recover or drop the unpushed v25 work?
 
 ## Known debts
