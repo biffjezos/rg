@@ -1,5 +1,10 @@
 # Status (2026-12-23)
 
+## Priority (owner, 2026-12-23)
+1. fahrstuhlmusik complete (app and server): train and generate music on NVIDIA GPUs.
+2. The core libraries (hmmly-ml, hmmly-media, hmmly-security) as needed for 1, then the rest of the plan.
+3. scriptonait, fsd-17, bbn: report only; no further work until 1 is done.
+
 | Repository | Now | Next |
 |---|---|---|
 | hmmly-media | source classification (19cc566) allowed, PR pending | qa, instruct, corpus; then hmmly-audio, document extraction |
