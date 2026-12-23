@@ -7,8 +7,8 @@
 
 | Repository | Now | Next |
 |---|---|---|
-| hmmly-media | web text extraction and EnCodec joining allowed, PR to merge | qa, instruct, corpus; then hmmly-audio, document extraction |
-| hmmly-ml | CPU training merged; EnCodec encoder allowed, PR pending; next CUDA training | generation loop, CUDA Pascal inference, EnCodec decoder, training, CUDA training, encoder, capability report |
+| hmmly-media | PR #11 to merge; then audio requests only | idle until asked |
+| hmmly-ml | EnCodec encoder merged; building CUDA training (critical path) | capability report |
 | hmmly-security | PR #2 merged, HS256 gone | owner installs CI workflows, then tag v0.7.0 |
 | fahrstuhlmusik | song generation on hold until hmmly-media provides streaming joining | delete Burn/candle; adopt hmmly-ml |
 | scriptonait | License removal allowed (131d6b8), push pending | server token change; adopt libraries |
