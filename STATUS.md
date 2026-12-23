@@ -10,7 +10,7 @@
 | hmmly-media | audio prep and file decoding merged; remaining text modules | qa, instruct, corpus; then hmmly-audio, document extraction |
 | hmmly-ml | CPU generation and CUDA inference merged (not yet tested on a card); EnCodec decoder in review | generation loop, CUDA Pascal inference, EnCodec decoder, training, CUDA training, encoder, capability report |
 | hmmly-security | PR #2 merged, HS256 gone | owner installs CI workflows, then tag v0.7.0 |
-| fahrstuhlmusik | audio milestone merged (PR #25); waiting on the libraries | delete Burn/candle; adopt hmmly-ml |
+| fahrstuhlmusik | GPU check allowed, PR pending; then adopt generation | delete Burn/candle; adopt hmmly-ml |
 | scriptonait | License removal allowed (131d6b8), push pending | server token change; adopt libraries |
 | fsd-17 | Test token change requested | import from libraries |
 | bbn | No open request | - |
@@ -33,3 +33,4 @@
 - D-14: LLM generation must reuse the audio sampler (one shared one) when it moves to hmmly-ml.
 - D-18: fahrstuhlmusik keeps its own audio file decoding until it adopts hmmly-audio.
 - D-19: scriptonait keeps its copy of the generated-text checks until it adopts hmmly-text.
+- D-20: fahrstuhlmusik commits no Cargo.lock, so every image build resolves dependency versions anew.
