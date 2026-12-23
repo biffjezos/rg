@@ -7,7 +7,7 @@
 
 | Repository | Now | Next |
 |---|---|---|
-| hmmly-media | training audio preparation merged (d9a0391); audio decoding next | qa, instruct, corpus; then hmmly-audio, document extraction |
+| hmmly-media | audio file decoding allowed, PR pending | qa, instruct, corpus; then hmmly-audio, document extraction |
 | hmmly-ml | CPU generation merged; CUDA inference in review, waiting for the GPU test | generation loop, CUDA Pascal inference, EnCodec decoder, training, CUDA training, encoder, capability report |
 | hmmly-security | PR #2 merged, HS256 gone | owner installs CI workflows, then tag v0.7.0 |
 | fahrstuhlmusik | audio milestone merged (PR #25); waiting on the libraries | delete Burn/candle; adopt hmmly-ml |
@@ -31,3 +31,4 @@
 - D-12: fahrstuhlmusik keeps its own resampling until it adopts hmmly-audio.
 - D-13: Miri is off (owner). Re-enable when fahrstuhlmusik works and run it over everything added meanwhile.
 - D-14: LLM generation must reuse the audio sampler (one shared one) when it moves to hmmly-ml.
+- D-18: fahrstuhlmusik keeps its own audio file decoding until it adopts hmmly-audio.
