@@ -2,7 +2,7 @@
 
 | Repository | Now | Next |
 |---|---|---|
-| hmmly-media | Tokenizer and hmmly-random merged (432b824) | text and data preparation, then hmmly-audio, document extraction |
+| hmmly-media | Tokenizer merged (432b824); hmmly-text (70dfb2c) allowed, PR pending | rest of data preparation, hmmly-audio, document extraction |
 | hmmly-ml | d03281f (model configuration) allowed; PR pending | adopt hmmly-tokenizer and hmmly-random, delete own copy |
 | hmmly-security | Round 1 pushed, not yet reviewed; round 2 in progress | review, then PR |
 | fahrstuhlmusik | [PR #21](https://github.com/biffjezos/fahrstuhlmusik/pull/21) merged | own follow-ups; import from libraries |
@@ -19,3 +19,4 @@
 - D-04: one-row matvec pair in hmmly-ml: delete or re-justify at the SIMD step.
 - D-05: tokenizer copy in hmmly-ml until it adopts hmmly-tokenizer.
 - D-06: model configuration copy in hmmly-ml until scriptonait adopts it.
+- D-07: scriptonait keeps prep.rs until it adopts hmmly-text.
