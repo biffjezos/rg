@@ -4,7 +4,7 @@
 |---|---|---|
 | hmmly-media | screenplay detection (e5a4b48) allowed, PR pending | mix, qa, instruct, corpus; then hmmly-audio, document extraction |
 | hmmly-ml | Tokenizer switch merged; audio loader (a7db2c8) allowed, PR pending | forward pass, sampling, CUDA, EnCodec decoder |
-| hmmly-security | PR #1 merged (0fa89f3) | remove HS256 (in progress) |
+| hmmly-security | HS256 removal (9d01519) allowed, PR pending | owner merges; release-job split |
 | fahrstuhlmusik | Dataset delete and training fixes (9730101) allowed, PR pending | import generation from hmmly-ml |
 | scriptonait | License removal allowed (131d6b8), push pending | server token change; adopt libraries |
 | fsd-17 | Test token change requested | import from libraries |
