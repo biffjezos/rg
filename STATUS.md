@@ -8,9 +8,9 @@
 | Repository | Now | Next |
 |---|---|---|
 | hmmly-media | source classification (19cc566) allowed, PR pending | qa, instruct, corpus; then hmmly-audio, document extraction |
-| hmmly-ml | Tokenizer switch merged; audio loader (a7db2c8) allowed, PR pending | forward pass, sampling, CUDA, EnCodec decoder |
-| hmmly-security | [PR #2](https://github.com/biffjezos/hmmly-security/pull/2) open (HS256 removed) | owner merges and installs CI workflows |
-| fahrstuhlmusik | PR #22 merged (621d508) | import generation and training from hmmly-ml |
+| hmmly-ml | forward pass (A2) in fix | generation loop, CUDA Pascal inference, EnCodec decoder, training, CUDA training, encoder, capability report |
+| hmmly-security | PR #2 merged, HS256 gone | owner installs CI workflows, then tag v0.7.0 |
+| fahrstuhlmusik | Rust model publishing in fix | delete Burn/candle; adopt hmmly-ml |
 | scriptonait | License removal allowed (131d6b8), push pending | server token change; adopt libraries |
 | fsd-17 | Test token change requested | import from libraries |
 | bbn | No open request | - |
