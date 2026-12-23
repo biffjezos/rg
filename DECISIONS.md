@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-23 | gate | Instruction format and example synthesis: new crate hmmly-instruct in hmmly-media. Generation stop rules (length guard) and response generation: hmmly-ml. |
 | 2026-12-23 | owner (relayed by hmmly-ml) | GPU cards are checked through fahrstuhlmusik, which logs the result; the CUDA inference PR may merge before the card test. |
 | 2026-12-23 | owner | One pull request per milestone instead of one per step; every step is still reviewed. |
 | 2026-12-23 | owner | Miri is switched off for fahrstuhlmusik and the core libraries until fahrstuhlmusik works (the owner can train and generate music), then switched back on. |
