@@ -10,7 +10,7 @@
 | hmmly-media | text modules merged (c300f64); now web-page main-text extraction | qa, instruct, corpus; then hmmly-audio, document extraction |
 | hmmly-ml | CPU training merged; EnCodec encoder allowed, PR pending; next CUDA training | generation loop, CUDA Pascal inference, EnCodec decoder, training, CUDA training, encoder, capability report |
 | hmmly-security | PR #2 merged, HS256 gone | owner installs CI workflows, then tag v0.7.0 |
-| fahrstuhlmusik | GPU check allowed, PR pending; then adopt generation | delete Burn/candle; adopt hmmly-ml |
+| fahrstuhlmusik | GPU check merged (not yet run on a card); shared audio decoder allowed, PR pending; then adopt generation and encoder | delete Burn/candle; adopt hmmly-ml |
 | scriptonait | License removal allowed (131d6b8), push pending | server token change; adopt libraries |
 | fsd-17 | Test token change requested | import from libraries |
 | bbn | No open request | - |
@@ -29,7 +29,6 @@
 - D-09: scriptonait keeps mix.rs until it adopts hmmly-text.
 - D-10: hmmly-ml-llm-ops also serves audio; rename to a neutral name.
 - D-11: move the kernel launch helper to hmmly-compute-cuda before a second kernel crate needs it.
-- D-12: fahrstuhlmusik keeps its own resampling until it adopts hmmly-audio.
 - D-13: Miri is off (owner). Re-enable when fahrstuhlmusik works and run it over everything added meanwhile.
 - D-14: LLM generation must reuse the audio sampler (one shared one) when it moves to hmmly-ml.
 - D-18: fahrstuhlmusik keeps its own audio file decoding until it adopts hmmly-audio.
