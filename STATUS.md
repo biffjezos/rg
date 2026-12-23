@@ -8,7 +8,7 @@
 | Repository | Now | Next |
 |---|---|---|
 | hmmly-media | source classification (19cc566) allowed, PR pending | qa, instruct, corpus; then hmmly-audio, document extraction |
-| hmmly-ml | forward pass (A2) in fix | generation loop, CUDA Pascal inference, EnCodec decoder, training, CUDA training, encoder, capability report |
+| hmmly-ml | forward pass (A2) allowed, PR pending | generation loop, CUDA Pascal inference, EnCodec decoder, training, CUDA training, encoder, capability report |
 | hmmly-security | PR #2 merged, HS256 gone | owner installs CI workflows, then tag v0.7.0 |
 | fahrstuhlmusik | PR #23 merged: Burn/candle gone, Rust model publishing | delete Burn/candle; adopt hmmly-ml |
 | scriptonait | License removal allowed (131d6b8), push pending | server token change; adopt libraries |
@@ -26,3 +26,4 @@
 - D-07: scriptonait keeps prep.rs until it adopts hmmly-text.
 - D-08: scriptonait keeps screenplay.rs until it adopts hmmly-text.
 - D-09: scriptonait keeps mix.rs until it adopts hmmly-text.
+- D-10: hmmly-ml-llm-ops also serves audio; rename to a neutral name.
