@@ -34,3 +34,4 @@
 - D-18: fahrstuhlmusik keeps its own audio file decoding until it adopts hmmly-audio.
 - D-19: scriptonait keeps its copy of the generated-text checks until it adopts hmmly-text.
 - D-20: fahrstuhlmusik commits no Cargo.lock, so every image build resolves dependency versions anew.
+- D-21: scriptonait keeps its instruction-format code until it adopts hmmly-instruct.
