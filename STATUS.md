@@ -7,7 +7,7 @@
 
 | Repository | Now | Next |
 |---|---|---|
-| hmmly-media | resampling and EnCodec framing merged; building WAV output | qa, instruct, corpus; then hmmly-audio, document extraction |
+| hmmly-media | WAV output allowed, PR pending | qa, instruct, corpus; then hmmly-audio, document extraction |
 | hmmly-ml | forward pass merged; CPU generation allowed, PR pending; CUDA next | generation loop, CUDA Pascal inference, EnCodec decoder, training, CUDA training, encoder, capability report |
 | hmmly-security | PR #2 merged, HS256 gone | owner installs CI workflows, then tag v0.7.0 |
 | fahrstuhlmusik | PR #23 merged: Burn/candle gone, Rust model publishing | delete Burn/candle; adopt hmmly-ml |
@@ -32,3 +32,4 @@
 - D-13: Miri is off (owner). Re-enable when fahrstuhlmusik works and run it over everything added meanwhile.
 - D-14: LLM generation must reuse the audio sampler (one shared one) when it moves to hmmly-ml.
 - D-15: fahrstuhlmusik still has two unpinned workflow actions.
+- D-16: fahrstuhlmusik keeps its own WAV encoder until it adopts hmmly-audio.
