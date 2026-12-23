@@ -10,7 +10,7 @@
 | hmmly-media | text modules merged (c300f64); now web-page main-text extraction | qa, instruct, corpus; then hmmly-audio, document extraction |
 | hmmly-ml | CPU training merged; EnCodec encoder allowed, PR pending; next CUDA training | generation loop, CUDA Pascal inference, EnCodec decoder, training, CUDA training, encoder, capability report |
 | hmmly-security | PR #2 merged, HS256 gone | owner installs CI workflows, then tag v0.7.0 |
-| fahrstuhlmusik | GPU check merged (not yet run on a card); shared audio decoder allowed, PR pending; then adopt generation and encoder | delete Burn/candle; adopt hmmly-ml |
+| fahrstuhlmusik | song generation on hold until hmmly-media provides streaming joining | delete Burn/candle; adopt hmmly-ml |
 | scriptonait | License removal allowed (131d6b8), push pending | server token change; adopt libraries |
 | fsd-17 | Test token change requested | import from libraries |
 | bbn | No open request | - |
@@ -37,3 +37,4 @@
 - D-21: scriptonait keeps its instruction-format code until it adopts hmmly-instruct.
 - D-22: scriptonait keeps its corpus code until it adopts hmmly-corpus.
 - D-23: document extraction stays in scriptonait: the PDF library can abort the process on a crafted file, and licences are undecided.
+- D-24: fahrstuhlmusik keeps its own model-file code beside hmmly-ml's until it adopts training.
