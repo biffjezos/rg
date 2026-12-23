@@ -10,7 +10,7 @@
 | hmmly-media | PR #11 to merge; then audio requests only | idle until asked |
 | hmmly-ml | EnCodec encoder merged; building CUDA training (critical path) | capability report |
 | hmmly-security | PR #2 merged, HS256 gone | owner installs CI workflows, then tag v0.7.0 |
-| fahrstuhlmusik | shared audio encoding allowed, PR pending; generation waits for CUDA training revision and the joiner | switch training, delete Python |
+| fahrstuhlmusik | shared audio encoding merged; generation waits for the joiner (hmmly-media PR #11) and hmmly-ml pinning it | switch training, delete Python |
 | scriptonait | License removal allowed (131d6b8), push pending | server token change; adopt libraries |
 | fsd-17 | Test token change requested | import from libraries |
 | bbn | No open request | - |
