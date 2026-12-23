@@ -4,7 +4,7 @@
 |---|---|---|
 | hmmly-media | Tokenizer merged (432b824); hmmly-text (70dfb2c) allowed, PR pending | rest of data preparation, hmmly-audio, document extraction |
 | hmmly-ml | d03281f (model configuration) allowed; PR pending | adopt hmmly-tokenizer and hmmly-random, delete own copy |
-| hmmly-security | Rounds 1 and 2 reviewed (f1143f9); four small fixes requested | then PR |
+| hmmly-security | aef7edf allowed; PR pending | owner merges; release-job split later |
 | fahrstuhlmusik | [PR #21](https://github.com/biffjezos/fahrstuhlmusik/pull/21) merged | own follow-ups; import from libraries |
 | scriptonait | License removal allowed (131d6b8), push pending | server token change; adopt libraries |
 | fsd-17 | Test token change requested | import from libraries |
