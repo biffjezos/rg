@@ -10,7 +10,7 @@
 | hmmly-media | source classification (19cc566) allowed, PR pending | qa, instruct, corpus; then hmmly-audio, document extraction |
 | hmmly-ml | forward pass (A2) in fix | generation loop, CUDA Pascal inference, EnCodec decoder, training, CUDA training, encoder, capability report |
 | hmmly-security | PR #2 merged, HS256 gone | owner installs CI workflows, then tag v0.7.0 |
-| fahrstuhlmusik | Rust model publishing in fix | delete Burn/candle; adopt hmmly-ml |
+| fahrstuhlmusik | Rust model publishing allowed, PR pending; Burn/candle removal ready next | delete Burn/candle; adopt hmmly-ml |
 | scriptonait | License removal allowed (131d6b8), push pending | server token change; adopt libraries |
 | fsd-17 | Test token change requested | import from libraries |
 | bbn | No open request | - |
