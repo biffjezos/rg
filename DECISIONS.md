@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-23 | owner | Full-Song runs on hmmly-ml's own compute backends; no Burn or candle. |
 | 2026-12-23 | owner | Music generation is built in hmmly-ml, not in the app. |
 | 2026-12-23 | owner | Shared-secret (HS256) tokens are removed from hmmly-security. |
 | 2026-12-23 | gate | hmmly-ml builds hmmly-ml-audio (Full-Song) right after the tokenizer switch. |

@@ -11,7 +11,6 @@
 | bbn | No open request | - |
 
 ## Waiting on the owner
-- Full-Song backends: hmmly-ml own compute crates (gate position) or Burn; awaiting hmmly-ml plan.
 - scriptonait: recover or drop the unpushed v25 work?
 
 ## Known debts
