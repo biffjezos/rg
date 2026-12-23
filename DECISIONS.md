@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-23 | owner (relayed by fahrstuhlmusik) | The first training run on a Pascal card uses Rust only: EnCodec encoder and CUDA training from hmmly-ml, then fahrstuhlmusik deletes its Python. |
 | 2026-12-23 | owner direct | Finding the main text of a web page: `readability` 0.3 without default features, with input limits, in hmmly-media. |
 | 2026-12-23 | gate | hmmly-ml order: the EnCodec encoder (CPU) comes before CUDA training, so fahrstuhlmusik can drop Python tokenization sooner. |
 | 2026-12-23 | gate | Instruction format and example synthesis: new crate hmmly-instruct in hmmly-media. Generation stop rules (length guard) and response generation: hmmly-ml. |
