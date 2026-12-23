@@ -31,3 +31,4 @@
 - D-12: fahrstuhlmusik keeps its own resampling until it adopts hmmly-audio.
 - D-13: Miri is off (owner). Re-enable when fahrstuhlmusik works and run it over everything added meanwhile.
 - D-14: LLM generation must reuse the audio sampler (one shared one) when it moves to hmmly-ml.
+- D-15: fahrstuhlmusik still has two unpinned workflow actions.
