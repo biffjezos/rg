@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-23 | owner | GPU tests run on the owner's GPU. Pascal first, then other NVIDIA classes. Small security fixes in scriptonait and fsd-17 may finish. |
 | 2026-12-23 | owner | Highest priority is fahrstuhlmusik (train and generate music on NVIDIA GPUs, optimised kernels within the rules). Token budget goes to it, the core libraries and the gate; other apps only report until it is done. |
 | 2026-12-23 | owner | Full-Song runs on hmmly-ml's own compute backends; no Burn or candle. |
 | 2026-12-23 | owner | Music generation is built in hmmly-ml, not in the app. |
