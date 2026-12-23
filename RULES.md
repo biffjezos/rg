@@ -39,5 +39,7 @@ repository's default branch.
 
 ## Code
 - New `unsafe` needs a named reason and a test that Miri runs.
+- Third-party CI actions are pinned by commit SHA, installed CI tools by
+  version. A new or touched workflow step follows this.
 - New dependencies, lint allows and license exceptions are stated in the review
   request with a reason.

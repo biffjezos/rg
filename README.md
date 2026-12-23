@@ -14,5 +14,7 @@ If a copy elsewhere disagrees with this repository, this repository wins.
 4. [DECISIONS.md](DECISIONS.md), newest first
 5. [STATUS.md](STATUS.md)
 
+How the gate itself works: [GATE.md](GATE.md).
+
 You do not need write access. Read it with
 `git clone https://github.com/biffjezos/rg`.
