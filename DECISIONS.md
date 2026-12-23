@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-23 | gate | hmmly-ml builds hmmly-ml-audio (Full-Song) right after the tokenizer switch. |
 | 2026-12-23 | owner | rg is the source of truth for rules, plan and progress. |
 | 2026-12-23 | owner | No working tokens or credentials in any repository. |
 | 2026-12-23 | gate | App server token standard (see RULES.md). |
