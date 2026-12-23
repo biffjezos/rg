@@ -32,3 +32,4 @@
 - D-13: Miri is off (owner). Re-enable when fahrstuhlmusik works and run it over everything added meanwhile.
 - D-14: LLM generation must reuse the audio sampler (one shared one) when it moves to hmmly-ml.
 - D-18: fahrstuhlmusik keeps its own audio file decoding until it adopts hmmly-audio.
+- D-19: scriptonait keeps its copy of the generated-text checks until it adopts hmmly-text.
