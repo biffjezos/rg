@@ -7,8 +7,8 @@
 
 | Repository | Now | Next |
 |---|---|---|
-| hmmly-media | text modules allowed, PR pending; document extraction deferred | qa, instruct, corpus; then hmmly-audio, document extraction |
-| hmmly-ml | CPU generation and CUDA inference merged (not yet tested on a card); EnCodec decoder in review | generation loop, CUDA Pascal inference, EnCodec decoder, training, CUDA training, encoder, capability report |
+| hmmly-media | text modules PR open; document extraction deferred | qa, instruct, corpus; then hmmly-audio, document extraction |
+| hmmly-ml | EnCodec decoder merged; CPU training in review; next CPU encoder, then CUDA training | generation loop, CUDA Pascal inference, EnCodec decoder, training, CUDA training, encoder, capability report |
 | hmmly-security | PR #2 merged, HS256 gone | owner installs CI workflows, then tag v0.7.0 |
 | fahrstuhlmusik | GPU check allowed, PR pending; then adopt generation | delete Burn/candle; adopt hmmly-ml |
 | scriptonait | License removal allowed (131d6b8), push pending | server token change; adopt libraries |
