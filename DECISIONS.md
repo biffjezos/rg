@@ -2,6 +2,8 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-23 | owner | Music generation is built in hmmly-ml, not in the app. |
+| 2026-12-23 | owner | Shared-secret (HS256) tokens are removed from hmmly-security. |
 | 2026-12-23 | gate | hmmly-ml builds hmmly-ml-audio (Full-Song) right after the tokenizer switch. |
 | 2026-12-23 | owner | rg is the source of truth for rules, plan and progress. |
 | 2026-12-23 | owner | No working tokens or credentials in any repository. |
