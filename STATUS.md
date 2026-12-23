@@ -7,7 +7,7 @@
 
 | Repository | Now | Next |
 |---|---|---|
-| hmmly-media | PR #5 merged; building resample and stereo | qa, instruct, corpus; then hmmly-audio, document extraction |
+| hmmly-media | resampler allowed, PR pending | qa, instruct, corpus; then hmmly-audio, document extraction |
 | hmmly-ml | forward pass (A2) allowed, PR pending | generation loop, CUDA Pascal inference, EnCodec decoder, training, CUDA training, encoder, capability report |
 | hmmly-security | PR #2 merged, HS256 gone | owner installs CI workflows, then tag v0.7.0 |
 | fahrstuhlmusik | PR #23 merged: Burn/candle gone, Rust model publishing | delete Burn/candle; adopt hmmly-ml |
@@ -28,3 +28,4 @@
 - D-09: scriptonait keeps mix.rs until it adopts hmmly-text.
 - D-10: hmmly-ml-llm-ops also serves audio; rename to a neutral name.
 - D-11: move the kernel launch helper to hmmly-compute-cuda before a second kernel crate needs it.
+- D-12: fahrstuhlmusik keeps its own resampling until it adopts hmmly-audio.
