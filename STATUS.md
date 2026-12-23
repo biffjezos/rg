@@ -2,10 +2,10 @@
 
 | Repository | Now | Next |
 |---|---|---|
-| hmmly-media | Tokenizer merged (432b824); hmmly-text (70dfb2c) allowed, PR pending | rest of data preparation, hmmly-audio, document extraction |
-| hmmly-ml | PR #16 green, waits for merge | tokenizer switch, then hmmly-ml-audio (Full-Song model) |
+| hmmly-media | hmmly-text allowed, PR pending | data preparation, hmmly-audio, document extraction |
+| hmmly-ml | PR #16 merged; tokenizer switch (cd32936) allowed, PR pending | hmmly-ml-audio (Full-Song model) |
 | hmmly-security | [PR #1](https://github.com/biffjezos/hmmly-security/pull/1) open | owner merges; release-job split later |
-| fahrstuhlmusik | [PR #21](https://github.com/biffjezos/fahrstuhlmusik/pull/21) merged | own follow-ups; import from libraries |
+| fahrstuhlmusik | Dataset delete and training fixes (ca78d55) on hold: three small changes | PR, then import generation from hmmly-ml |
 | scriptonait | License removal allowed (131d6b8), push pending | server token change; adopt libraries |
 | fsd-17 | Test token change requested | import from libraries |
 | bbn | No open request | - |
