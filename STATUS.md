@@ -7,7 +7,7 @@
 
 | Repository | Now | Next |
 |---|---|---|
-| hmmly-media | audio prep and file decoding merged; remaining text modules | qa, instruct, corpus; then hmmly-audio, document extraction |
+| hmmly-media | text modules allowed, PR pending; document extraction deferred | qa, instruct, corpus; then hmmly-audio, document extraction |
 | hmmly-ml | CPU generation and CUDA inference merged (not yet tested on a card); EnCodec decoder in review | generation loop, CUDA Pascal inference, EnCodec decoder, training, CUDA training, encoder, capability report |
 | hmmly-security | PR #2 merged, HS256 gone | owner installs CI workflows, then tag v0.7.0 |
 | fahrstuhlmusik | GPU check allowed, PR pending; then adopt generation | delete Burn/candle; adopt hmmly-ml |
@@ -38,3 +38,4 @@
 - D-20: fahrstuhlmusik commits no Cargo.lock, so every image build resolves dependency versions anew.
 - D-21: scriptonait keeps its instruction-format code until it adopts hmmly-instruct.
 - D-22: scriptonait keeps its corpus code until it adopts hmmly-corpus.
+- D-23: document extraction stays in scriptonait: the PDF library can abort the process on a crafted file, and licences are undecided.
