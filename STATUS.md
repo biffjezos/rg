@@ -2,7 +2,7 @@
 
 | Repository | Now | Next |
 |---|---|---|
-| hmmly-media | hmmly-text merged (3663631) | screenplay, mix, qa, instruct, corpus; then hmmly-audio, document extraction |
+| hmmly-media | screenplay detection (e5a4b48) allowed, PR pending | mix, qa, instruct, corpus; then hmmly-audio, document extraction |
 | hmmly-ml | PR #16 merged; tokenizer switch (cd32936) allowed, PR pending | hmmly-ml-audio (Full-Song model) |
 | hmmly-security | PR #1 merged (0fa89f3) | remove HS256 (in progress) |
 | fahrstuhlmusik | Dataset delete and training fixes (9730101) allowed, PR pending | import generation from hmmly-ml |
@@ -19,3 +19,4 @@
 - D-05: tokenizer copy in hmmly-ml until it adopts hmmly-tokenizer.
 - D-06: model configuration copy in hmmly-ml until scriptonait adopts it.
 - D-07: scriptonait keeps prep.rs until it adopts hmmly-text.
+- D-08: scriptonait keeps screenplay.rs until it adopts hmmly-text.
