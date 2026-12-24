@@ -1,9 +1,23 @@
-# Backend consolidation plan (revision 5)
+# Backend consolidation plan (revision 6)
 
 Shared by scriptonait, fsd-17, bbn, fahrstuhlmusik and the hmmly-* libraries.
 Revisions 4 (2026-12-23), 3 (2026-12-19) and 2 (2026-12-17) are at the top;
 the original draft follows unchanged below them. Where they disagree the newest
 revision wins.
+
+## Revision 6: next work (owner, 2026-12-24, verbatim)
+
+> Ok. We work the
+> - attention and audio encodinh through cuBLAS
+> - norms, position, encoding, activation, loss, optimizers and stred weights,
+> - the server parts,
+> - a shared deployment approach,
+> - an updated readme for fahrstuhlmusik
+> - supporting different locations and backends for training and generation separately
+> - supporting more than one gpu for training and generation
+> next.
+>
+> Scriptonait's, fsd-17 and bbn importing the new libs come on another day. I want to make sure all apps follow the same standadized approach.
 
 ## Revision 5: amendments since revision 4 (source of truth is this file)
 

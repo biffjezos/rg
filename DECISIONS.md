@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-24 | owner | "Ok. We work the - attention and audio encodinh through cuBLAS - norms, position, encoding, activation, loss, optimizers and stred weights, - the server parts, - a shared deployment approach, - an updated readme for fahrstuhlmusik - supporting different locations and backends for training and generation separately - supporting more than one gpu for training and generation next. Scriptonait's, fsd-17 and bbn importing the new libs come on another day. I want to make sure all apps follow the same standadized approach." |
 | 2026-12-24 | owner | "As long as the app isn't stable and not really tested we stay with cuda 12.9.x only if i know everything works we may unsupport pascal cards or better, find a way to support cards with <13 and those who need 13". |
 | 2026-12-24 | owner | "For now keep gpu code in cuda c++ but put the rust version to the list of items, not a priority but would be nice (when everything else is done) (...) If it's rust-only and it benchmarks good vs. c++ we just use an existing lib for now and move on from that point in the future". |
 | 2026-12-24 | owner | "yes, add TF32 now and FP8 after the card test. Tell me when hmml-ml and fahrstuhlmusik is ready for a test (...) then let them try to optimize the code, own kernels". |

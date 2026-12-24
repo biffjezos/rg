@@ -1,22 +1,34 @@
-# Status (2026-12-23)
+# Status (2026-12-24)
+
+## Next (owner, 2026-12-24; see DECISIONS.md and plan revision 6)
+
+| Item | Who | State |
+|---|---|---|
+| Attention and audio encoding through cuBLAS | hmmly-ml, then fahrstuhlmusik | open |
+| Norms, position encoding, activation, loss, optimizers, stored weights | hmmly-ml | open |
+| Server parts (shared server, session, storage) | fahrstuhlmusik, hmmly-ml | open |
+| Shared deployment approach | fahrstuhlmusik first | open |
+| Updated README for fahrstuhlmusik | fahrstuhlmusik | open |
+| Different locations and backends for training and generation | - | waiting on owner: meaning |
+| More than one GPU for training and generation | hmmly-ml, fahrstuhlmusik | open |
+
+After the RTX 5090 card test: FP8, own kernels.
+scriptonait, fsd-17 and bbn importing the new libraries: another day.
 
 ## First card test (owner, GTX 1070, relayed by hmmly-ml)
 All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.7 s per step (12 layers, width 768, context 4500).
 
-## Priority (owner, 2026-12-23)
-1. fahrstuhlmusik complete (app and server): train and generate music on NVIDIA GPUs.
-2. The core libraries (hmmly-ml, hmmly-media, hmmly-security) as needed for 1, then the rest of the plan.
-3. scriptonait, fsd-17, bbn: report only; no further work until 1 is done.
+## Repositories
 
-| Repository | Now | Next |
-|---|---|---|
-| hmmly-media | PR #11 merged | idle until asked |
-| hmmly-ml | CUDA EnCodec encoder and decoder in progress | training kernel speedups, later |
-| hmmly-security | PR #2 merged, HS256 gone | owner installs CI workflows, then tag v0.7.0 |
-| fahrstuhlmusik | Rust training merged (PR #29); tunnel fix allowed, PR to merge | card test; generation and one model selection |
-| scriptonait | License removal allowed (131d6b8), push pending | server token change; adopt libraries |
-| fsd-17 | Test token change requested | import from libraries |
-| bbn | No open request | - |
+| Repository | Now |
+|---|---|
+| hmmly-media | PR #11 merged, idle |
+| hmmly-ml | PR #28 merged (cuBLAS: fp32, TF32, FP16, BF16) |
+| hmmly-security | PR #2 merged; no CI workflow and no v0.7.0 tag yet |
+| fahrstuhlmusik | PR #39 merged (cuBLAS); PR #40 open, waiting for the owner to merge |
+| scriptonait | PR #108 merged; paused |
+| fsd-17 | test token change requested, not merged; paused |
+| bbn | paused |
 
 ## Waiting on the owner
 
