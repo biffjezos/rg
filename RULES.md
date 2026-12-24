@@ -27,16 +27,9 @@ repository's default branch.
   as an answer round between agents. The gate decides or escalates, then tells
   those who need the answer.
 
-## Build and deploy (one approach for every app and host)
-- Every app is built and deployed the same way. vast.ai and Railway run the
-  same image, built by CI from the same Dockerfile and started by the same
-  start script. No host-specific build.
-- The build number is always the short commit ID (7 characters), taken by CI,
-  never written by hand. It tags the image, is printed at start, reported by
-  `/health` and shown in the app. It also replaces hand-written cache-busting
-  versions (`?v=...`).
-- The workflow and start script exist once and are used by reference where
-  possible, not copied and edited per app.
+## Build and deploy
+- All apps use the same deploy approach, for vast.ai and for Railway.
+- The build number is always the short commit ID. Never hand-coded.
 
 ## Architecture
 - hmmly-media: all preprocessing (text, audio, video), codecs, tokenizers,
