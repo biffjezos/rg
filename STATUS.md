@@ -1,5 +1,8 @@
 # Status (2026-12-23)
 
+## First card test (owner, GTX 1070, relayed by hmmly-ml)
+All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.7 s per step (12 layers, width 768, context 4500).
+
 ## Priority (owner, 2026-12-23)
 1. fahrstuhlmusik complete (app and server): train and generate music on NVIDIA GPUs.
 2. The core libraries (hmmly-ml, hmmly-media, hmmly-security) as needed for 1, then the rest of the plan.
