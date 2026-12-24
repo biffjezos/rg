@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-24 | owner | The owner and the gate decide what is next; the gate communicates it to the agents. The task order given to hmmly-ml and fahrstuhlmusik stands. |
 | 2026-12-24 | owner | A PR is opened only after the gate has approved the successful build; agents do not ask the owner about it. |
 | 2026-12-24 | owner | "Can we support fp32 and half?" / "pick automatically per card, and yes, half for training too". |
 | 2026-12-24 | owner (relayed by fahrstuhlmusik) | "Separate training and generation servers next then everything else after it. Report when all done and open a pr". |

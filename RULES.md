@@ -24,6 +24,8 @@ repository's default branch.
 - Open a PR only when all steps are cleared, committed and pushed and the gate
   has approved the successful build. Do not ask the owner about it. The owner
   merges; agents never merge.
+- The owner and the gate decide what is next; the gate communicates it to the
+  agents.
 - The gate is the authority: questions go to the gate, not to the owner and not
   as an answer round between agents. The gate decides or escalates, then tells
   those who need the answer.
