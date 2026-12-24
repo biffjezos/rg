@@ -25,7 +25,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | hmmly-media | PR #11 merged, idle |
 | hmmly-ml | PR #29 merged; half precision on CUDA next |
 | hmmly-security | PR #2 merged; no CI workflow and no v0.7.0 tag yet |
-| fahrstuhlmusik | PR #42 merged (server steps 1-6, no default models, cuBLAS); `/health` rename on its branch |
+| fahrstuhlmusik | PR #43 merged (server steps 1-6, no default models, cuBLAS, `/health`) |
 | scriptonait | PR #108 merged; paused |
 | fsd-17 | test token change requested, not merged; paused |
 | bbn | paused |
