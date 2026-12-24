@@ -16,7 +16,8 @@ repository's default branch.
   templates, examples, CI, commit messages, history). A real one found: tell
   the gate at once without quoting it; it must be rotated.
 - No password recovery is a feature.
-- Web tokens are cookie-only, API tokens bearer-only.
+- Web tokens are cookie-only, API tokens bearer-only. Exception for now:
+  fahrstuhlmusik's web page keeps using the server token.
 - App server tokens: at least 32 characters or the server does not start, no
   dev or loopback exception, constant-time comparison, published values refused.
 - Own code carries no license field and no license file. Third-party notices
