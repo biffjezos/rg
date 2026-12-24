@@ -23,9 +23,9 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | Repository | Now |
 |---|---|
 | hmmly-media | PR #11 merged, idle |
-| hmmly-ml | PR #30 merged (half precision on CUDA, `/health`); next item with the owner |
+| hmmly-ml | PR #30 merged (half precision on CUDA, `/health`); next: fp16 dynamic loss scaling, then multi-GPU |
 | hmmly-security | PR #2 merged; no CI workflow and no v0.7.0 tag yet |
-| fahrstuhlmusik | PR #44 merged (page published after the image build; server steps 1-6, no default models, cuBLAS, `/health`) |
+| fahrstuhlmusik | PR #45 merged (uses hmmly-ml PR #30; page published after the image build; server steps 1-6, no default models, cuBLAS, `/health`) |
 | scriptonait | PR #108 merged; paused |
 | fsd-17 | test token change requested, not merged; paused |
 | bbn | paused |
@@ -53,7 +53,6 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 - D-22: scriptonait keeps its corpus code until it adopts hmmly-corpus.
 - D-23: document extraction stays in scriptonait: the PDF library can abort the process on a crafted file, and licences are undecided.
 - D-24: fahrstuhlmusik keeps its own model-file code beside hmmly-ml's until it adopts training.
-- D-25: fahrstuhlmusik copies hmmly-ml-server's bearer parsing until the library exports it.
 
 ## Later (after everything else)
 - Rust GPU code instead of CUDA C++. Candidates seen 2026-12-24: NVIDIA cuda-rust (cuTile Rust, cuda-oxide), both early stage; cuTile Rust needs Ampere or newer.

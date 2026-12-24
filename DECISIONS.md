@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-24 | owner | hmmly-ml next: the fp16 loss scaling fix first, then more than one GPU. |
 | 2026-12-24 | owner | The web page is published only after the server image build succeeds. |
 | 2026-12-24 | owner | No images are built on work branches. If a build on main or a work branch fails, the agents pick it up and fix it. |
 | 2026-12-24 | owner (relayed by fahrstuhlmusik) | Server images are needed on main only. No image build on a work branch before a PR. |
