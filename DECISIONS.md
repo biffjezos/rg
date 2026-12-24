@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-24 | owner | "I will rent a better gpu of a different class later if they are supported maybe a rtx 5090 whenever i rent a new class gpu i do the gpu test so te kernel optimizations can be written". |
 | 2026-12-24 | owner (relayed by hmmly-ml) | "Proceed with the support of other precisions and other stuff that other classes of GPU support. Squeeze in the renaming." |
 | 2026-12-24 | gate | fp16/bf16 matrix products through cuBLAS in hmmly-compute-cublas; Pascal stays fp32; own tensor-core kernels only if a benchmark beats it. |
 | 2026-12-24 | owner (relayed by fahrstuhlmusik) | No "triphop" or similar names anywhere; widely used terms instead of invented ones such as "Full-Song model". |
