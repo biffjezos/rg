@@ -23,6 +23,8 @@ repository's default branch.
   and dependency license checks stay.
 - No PR before all steps are cleared, committed and pushed. Open a PR only if
   the gate allowed everything. The owner merges; agents never merge.
+- Owner, to the gate: "Open a pr only if you approved the successful build.
+  They don't have to ask me".
 - The gate is the authority: questions go to the gate, not to the owner and not
   as an answer round between agents. The gate decides or escalates, then tells
   those who need the answer.

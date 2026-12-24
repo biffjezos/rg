@@ -7,7 +7,8 @@
    No diffs: the gate reads the commits.
 4. `ALLOW <sha>`: the commit is cleared. Do not open a PR yet: keep stacking the
    next steps on the same branch, each reviewed the same way. Open one PR when
-   the milestone below is complete and allowed and checks are green; then no
+   the milestone below is complete and allowed, the build of that commit has
+   succeeded and the gate has approved it (do not ask the owner); then no
    further push to that branch. Never merge. `HOLD`: fix in new commits.
    Every verdict uses [the verdict template](templates/verdict.md): duplication,
    de-coupling and security, also when not applicable.
