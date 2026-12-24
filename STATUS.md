@@ -8,7 +8,7 @@
 | Repository | Now | Next |
 |---|---|---|
 | hmmly-media | PR #11 merged | idle until asked |
-| hmmly-ml | CUDA training merged (never run on a card) | optimize for Pascal (training, then CUDA EnCodec) |
+| hmmly-ml | CUDA EnCodec encoder and decoder in progress | training kernel speedups, later |
 | hmmly-security | PR #2 merged, HS256 gone | owner installs CI workflows, then tag v0.7.0 |
 | fahrstuhlmusik | Rust training merged (PR #29); tunnel fix allowed, PR to merge | card test; generation and one model selection |
 | scriptonait | License removal allowed (131d6b8), push pending | server token change; adopt libraries |
