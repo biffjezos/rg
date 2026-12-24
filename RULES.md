@@ -23,6 +23,7 @@ repository's default branch.
 - Own code carries no license field and no license file. Third-party notices
   and dependency license checks stay.
 - Open a PR only when all steps are cleared, committed and pushed and the gate
+- Server images are built on main only; a work branch needs no image build before its PR.
   has approved the successful build. Do not ask the owner about it. The owner
   merges; agents never merge.
 - The owner and the gate decide what is next; the gate communicates it to the
