@@ -1,9 +1,22 @@
-# Backend consolidation plan (revision 6)
+# Backend consolidation plan (revision 7)
 
 Shared by scriptonait, fsd-17, bbn, fahrstuhlmusik and the hmmly-* libraries.
 Revisions 4 (2026-12-23), 3 (2026-12-19) and 2 (2026-12-17) are at the top;
 the original draft follows unchanged below them. Where they disagree the newest
 revision wins.
+
+## Revision 7: precision (owner, 2026-12-24)
+
+> Can we support fp32 and half?
+
+Asked: "Should you choose the precision in the app, or should it be picked
+automatically per card?" and "Do you want half for training too, including
+optimizer and weights, despite that risk?"
+
+> pick automatically per card, and yes, half for training too
+
+This replaces "Tensor-core paths require FP32 master weights with
+reduced-precision compute in the trainer" in section 4.
 
 ## Revision 6: next work (owner, 2026-12-24, verbatim)
 
