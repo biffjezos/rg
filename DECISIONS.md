@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-24 | owner (relayed by fahrstuhlmusik) | fahrstuhlmusik has no hard-coded default models or sizes. The user selects settings where options exist; an only option is selected. The model library stays empty until a URL with models is entered. Done before server step 3. |
 | 2026-12-24 | owner | The UI is not deployed to Railway now. fahrstuhlmusik's web page keeps using the server token for now. |
 | 2026-12-24 | owner | The owner and the gate decide what is next; the gate communicates it to the agents. The task order given to hmmly-ml and fahrstuhlmusik stands. |
 | 2026-12-24 | owner | A PR is opened only after the gate has approved the successful build; agents do not ask the owner about it. |
