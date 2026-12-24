@@ -2,6 +2,8 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-24 | owner (relayed by hmmly-ml) | "Proceed with the support of other precisions and other stuff that other classes of GPU support. Squeeze in the renaming." |
+| 2026-12-24 | gate | fp16/bf16 matrix products through cuBLAS in hmmly-compute-cublas; Pascal stays fp32; own tensor-core kernels only if a benchmark beats it. |
 | 2026-12-24 | owner (relayed by fahrstuhlmusik) | No "triphop" or similar names anywhere; widely used terms instead of invented ones such as "Full-Song model". |
 | 2026-12-24 | gate | Names: MusicTransformer, architecture ID music-transformer-v1, no alias; renamed before any training. |
 | 2026-12-24 | owner (relayed by fahrstuhlmusik) | Each trainer, existing and future, has its own set of properties and the app shows only the relevant settings. |
