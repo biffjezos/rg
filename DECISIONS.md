@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-24 | owner | "As long as the app isn't stable and not really tested we stay with cuda 12.9.x only if i know everything works we may unsupport pascal cards or better, find a way to support cards with <13 and those who need 13". |
 | 2026-12-24 | owner | "For now keep gpu code in cuda c++ but put the rust version to the list of items, not a priority but would be nice (when everything else is done) (...) If it's rust-only and it benchmarks good vs. c++ we just use an existing lib for now and move on from that point in the future". |
 | 2026-12-24 | owner | "yes, add TF32 now and FP8 after the card test. Tell me when hmml-ml and fahrstuhlmusik is ready for a test (...) then let them try to optimize the code, own kernels". |
 | 2026-12-24 | owner (relayed by hmmly-ml) | Order: cuBLAS first; then fahrstuhlmusik trains on it and the consolidation plan is finished; then own kernels. |
