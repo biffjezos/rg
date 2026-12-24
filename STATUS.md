@@ -23,7 +23,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | Repository | Now |
 |---|---|
 | hmmly-media | PR #11 merged, idle |
-| hmmly-ml | PR #31 merged (fp16 loss scaling, multi-GPU training, card listing); next item with the owner |
+| hmmly-ml | PR #31 merged (fp16 loss scaling, multi-GPU training, card listing); next: server parts for model files |
 | hmmly-security | PR #2 merged; no CI workflow and no v0.7.0 tag yet |
 | fahrstuhlmusik | PR #45 merged (uses hmmly-ml PR #30; page published after the image build; server steps 1-6, no default models, cuBLAS, `/health`) |
 | scriptonait | PR #108 merged; paused |
