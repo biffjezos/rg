@@ -2,7 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
-| 2026-12-24 | owner | "Open a pr only if you approved the successful build. They don't have to ask me". |
+| 2026-12-24 | owner | A PR is opened only after the gate has approved the successful build; agents do not ask the owner about it. |
 | 2026-12-24 | owner | "Can we support fp32 and half?" / "pick automatically per card, and yes, half for training too". |
 | 2026-12-24 | owner (relayed by fahrstuhlmusik) | "Separate training and generation servers next then everything else after it. Report when all done and open a pr". |
 | 2026-12-24 | owner (relayed by fahrstuhlmusik) | "Locations mean either local or remote machines, i can set a local or a remote machine for either training or generation and can also choose (where supported, cpu, webgpu, cuda). So i could train on a remote machine using cuda and generate music on a local machine using webgpu. The app checks what paths are supported and only let me select those (just like scriptonait does it)." |

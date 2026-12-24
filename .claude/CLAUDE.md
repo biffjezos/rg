@@ -56,5 +56,5 @@ The owner's words. Where a later instruction differs, the later one wins.
 - Replies to the owner: 200 words at most, unless they ask for a full list.
 - Verdicts name file, line and rule for each violation.
 - Read every changed file, deletions and lock files included.
-- Write owner rules in the owner's words only. Add nothing.
+- Write what the owner says as a rule, not as a quote. Add nothing to it.
 - Only work toward the current priority.

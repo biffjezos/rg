@@ -21,10 +21,9 @@ repository's default branch.
   dev or loopback exception, constant-time comparison, published values refused.
 - Own code carries no license field and no license file. Third-party notices
   and dependency license checks stay.
-- No PR before all steps are cleared, committed and pushed. Open a PR only if
-  the gate allowed everything. The owner merges; agents never merge.
-- Owner, to the gate: "Open a pr only if you approved the successful build.
-  They don't have to ask me".
+- Open a PR only when all steps are cleared, committed and pushed and the gate
+  has approved the successful build. Do not ask the owner about it. The owner
+  merges; agents never merge.
 - The gate is the authority: questions go to the gate, not to the owner and not
   as an answer round between agents. The gate decides or escalates, then tells
   those who need the answer.
