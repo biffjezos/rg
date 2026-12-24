@@ -4,10 +4,10 @@
 
 | Item | Who | State |
 |---|---|---|
-| Attention and audio encoding through cuBLAS | hmmly-ml, then fahrstuhlmusik | hmmly-ml done (PR #29 merged); fahrstuhlmusik open |
+| Attention and audio encoding through cuBLAS | hmmly-ml, then fahrstuhlmusik | done (hmmly-ml PR #29, fahrstuhlmusik PR #42); untested on a card |
 | Norms, position encoding, activation, loss, optimizers, stored weights | hmmly-ml | open |
 | Server parts (shared server, session, storage) | fahrstuhlmusik, hmmly-ml | steps 1-5 allowed; model files as artifacts open |
-| Shared deployment approach | fahrstuhlmusik first | in PR #42; see deploy/README.md |
+| Shared deployment approach | fahrstuhlmusik first | done in fahrstuhlmusik (PR #42); see deploy/README.md |
 | Updated README for fahrstuhlmusik | fahrstuhlmusik | open |
 | Different locations and backends for training and generation | fahrstuhlmusik, hmmly-ml | separate training and generation servers first; then backends |
 | More than one GPU for training and generation | hmmly-ml, fahrstuhlmusik | open |
@@ -25,7 +25,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | hmmly-media | PR #11 merged, idle |
 | hmmly-ml | PR #29 merged; half precision on CUDA next |
 | hmmly-security | PR #2 merged; no CI workflow and no v0.7.0 tag yet |
-| fahrstuhlmusik | PR #42 open (server steps 1-6, no default models, cuBLAS repin), waiting for the owner to merge |
+| fahrstuhlmusik | PR #42 merged (server steps 1-6, no default models, cuBLAS); `/health` rename on its branch |
 | scriptonait | PR #108 merged; paused |
 | fsd-17 | test token change requested, not merged; paused |
 | bbn | paused |

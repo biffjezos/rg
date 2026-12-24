@@ -1,6 +1,6 @@
 # One deployment approach for app servers
 
-Source: fahrstuhlmusik `83fbbae`, not merged yet. Replace `<commit>` with the merge commit once it is.
+Source: fahrstuhlmusik `f2da901` (PR #42). Use it as `<commit>`.
 
 ## Build
 `.github/workflows/image.yml` in fahrstuhlmusik is the one image workflow. Call it, pinned to a commit:
@@ -26,7 +26,7 @@ Source: fahrstuhlmusik `83fbbae`, not merged yet. Replace `<commit>` with the me
 | `CLOUDFLARE_TUNNEL` | `quick` for a temporary HTTPS address, empty for none; a failed tunnel does not stop the server |
 
 ## Server
-- `GET /healthz` without token: `{"ok":true,"status":"ok","build":"<id>",...}`. Every other route needs `Authorization: Bearer <API_TOKEN>`.
+- `GET /health` without token: `{"ok":true,"status":"ok","build":"<id>",...}`. Every other route needs `Authorization: Bearer <API_TOKEN>`.
 - The entrypoint prints the build, refuses an empty `API_TOKEN`, keeps the token out of the tunnel process, prints `Server address: https://...` and execs the server.
 
 ## Hosts
