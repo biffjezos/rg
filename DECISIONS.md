@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-23 | owner | The build number is always the short commit ID (not a run counter). |
 | 2026-12-23 | owner | "I want that the deploy workflow is always the same. Build number (NOT HAND CODED!), same [...] deploy for vast.ai or for railway. ONE SINGLE APPROACH." Added to RULES.md. |
 | 2026-12-23 | owner | fahrstuhlmusik keeps the Spectral Analysis code. Its UI either supports both models, showing only the selected one's settings, or drops Spectral Analysis. |
 | 2026-12-23 | owner | Speed optimization of the CUDA code is finished before the owner trains or generates. The GPU check times training steps so it can be tuned from one click. |
