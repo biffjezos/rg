@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-24 | owner (relayed by fahrstuhlmusik) | "Separate training and generation servers next then everything else after it. Report when all done and open a pr". |
 | 2026-12-24 | owner (relayed by fahrstuhlmusik) | "Locations mean either local or remote machines, i can set a local or a remote machine for either training or generation and can also choose (where supported, cpu, webgpu, cuda). So i could train on a remote machine using cuda and generate music on a local machine using webgpu. The app checks what paths are supported and only let me select those (just like scriptonait does it)." |
 | 2026-12-24 | owner | "Ok. We work the - attention and audio encodinh through cuBLAS - norms, position, encoding, activation, loss, optimizers and stred weights, - the server parts, - a shared deployment approach, - an updated readme for fahrstuhlmusik - supporting different locations and backends for training and generation separately - supporting more than one gpu for training and generation next. Scriptonait's, fsd-17 and bbn importing the new libs come on another day. I want to make sure all apps follow the same standadized approach." |
 | 2026-12-24 | owner | "As long as the app isn't stable and not really tested we stay with cuda 12.9.x only if i know everything works we may unsupport pascal cards or better, find a way to support cards with <13 and those who need 13". |
