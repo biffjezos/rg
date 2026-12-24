@@ -10,7 +10,7 @@
 | Shared deployment approach | fahrstuhlmusik first | done in fahrstuhlmusik (PR #42); see deploy/README.md |
 | Updated README for fahrstuhlmusik | fahrstuhlmusik | open |
 | Different locations and backends for training and generation | fahrstuhlmusik, hmmly-ml | separate training and generation servers first; then backends |
-| More than one GPU for training and generation | hmmly-ml, fahrstuhlmusik | open |
+| More than one GPU for training and generation | hmmly-ml, fahrstuhlmusik | library done (hmmly-ml PR #31), never run on two cards; fahrstuhlmusik next |
 
 After the RTX 5090 card test: FP8, own kernels.
 scriptonait, fsd-17 and bbn importing the new libraries: another day.
@@ -23,7 +23,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | Repository | Now |
 |---|---|
 | hmmly-media | PR #11 merged, idle |
-| hmmly-ml | PR #30 merged (half precision on CUDA, `/health`); next: fp16 dynamic loss scaling, then multi-GPU |
+| hmmly-ml | PR #31 merged (fp16 loss scaling, multi-GPU training, card listing); next item with the owner |
 | hmmly-security | PR #2 merged; no CI workflow and no v0.7.0 tag yet |
 | fahrstuhlmusik | PR #45 merged (uses hmmly-ml PR #30; page published after the image build; server steps 1-6, no default models, cuBLAS, `/health`) |
 | scriptonait | PR #108 merged; paused |
