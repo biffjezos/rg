@@ -9,7 +9,7 @@
 | Server parts (shared server, session, storage) | fahrstuhlmusik, hmmly-ml | open |
 | Shared deployment approach | fahrstuhlmusik first | open |
 | Updated README for fahrstuhlmusik | fahrstuhlmusik | open |
-| Different locations and backends for training and generation | - | waiting on owner: meaning |
+| Different locations and backends for training and generation | hmmly-ml, fahrstuhlmusik | proposal first |
 | More than one GPU for training and generation | hmmly-ml, fahrstuhlmusik | open |
 
 After the RTX 5090 card test: FP8, own kernels.
