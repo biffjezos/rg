@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-24 | owner | "yes, add TF32 now and FP8 after the card test. Tell me when hmml-ml and fahrstuhlmusik is ready for a test (...) then let them try to optimize the code, own kernels". |
 | 2026-12-24 | owner (relayed by hmmly-ml) | Order: cuBLAS first; then fahrstuhlmusik trains on it and the consolidation plan is finished; then own kernels. |
 | 2026-12-24 | owner | "if the precisions, and tensors are supported not the bare minimum I'll rent a gpu" (RTX 5090). |
 | 2026-12-24 | owner | "I will rent a better gpu of a different class later if they are supported maybe a rtx 5090 whenever i rent a new class gpu i do the gpu test so te kernel optimizations can be written". |
