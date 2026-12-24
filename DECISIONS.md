@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-24 | owner (relayed by fahrstuhlmusik) | Each trainer, existing and future, has its own set of properties and the app shows only the relevant settings. |
 | 2026-12-24 | owner (relayed by hmmly-ml) | "Move the kernel optimizations to a later stage. Implement cuda encodec first". |
 | 2026-12-23 | owner | The build number is always the short commit ID (not a run counter). |
 | 2026-12-23 | owner | "I want that the deploy workflow is always the same. Build number (NOT HAND CODED!), same [...] deploy for vast.ai or for railway. ONE SINGLE APPROACH." Added to RULES.md. |
