@@ -25,7 +25,8 @@ repository's default branch.
 - Open a PR only when all steps are cleared, committed and pushed and the gate
   has approved the successful build. Do not ask the owner about it. The owner
   merges; agents never merge.
-- Server images are built on main only; a work branch needs no image build before its PR.
+- No images are built on work branches. If a build on main or a work branch
+  fails, the repository's agent picks it up and fixes it.
 - The owner and the gate decide what is next; the gate communicates it to the
   agents.
 - The gate is the authority: questions go to the gate, not to the owner and not

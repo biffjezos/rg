@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-24 | owner | No images are built on work branches. If a build on main or a work branch fails, the agents pick it up and fix it. |
 | 2026-12-24 | owner (relayed by fahrstuhlmusik) | Server images are needed on main only. No image build on a work branch before a PR. |
 | 2026-12-24 | owner (relayed by fahrstuhlmusik) | The health route is `/health`, in every app and in the server library. No alias. |
 | 2026-12-24 | owner (relayed by fahrstuhlmusik) | fahrstuhlmusik has no hard-coded default models or sizes. The user selects settings where options exist; an only option is selected. The model library stays empty until a URL with models is entered. Done before server step 3. |
