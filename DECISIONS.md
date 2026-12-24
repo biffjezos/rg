@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-23 | owner | fahrstuhlmusik keeps the Spectral Analysis code. Its UI either supports both models, showing only the selected one's settings, or drops Spectral Analysis. |
 | 2026-12-23 | owner | Speed optimization of the CUDA code is finished before the owner trains or generates. The GPU check times training steps so it can be tuned from one click. |
 | 2026-12-23 | owner | Only audio work toward fahrstuhlmusik training on a Pascal GPU and music generation. Text and document work has zero priority and stops. |
 | 2026-12-23 | owner (relayed by fahrstuhlmusik) | The first training run on a Pascal card uses Rust only: EnCodec encoder and CUDA training from hmmly-ml, then fahrstuhlmusik deletes its Python. |
