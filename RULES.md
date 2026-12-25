@@ -24,6 +24,9 @@ repository's default branch.
   dev or loopback exception, constant-time comparison, published values refused.
 - Own code carries no license field and no license file. Third-party notices
   and dependency license checks stay.
+- Standing permission from the owner for every agent: push its work branch,
+  open a PR once the gate has allowed the commit, and switch on auto-merge,
+  without asking the owner each time. Never merge by hand.
 - Open a PR only when all steps are cleared, committed and pushed and the gate
   has approved the successful build. Do not ask the owner about it. Agents never
   merge by hand.
