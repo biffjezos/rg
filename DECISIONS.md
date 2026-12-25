@@ -69,3 +69,6 @@
 | 2026-12-25 | owner | hmmly-security, login included, is postponed; it matters only to bbn for now. |
 | 2026-12-25 | owner | fsd-17 uses the shared libraries first, then GPU training and generation. From hmmly-security it takes bearer tokens only. No fsd-17 coding before the owner and the gate have talked. |
 | 2026-12-25 | gate | fahrstuhlmusik backends: server CPU, CUDA, Vulkan; browser CPU, WebGPU; several cards on wgpu too; M4A/MP4 stays with the browser decoder. |
+| 2026-12-25 | owner | fsd-17: the server may process fewer than all camera frames; the 3D view on the client stays fluid; the update rate is a user setting. |
+| 2026-12-25 | owner | fsd-17: live camera and video files both stay; real-time building of the walked world is the goal; mobile data use is not a concern. |
+| 2026-12-25 | owner | fsd-17: works on any phone with one camera and common sensors; useful phone abilities are reported to the server and, optionally automatically, the best is used. |

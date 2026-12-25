@@ -22,6 +22,9 @@ Postponed: hmmly-security, login included. scriptonait and bbn: another day.
 
 fsd-17 goals after the libraries: near real-time generation on a remote GPU; more detailed depth
 and segmentation maps and 3D world; fill holes and estimate unseen backsides of objects.
+Requirements: walking and cycling speed; the server may compute only a few frames per second
+while the 3D view on the client stays fluid; update rate is a user setting; live camera and video
+files both stay; any phone with one camera, extra phone abilities used when present.
 
 ## First card test (owner, GTX 1070, relayed by hmmly-ml)
 All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.7 s per step (12 layers, width 768, context 4500).
