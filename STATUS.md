@@ -4,6 +4,7 @@
 
 | # | Item | Who | State |
 |---|---|---|---|
+| 0 | Every app moves its data-preparation code to hmmly-media and deletes its copy. Ahead of everything below; the owner's tests come last | hmmly-media, all app agents | inventory requested |
 | 1 | Half precision on wgpu (part 6 of 6) | hmmly-ml | done (PR #43), untested on a card |
 | 1 | Cleanup, as soon as possible: D-10, D-11, D-13 (D-14 when LLM generation moves; D-04 done, PR #46) | hmmly-ml | after part 6 |
 | 1 | All code for fahrstuhlmusik, small fixes included, before the owner tests | fahrstuhlmusik | started |
@@ -33,13 +34,13 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 
 | Repository | Now |
 |---|---|
-| hmmly-media | PR #12 merged; idle |
-| hmmly-ml | PR #48 merged (D-11); then one codec interface, automatic precision, data preparation, several cards on wgpu |
-| hmmly-security | PR #5 merged (main 7e5bf0e, CI in place); moving bbn's security code here: ticket move on hold; no v0.7.0 tag yet |
-| fahrstuhlmusik | PR #54 merged and published (step 2: choice of server backend); server token via hmmly-security next, then browser generation |
-| scriptonait | PR #108 merged; paused |
-| fsd-17 | test token change requested, not merged; paused |
-| bbn | PRs #154 (dependency cleanup) and #155 (CI and lint step 1) merged |
+| hmmly-media | PR #13 merged; data-preparation parts next |
+| hmmly-ml | PRs #48, #49 merged; then one codec interface, automatic precision, data preparation, several cards on wgpu |
+| hmmly-security | PR #6 merged; PR #7 open (moving bbn's security code here); no v0.7.0 tag yet |
+| fahrstuhlmusik | PR #55 merged (server token via hmmly-security); data preparation next |
+| scriptonait | PR #108 merged; data preparation only |
+| fsd-17 | data preparation only |
+| bbn | PRs #154-#156 merged |
 
 ## Waiting on the owner
 

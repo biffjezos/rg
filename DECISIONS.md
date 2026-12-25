@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-25 | owner | Top priority: every app moves its data-preparation code to hmmly-media. The owner's tests come last. The gate reports with the open list when the move is done. |
 | 2026-12-25 | gate | Backends: CPU, CUDA and wgpu (Vulkan, Metal, DX12, browser WebGPU); no ROCm; engine interfaces become async; no fallback. |
 | 2026-12-25 | owner (relayed by fahrstuhlmusik) | Training and generation work both locally and remotely, through all backends. |
 | 2026-12-25 | owner | Every supported card does both training and generation: NVIDIA, AMD, Apple, browser WebGPU. |
