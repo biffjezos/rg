@@ -63,3 +63,8 @@
 | 2026-12-23 | owner | Tokenizers move to hmmly-media. Projects with an MIT license remove it and add no other. |
 | 2026-12-23 | owner | Preprocessing and codecs to hmmly-media, models to hmmly-ml; apps import from the libraries. |
 | 2026-12-25 | gate | wgpu half precision: fp16/bf16 are stored as 16 bits (weights and training moments), arithmetic is f32, on every card and browser. Native f16 arithmetic waits for the kernel optimization stage. |
+| 2026-12-25 | owner | fahrstuhlmusik: all code, small fixes included, is finished before the card tests (Pascal and RTX 5090 remote, local generation and training). |
+| 2026-12-25 | owner | Once fahrstuhlmusik is done, the gate and its agent review the code again for security, coupling and duplication, before own kernels. |
+| 2026-12-25 | owner | Cleanup debts are worked on as soon as possible. |
+| 2026-12-25 | owner | hmmly-security, login included, is postponed; it matters only to bbn for now. |
+| 2026-12-25 | owner | fsd-17 uses the shared libraries first, then GPU training and generation. From hmmly-security it takes bearer tokens only. No fsd-17 coding before the owner and the gate have talked. |

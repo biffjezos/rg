@@ -1,19 +1,26 @@
-# Status (2026-12-24)
+# Status (2026-12-25)
 
-## Next (owner, 2026-12-24; see DECISIONS.md and plan revision 6)
+## Next (order set by the owner, 2026-12-25)
 
-| Item | Who | State |
-|---|---|---|
-| Attention and audio encoding through cuBLAS | hmmly-ml, then fahrstuhlmusik | done (hmmly-ml PR #29, fahrstuhlmusik PR #42); untested on a card |
-| Norms, position encoding, activation, loss, optimizers, stored weights | hmmly-ml | half precision on CUDA done (hmmly-ml PR #30), untested on a card; rest open |
-| Server parts (shared server, session, storage) | fahrstuhlmusik, hmmly-ml | steps 1-5 allowed; artifact storage and routes done (hmmly-ml PR #32); latest-version lookup done (hmmly-ml PR #33); artifact-only router and single-version delete done (hmmly-ml PR #34); fahrstuhlmusik adopted it (PR #48) |
-| Shared deployment approach | fahrstuhlmusik first | done in fahrstuhlmusik (PR #42); see deploy/README.md |
-| Updated README for fahrstuhlmusik | fahrstuhlmusik | open |
-| Different locations and backends for training and generation | fahrstuhlmusik, hmmly-ml | separate training and generation servers first; then backends |
-| More than one GPU for training and generation | hmmly-ml, fahrstuhlmusik | done (hmmly-ml PR #31, fahrstuhlmusik PR #46), never run on a card |
+| # | Item | Who | State |
+|---|---|---|---|
+| 1 | Half precision on wgpu (part 6 of 6) | hmmly-ml | change requested at 3ca056e |
+| 1 | Cleanup, as soon as possible: D-04, D-10, D-11, D-13 (D-14 when LLM generation moves) | hmmly-ml | after part 6 |
+| 1 | All code for fahrstuhlmusik, small fixes included, before the owner tests | fahrstuhlmusik | started |
+| 2 | Owner tests: a Pascal card and an RTX 5090 remote; a few local generation and training tests | owner | after 1 |
+| 3 | Go through fahrstuhlmusik once more with its agent for improvements in security, coupling and duplication | gate, fahrstuhlmusik | after 2 is ready |
+| 4 | Own kernels and FP8 | hmmly-ml | after 3 and the RTX 5090 test |
+| 5 | fsd-17: use the shared libraries (bearer tokens only from hmmly-security) | fsd-17 | no coding before the owner and the gate have talked |
+| 6 | fsd-17: training and generation on a GPU | fsd-17 | same; data transfer to be discussed first |
 
-After the RTX 5090 card test: FP8, own kernels.
-scriptonait, fsd-17 and bbn importing the new libraries: another day.
+Done, untested on a card: attention and audio encoding through cuBLAS; half precision for
+norms, position encoding, activation, loss, optimizers and stored weights on CUDA; server
+parts; more than one GPU. The shared deployment approach is done in fahrstuhlmusik (deploy/README.md).
+
+Postponed: hmmly-security, login included. scriptonait and bbn: another day.
+
+fsd-17 goals after the libraries: near real-time generation on a remote GPU; more detailed depth
+and segmentation maps and 3D world; fill holes and estimate unseen backsides of objects.
 
 ## First card test (owner, GTX 1070, relayed by hmmly-ml)
 All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.7 s per step (12 layers, width 768, context 4500).
