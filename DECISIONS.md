@@ -74,3 +74,5 @@
 | 2026-12-25 | owner | fsd-17: works on any phone with one camera and common sensors; useful phone abilities are reported to the server and, optionally automatically, the best is used. |
 | 2026-12-25 | owner | fsd-17 work starts only after fahrstuhlmusik is finished, reviewed again and tested by the owner. |
 | 2026-12-25 | owner | All apps use the shared crates of hmmly-security (formerly hmmly-auth, hmmly-keys, hmmly-verification) where applicable. fsd-17, scriptonait and fahrstuhlmusik take only bearer tokens: no login, no encryption. bbn keeps what it does today and only changes its imports. No app loses security in the switch. |
+| 2026-12-25 | owner | fahrstuhlmusik switches to hmmly-security now, before the owner's tests. |
+| 2026-12-25 | owner | fahrstuhlmusik, scriptonait and fsd-17 protect their servers with one shared token solution of the highest security tokens allow: the user enters the token, the server checks it. |
