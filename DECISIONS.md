@@ -73,3 +73,4 @@
 | 2026-12-25 | owner | fsd-17: live camera and video files both stay; real-time building of the walked world is the goal; mobile data use is not a concern. |
 | 2026-12-25 | owner | fsd-17: works on any phone with one camera and common sensors; useful phone abilities are reported to the server and, optionally automatically, the best is used. |
 | 2026-12-25 | owner | fsd-17 work starts only after fahrstuhlmusik is finished, reviewed again and tested by the owner. |
+| 2026-12-25 | owner | All apps use the shared crates of hmmly-security (formerly hmmly-auth, hmmly-keys, hmmly-verification) where applicable. fsd-17, scriptonait and fahrstuhlmusik take only bearer tokens: no login, no encryption. bbn keeps what it does today and only changes its imports. No app loses security in the switch. |
