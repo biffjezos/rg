@@ -4,7 +4,7 @@
 
 | # | Item | Who | State |
 |---|---|---|---|
-| 1 | Half precision on wgpu (part 6 of 6) | hmmly-ml | change requested at 3ca056e |
+| 1 | Half precision on wgpu (part 6 of 6) | hmmly-ml | done (PR #43), untested on a card |
 | 1 | Cleanup, as soon as possible: D-04, D-10, D-11, D-13 (D-14 when LLM generation moves) | hmmly-ml | after part 6 |
 | 1 | All code for fahrstuhlmusik, small fixes included, before the owner tests | fahrstuhlmusik | started |
 | 2 | Owner tests: a Pascal card and an RTX 5090 remote; a few local generation and training tests | owner | after 1 |
@@ -34,7 +34,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | Repository | Now |
 |---|---|
 | hmmly-media | PR #12 merged (spectrogram and EnCodec input conversion); idle |
-| hmmly-ml | PR #42 merged (model move done; all-backends step 5 of 6: training on wgpu, fp32 only); half precision on wgpu next |
+| hmmly-ml | PR #43 merged (all backends, part 6 of 6: half storage on wgpu); card detection for wgpu, then cleanup |
 | hmmly-security | PR #2 merged; no CI workflow and no v0.7.0 tag yet |
 | fahrstuhlmusik | PR #49 merged (Spectral and Transformer model code now come from hmmly-ml) |
 | scriptonait | PR #108 merged; paused |
