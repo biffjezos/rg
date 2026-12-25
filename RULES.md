@@ -64,3 +64,4 @@ repository's default branch.
   version. A new or touched workflow step follows this.
 - New dependencies, lint allows and license exceptions are stated in the review
   request with a reason.
+- Reports and messages between agents use the standard templates in templates/: verdict, review request, question, progress report.
