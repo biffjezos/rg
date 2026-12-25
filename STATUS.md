@@ -6,7 +6,7 @@
 |---|---|---|
 | Attention and audio encoding through cuBLAS | hmmly-ml, then fahrstuhlmusik | done (hmmly-ml PR #29, fahrstuhlmusik PR #42); untested on a card |
 | Norms, position encoding, activation, loss, optimizers, stored weights | hmmly-ml | half precision on CUDA done (hmmly-ml PR #30), untested on a card; rest open |
-| Server parts (shared server, session, storage) | fahrstuhlmusik, hmmly-ml | steps 1-5 allowed; artifact storage and routes done (hmmly-ml PR #32); latest-version lookup done (hmmly-ml PR #33); fahrstuhlmusik adoption next |
+| Server parts (shared server, session, storage) | fahrstuhlmusik, hmmly-ml | steps 1-5 allowed; artifact storage and routes done (hmmly-ml PR #32); latest-version lookup done (hmmly-ml PR #33); artifact-only router and single-version delete done (hmmly-ml PR #34); fahrstuhlmusik adoption in work |
 | Shared deployment approach | fahrstuhlmusik first | done in fahrstuhlmusik (PR #42); see deploy/README.md |
 | Updated README for fahrstuhlmusik | fahrstuhlmusik | open |
 | Different locations and backends for training and generation | fahrstuhlmusik, hmmly-ml | separate training and generation servers first; then backends |
@@ -23,7 +23,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | Repository | Now |
 |---|---|
 | hmmly-media | PR #11 merged, idle |
-| hmmly-ml | PR #32 merged (model files stored and served as streams, list, delete); PR #33 merged (latest-version lookup) |
+| hmmly-ml | PR #32 merged (model files stored and served as streams, list, delete); PR #34 merged (artifact storage complete for fahrstuhlmusik) |
 | hmmly-security | PR #2 merged; no CI workflow and no v0.7.0 tag yet |
 | fahrstuhlmusik | PR #47 merged (user selects graphics cards for training and generation; a finished job removes only the audio it trained on; uses hmmly-ml PR #31) |
 | scriptonait | PR #108 merged; paused |
