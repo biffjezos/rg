@@ -64,18 +64,19 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 - D-01: scriptonait keeps copies of library code (for example bench.rs).
 - D-05: closed (hmmly-ml uses hmmly-tokenizer).
 - D-06: model configuration copy in hmmly-ml until scriptonait adopts it.
-- D-07: scriptonait keeps prep.rs until it adopts hmmly-text.
-- D-08: scriptonait keeps screenplay.rs until it adopts hmmly-text.
-- D-09: scriptonait keeps mix.rs until it adopts hmmly-text.
+- D-07: closed (scriptonait PR #112).
+- D-08: closed (scriptonait PR #111).
+- D-09: closed (scriptonait PR #111).
 - D-13: Miri is off (owner). Re-enable when fahrstuhlmusik works and run it over everything added meanwhile.
 - D-14: LLM generation must reuse the audio sampler (one shared one) when it moves to hmmly-ml.
-- D-18: fahrstuhlmusik keeps its own audio file decoding until it adopts hmmly-audio.
-- D-19: scriptonait keeps its copy of the generated-text checks until it adopts hmmly-text.
+- D-18: closed (fahrstuhlmusik PR #59).
+- D-19: closed (scriptonait PR #111).
 - D-21: scriptonait keeps its instruction-format code until it adopts hmmly-instruct.
 - D-22: scriptonait keeps its corpus code until it adopts hmmly-corpus.
 - D-23: PDF text and the other scriptonait document preparation move to hmmly-media, PDF with bounded recursion; BSD-3 is allowed for encoding_rs only (DECISIONS).
 - D-24: closed (fahrstuhlmusik uses hmmly-ml's model-file code since PR #49).
 - D-26: closed (model code moved to hmmly-ml: hmmly-ml PRs #35-#37, fahrstuhlmusik PR #49).
+- D-27: hmmly-doc html_to_text drops text after a stray </p> or </br> inside an unclosed <svg> (old parser); fix with hmmly-media's next parser update.
 
 ## Later (after everything else)
 - Rust GPU code instead of CUDA C++. Candidates seen 2026-12-24: NVIDIA cuda-rust (cuTile Rust, cuda-oxide), both early stage; cuTile Rust needs Ampere or newer.
