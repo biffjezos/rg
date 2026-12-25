@@ -72,3 +72,4 @@
 | 2026-12-25 | owner | fsd-17: the server may process fewer than all camera frames; the 3D view on the client stays fluid; the update rate is a user setting. |
 | 2026-12-25 | owner | fsd-17: live camera and video files both stay; real-time building of the walked world is the goal; mobile data use is not a concern. |
 | 2026-12-25 | owner | fsd-17: works on any phone with one camera and common sensors; useful phone abilities are reported to the server and, optionally automatically, the best is used. |
+| 2026-12-25 | owner | fsd-17 work starts only after fahrstuhlmusik is finished, reviewed again and tested by the owner. |

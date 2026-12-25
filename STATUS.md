@@ -10,7 +10,7 @@
 | 2 | Owner tests: a Pascal card and an RTX 5090 remote; a few local generation and training tests | owner | after 1 |
 | 3 | Go through fahrstuhlmusik once more with its agent for improvements in security, coupling and duplication | gate, fahrstuhlmusik | after 2 is ready |
 | 4 | Own kernels and FP8 | hmmly-ml | after 3 and the RTX 5090 test |
-| 5 | fsd-17: use the shared libraries (bearer tokens only from hmmly-security) | fsd-17 | no coding before the owner and the gate have talked |
+| 5 | fsd-17: use the shared libraries (bearer tokens only from hmmly-security) | fsd-17 | waits for items 1-3 and the owner's tests; then the owner and the gate talk |
 | 6 | fsd-17: training and generation on a GPU | fsd-17 | same; data transfer to be discussed first |
 
 Done, untested on a card: attention and audio encoding through cuBLAS; half precision for
