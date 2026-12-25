@@ -77,3 +77,4 @@
 | 2026-12-25 | owner | fahrstuhlmusik switches to hmmly-security now, before the owner's tests. |
 | 2026-12-25 | owner | fahrstuhlmusik, scriptonait and fsd-17 protect their servers with one shared token solution of the highest security tokens allow: the user enters the token, the server checks it. |
 | 2026-12-25 | owner | Reuse what the shared libraries already have (rate limiting included) at the highest standard. The gate decides such questions itself. |
+| 2026-12-25 | owner | bbn's security code moves into hmmly-security now, one pull request per part, into existing crates |
