@@ -52,7 +52,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 - D-21: scriptonait keeps its instruction-format code until it adopts hmmly-instruct.
 - D-22: scriptonait keeps its corpus code until it adopts hmmly-corpus.
 - D-23: document extraction stays in scriptonait: the PDF library can abort the process on a crafted file, and licences are undecided.
-- D-24: fahrstuhlmusik keeps its own model-file code beside hmmly-ml's until it adopts training.
+- D-24: closed (fahrstuhlmusik uses hmmly-ml's model-file code since PR #49).
 - D-26: closed (model code moved to hmmly-ml: hmmly-ml PRs #35-#37, fahrstuhlmusik PR #49).
 
 ## Later (after everything else)
