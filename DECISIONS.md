@@ -83,3 +83,4 @@
 | 2026-12-25 | owner | bbn's security code moves into hmmly-security now, one pull request per part, into existing crates |
 | 2026-12-25 | owner | The rules in rg are the only source of truth; agents do not ask the owner to open a PR. |
 | 2026-12-25 | owner | GitHub auto-merges a PR once all required checks pass; the `approved` check passes only for commits the gate listed. |
+| 2026-12-25 | owner | BSD-3-Clause is allowed for the encoding_rs crate only (per-crate exception); the general allow list is unchanged. |
