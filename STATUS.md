@@ -33,7 +33,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 
 | Repository | Now |
 |---|---|
-| hmmly-media | PR #11 merged, idle |
+| hmmly-media | PR #12 merged (spectrogram and EnCodec input conversion); idle |
 | hmmly-ml | PR #42 merged (model move done; all-backends step 5 of 6: training on wgpu, fp32 only); half precision on wgpu next |
 | hmmly-security | PR #2 merged; no CI workflow and no v0.7.0 tag yet |
 | fahrstuhlmusik | PR #49 merged (Spectral and Transformer model code now come from hmmly-ml) |
