@@ -2,6 +2,7 @@
 
 | Date | By | Decision |
 |---|---|---|
+| 2026-12-25 | owner (relayed by fahrstuhlmusik) | Training and generation work both locally and remotely, through all backends. |
 | 2026-12-25 | owner | Every supported card does both training and generation: NVIDIA, AMD, Apple, browser WebGPU. |
 | 2026-12-25 | owner | Move the model code left in fahrstuhlmusik into hmmly-ml, then support non-NVIDIA cards, both before the card test. |
 | 2026-12-24 | owner | hmmly-ml next: the server parts for model files, before CPU and WebGPU backends. |
