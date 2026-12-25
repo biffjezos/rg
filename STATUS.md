@@ -20,8 +20,8 @@ Owner: agents not needed for the very next step are paused; the gate wakes them.
 
 | Step | Who | State |
 |---|---|---|
-| a | hmmly-ml: pin of hmmly-media 038273c | allowed (9f594dd), not merged |
-| b | fahrstuhlmusik: dataset rules and spectral input | ready locally, waits for a |
+| a | hmmly-ml: pin of hmmly-media 038273c | done (PR #52) |
+| b | fahrstuhlmusik: dataset rules and spectral input | active |
 | c | hmmly-media: saved documents, adjustable page limit, PDF | paused |
 | d | scriptonait: adopt the rest | paused; 7869c87 open (PR #111), 1c3d0b5 allowed, not opened |
 | e | fsd-17: list and move | paused; list not sent |
