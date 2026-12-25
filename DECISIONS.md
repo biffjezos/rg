@@ -76,3 +76,4 @@
 | 2026-12-25 | owner | All apps use the shared crates of hmmly-security (formerly hmmly-auth, hmmly-keys, hmmly-verification) where applicable. fsd-17, scriptonait and fahrstuhlmusik take only bearer tokens: no login, no encryption. bbn keeps what it does today and only changes its imports. No app loses security in the switch. |
 | 2026-12-25 | owner | fahrstuhlmusik switches to hmmly-security now, before the owner's tests. |
 | 2026-12-25 | owner | fahrstuhlmusik, scriptonait and fsd-17 protect their servers with one shared token solution of the highest security tokens allow: the user enters the token, the server checks it. |
+| 2026-12-25 | owner | Reuse what the shared libraries already have (rate limiting included) at the highest standard. The gate decides such questions itself. |
