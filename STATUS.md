@@ -23,7 +23,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | Repository | Now |
 |---|---|
 | hmmly-media | PR #11 merged, idle |
-| hmmly-ml | PR #32 merged (model files stored and served as streams, list, delete); PR #34 merged (artifact storage complete for fahrstuhlmusik) |
+| hmmly-ml | PR #35 merged (model move step 1 of 3: model file checks and rename); step 2 (Spectral model and CPU) in progress |
 | hmmly-security | PR #2 merged; no CI workflow and no v0.7.0 tag yet |
 | fahrstuhlmusik | PR #48 merged (models and checkpoints in the shared artifact store; users select graphics cards; a finished job removes only the audio it trained on) |
 | scriptonait | PR #108 merged; paused |
