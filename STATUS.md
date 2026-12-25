@@ -76,7 +76,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 - D-23: PDF text and the other scriptonait document preparation move to hmmly-media, PDF with bounded recursion; BSD-3 is allowed for encoding_rs only (DECISIONS).
 - D-24: closed (fahrstuhlmusik uses hmmly-ml's model-file code since PR #49).
 - D-26: closed (model code moved to hmmly-ml: hmmly-ml PRs #35-#37, fahrstuhlmusik PR #49).
-- D-27: hmmly-doc html_to_text drops text after a stray </p> or </br> inside an unclosed <svg> (old parser); fix with hmmly-media's next parser update.
+- D-27: hmmly-doc drops text after a stray </p> inside an unclosed <svg> (html5ever 0.26). Not accepted (owner): fix before scriptonait adopts the HTML part.
 
 ## Later (after everything else)
 - Rust GPU code instead of CUDA C++. Candidates seen 2026-12-24: NVIDIA cuda-rust (cuTile Rust, cuda-oxide), both early stage; cuTile Rust needs Ampere or newer.

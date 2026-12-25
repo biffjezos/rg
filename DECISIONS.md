@@ -86,3 +86,4 @@
 | 2026-12-25 | owner | BSD-3-Clause is allowed for the encoding_rs crate only (per-crate exception); the general allow list is unchanged. |
 | 2026-12-25 | owner | Extracted text shows what the reader sees: scriptonait takes hmmly-text's single decoding of HTML entities; no flag for the old behaviour. |
 | 2026-12-25 | owner | Agents not needed for the very next step are paused and woken when needed. One step after another. |
+| 2026-12-25 | owner | Web pages must be read correctly in all circumstances: no workarounds, no refused pages. hmmly-media moves to the current HTML parser before scriptonait adopts the HTML part; supersedes the readability 0.3 choice. |
