@@ -62,3 +62,4 @@
 | 2026-12-23 | owner | Corpus and text preparation belong to hmmly-media. |
 | 2026-12-23 | owner | Tokenizers move to hmmly-media. Projects with an MIT license remove it and add no other. |
 | 2026-12-23 | owner | Preprocessing and codecs to hmmly-media, models to hmmly-ml; apps import from the libraries. |
+| 2026-12-25 | gate | wgpu half precision: fp16/bf16 are stored as 16 bits (weights and training moments), arithmetic is f32, on every card and browser. Native f16 arithmetic waits for the kernel optimization stage. |
