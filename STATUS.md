@@ -25,7 +25,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | hmmly-media | PR #11 merged, idle |
 | hmmly-ml | PR #38 merged (model move done; all-backends step 1 of 6: async engines, browser build in CI); wgpu Spectral next |
 | hmmly-security | PR #2 merged; no CI workflow and no v0.7.0 tag yet |
-| fahrstuhlmusik | PR #48 merged (models and checkpoints in the shared artifact store; users select graphics cards; a finished job removes only the audio it trained on) |
+| fahrstuhlmusik | PR #49 merged (Spectral and Transformer model code now come from hmmly-ml) |
 | scriptonait | PR #108 merged; paused |
 | fsd-17 | test token change requested, not merged; paused |
 | bbn | paused |
@@ -53,7 +53,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 - D-22: scriptonait keeps its corpus code until it adopts hmmly-corpus.
 - D-23: document extraction stays in scriptonait: the PDF library can abort the process on a crafted file, and licences are undecided.
 - D-24: fahrstuhlmusik keeps its own model-file code beside hmmly-ml's until it adopts training.
-- D-26: fahrstuhlmusik still holds model code that plan revision 4 puts in hmmly-ml: the Spectral model and its CUDA kernels, and the Transformer model's shape, file format and new-weight code.
+- D-26: closed (model code moved to hmmly-ml: hmmly-ml PRs #35-#37, fahrstuhlmusik PR #49).
 
 ## Later (after everything else)
 - Rust GPU code instead of CUDA C++. Candidates seen 2026-12-24: NVIDIA cuda-rust (cuTile Rust, cuda-oxide), both early stage; cuTile Rust needs Ampere or newer.
