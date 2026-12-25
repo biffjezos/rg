@@ -5,7 +5,7 @@
 | # | Item | Who | State |
 |---|---|---|---|
 | 1 | Half precision on wgpu (part 6 of 6) | hmmly-ml | done (PR #43), untested on a card |
-| 1 | Cleanup, as soon as possible: D-10, D-11, D-13 (D-04 done, PR #46) (D-14 when LLM generation moves) | hmmly-ml | after part 6 |
+| 1 | Cleanup, as soon as possible: D-10, D-11, D-13 (D-14 when LLM generation moves; D-04 done, PR #46) | hmmly-ml | after part 6 |
 | 1 | All code for fahrstuhlmusik, small fixes included, before the owner tests | fahrstuhlmusik | started |
 | 2 | Owner tests: a Pascal card and an RTX 5090 remote; a few local generation and training tests | owner | after 1 |
 | 3 | Go through fahrstuhlmusik once more with its agent for improvements in security, coupling and duplication | gate, fahrstuhlmusik | after 2 is ready |
