@@ -4,7 +4,7 @@
 
 | # | Item | Who | State |
 |---|---|---|---|
-| 0 | Every app moves its data-preparation code to hmmly-media and deletes its copy. Ahead of everything below; the owner's tests come last | hmmly-media, all app agents | inventory requested |
+| 0 | Every app moves its data-preparation code to hmmly-media and deletes its copy. Ahead of everything below; the owner's tests come last | hmmly-media, all app agents | one step after another, see below |
 | 1 | Half precision on wgpu (part 6 of 6) | hmmly-ml | done (PR #43), untested on a card |
 | 1 | Cleanup, as soon as possible: D-10, D-11, D-13 (D-14 when LLM generation moves; D-04 done, PR #46) | hmmly-ml | after part 6 |
 | 1 | All code for fahrstuhlmusik, small fixes included, before the owner tests | fahrstuhlmusik | started |
@@ -13,6 +13,20 @@
 | 4 | Own kernels and FP8 | hmmly-ml | after 3 and the RTX 5090 test |
 | 5 | fsd-17: use the shared libraries (bearer tokens only from hmmly-security) | fsd-17 | waits for items 1-3 and the owner's tests; then the owner and the gate talk |
 | 6 | fsd-17: training and generation on a GPU | fsd-17 | same; data transfer to be discussed first |
+
+## Item 0, one step after another
+
+Owner: agents not needed for the very next step are paused; the gate wakes them.
+
+| Step | Who | State |
+|---|---|---|
+| a | hmmly-ml: pin of hmmly-media 038273c | allowed (9f594dd), not merged |
+| b | fahrstuhlmusik: dataset rules and spectral input | ready locally, waits for a |
+| c | hmmly-media: saved documents, adjustable page limit, PDF | paused |
+| d | scriptonait: adopt the rest | paused; 7869c87 open (PR #111), 1c3d0b5 allowed, not opened |
+| e | fsd-17: list and move | paused; list not sent |
+
+bbn has no data preparation to move; bbn and hmmly-security are paused.
 
 Done, untested on a card: attention and audio encoding through cuBLAS; half precision for
 norms, position encoding, activation, loss, optimizers and stored weights on CUDA; server
