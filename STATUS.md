@@ -53,6 +53,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 - D-22: scriptonait keeps its corpus code until it adopts hmmly-corpus.
 - D-23: document extraction stays in scriptonait: the PDF library can abort the process on a crafted file, and licences are undecided.
 - D-24: fahrstuhlmusik keeps its own model-file code beside hmmly-ml's until it adopts training.
+- D-26: fahrstuhlmusik still holds model code that plan revision 4 puts in hmmly-ml: the Spectral model and its CUDA kernels, and the Transformer model's shape, file format and new-weight code.
 
 ## Later (after everything else)
 - Rust GPU code instead of CUDA C++. Candidates seen 2026-12-24: NVIDIA cuda-rust (cuTile Rust, cuda-oxide), both early stage; cuTile Rust needs Ampere or newer.
