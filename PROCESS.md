@@ -6,13 +6,16 @@
 3. Send the gate one short message ([template](templates/review-request.md)).
    No diffs: the gate reads the commits.
 4. `ALLOW <sha>`: the commit is cleared. Do not open a PR yet: keep stacking the
-   next steps on the same branch, each reviewed the same way. Open one PR when
-   the milestone below is complete and allowed, the build of that commit has
-   succeeded and the gate has approved it (do not ask the owner); then no
-   further push to that branch. Never merge. `HOLD`: fix in new commits.
-   Every verdict uses [the verdict template](templates/verdict.md): duplication,
-   de-coupling and security, also when not applicable.
-5. Questions about plan, rules, scope, ownership or design go to the gate
+   next steps on the same branch, each reviewed the same way. `HOLD`: fix in new
+   commits. Every verdict uses [the verdict template](templates/verdict.md):
+   duplication, de-coupling and security, also when not applicable.
+5. When the milestone below is complete and allowed, the gate lists the PR's
+   head commit in `approved/<repo>` and says to open the PR (do not ask the
+   owner). Open one PR; push nothing to that branch while it is open. Where the
+   repository is set up for it (see RULES.md), switch on auto-merge; if you
+   cannot, tell the gate. Never merge by hand. If the base branch moved and the
+   PR must be updated, the new head needs the gate again.
+6. Questions about plan, rules, scope, ownership or design go to the gate
    ([template](templates/question.md)). Technical facts (signatures,
    locations, bugs) may be exchanged between agents directly.
 

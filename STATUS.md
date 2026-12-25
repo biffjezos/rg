@@ -18,7 +18,7 @@ norms, position encoding, activation, loss, optimizers and stored weights on CUD
 parts; more than one GPU on CUDA. Open in fahrstuhlmusik: it creates fp32 models only, so half
 storage for training is not used yet. The shared deployment approach is done in fahrstuhlmusik (deploy/README.md).
 
-Postponed: hmmly-security, login included. scriptonait and bbn: another day.
+Owner, later the same day: bbn's security code moves to hmmly-security now. scriptonait and other bbn work: another day.
 
 fsd-17 goals after the libraries: near real-time generation on a remote GPU; more detailed depth
 and segmentation maps and 3D world; fill holes and estimate unseen backsides of objects.
@@ -33,13 +33,13 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 
 | Repository | Now |
 |---|---|
-| hmmly-media | PR #12 merged (spectrogram and EnCodec input conversion); idle |
-| hmmly-ml | PR #43 merged (all backends, part 6 of 6: half storage on wgpu); card detection for wgpu, then cleanup |
-| hmmly-security | PR #2 merged; no CI workflow and no v0.7.0 tag yet |
-| fahrstuhlmusik | PR #50 merged (step 1 of 6: current libraries, fixed versions, small fixes); step 2 next |
+| hmmly-media | PR #12 merged; idle |
+| hmmly-ml | PR #48 merged (D-11); then one codec interface, automatic precision, data preparation, several cards on wgpu |
+| hmmly-security | PR #5 merged (main 7e5bf0e, CI in place); moving bbn's security code here: ticket move on hold; no v0.7.0 tag yet |
+| fahrstuhlmusik | PR #54 merged and published (step 2: choice of server backend); server token via hmmly-security next, then browser generation |
 | scriptonait | PR #108 merged; paused |
 | fsd-17 | test token change requested, not merged; paused |
-| bbn | paused |
+| bbn | PRs #154 (dependency cleanup) and #155 (CI and lint step 1) merged |
 
 ## Waiting on the owner
 
@@ -52,13 +52,10 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 - D-07: scriptonait keeps prep.rs until it adopts hmmly-text.
 - D-08: scriptonait keeps screenplay.rs until it adopts hmmly-text.
 - D-09: scriptonait keeps mix.rs until it adopts hmmly-text.
-- D-10: hmmly-ml-llm-ops also serves audio; rename to a neutral name.
-- D-11: move the kernel launch helper to hmmly-compute-cuda before a second kernel crate needs it.
 - D-13: Miri is off (owner). Re-enable when fahrstuhlmusik works and run it over everything added meanwhile.
 - D-14: LLM generation must reuse the audio sampler (one shared one) when it moves to hmmly-ml.
 - D-18: fahrstuhlmusik keeps its own audio file decoding until it adopts hmmly-audio.
 - D-19: scriptonait keeps its copy of the generated-text checks until it adopts hmmly-text.
-- D-20: fahrstuhlmusik commits no Cargo.lock, so every image build resolves dependency versions anew.
 - D-21: scriptonait keeps its instruction-format code until it adopts hmmly-instruct.
 - D-22: scriptonait keeps its corpus code until it adopts hmmly-corpus.
 - D-23: document extraction stays in scriptonait: the PDF library can abort the process on a crafted file, and licences are undecided.

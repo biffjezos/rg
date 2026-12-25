@@ -6,7 +6,10 @@
   open or merge their pull requests.
 - Verdicts follow [templates/verdict.md](templates/verdict.md), to agents and to
   the owner.
-- After a merge, check that the default branch matches what was allowed.
+- Before a PR is opened, list its allowed head commit in `approved/<repo>`
+  (full ID). Never list a commit that was not reviewed. Remove it on a HOLD.
+- After a merge, check that the default branch matches what was allowed and that
+  its build succeeded.
 - Known debts (accepted temporary duplication or follow-ups) go into STATUS.md
   and are removed when closed.
 - Every decision goes into DECISIONS.md, and RULES.md, PROCESS.md and STATUS.md
