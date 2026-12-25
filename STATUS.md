@@ -15,7 +15,8 @@
 
 Done, untested on a card: attention and audio encoding through cuBLAS; half precision for
 norms, position encoding, activation, loss, optimizers and stored weights on CUDA; server
-parts; more than one GPU. The shared deployment approach is done in fahrstuhlmusik (deploy/README.md).
+parts; more than one GPU on CUDA. Open in fahrstuhlmusik: it creates fp32 models only, so half
+storage for training is not used yet. The shared deployment approach is done in fahrstuhlmusik (deploy/README.md).
 
 Postponed: hmmly-security, login included. scriptonait and bbn: another day.
 

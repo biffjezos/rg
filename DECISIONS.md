@@ -68,3 +68,4 @@
 | 2026-12-25 | owner | Cleanup debts are worked on as soon as possible. |
 | 2026-12-25 | owner | hmmly-security, login included, is postponed; it matters only to bbn for now. |
 | 2026-12-25 | owner | fsd-17 uses the shared libraries first, then GPU training and generation. From hmmly-security it takes bearer tokens only. No fsd-17 coding before the owner and the gate have talked. |
+| 2026-12-25 | gate | fahrstuhlmusik backends: server CPU, CUDA, Vulkan; browser CPU, WebGPU; several cards on wgpu too; M4A/MP4 stays with the browser decoder. |
