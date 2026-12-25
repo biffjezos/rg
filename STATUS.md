@@ -25,7 +25,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | hmmly-media | PR #11 merged, idle |
 | hmmly-ml | PR #32 merged (model files stored and served as streams, list, delete); PR #33 merged (latest-version lookup) |
 | hmmly-security | PR #2 merged; no CI workflow and no v0.7.0 tag yet |
-| fahrstuhlmusik | PR #46 merged (user selects graphics cards for training and generation; uses hmmly-ml PR #31); open: tracks uploaded to a dataset during its training are removed untrained |
+| fahrstuhlmusik | PR #47 merged (user selects graphics cards for training and generation; a finished job removes only the audio it trained on; uses hmmly-ml PR #31) |
 | scriptonait | PR #108 merged; paused |
 | fsd-17 | test token change requested, not merged; paused |
 | bbn | paused |
