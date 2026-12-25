@@ -23,7 +23,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | Repository | Now |
 |---|---|
 | hmmly-media | PR #11 merged, idle |
-| hmmly-ml | PR #37 merged (model move complete on the library side); fahrstuhlmusik adopting |
+| hmmly-ml | PR #38 merged (model move done; all-backends step 1 of 6: async engines, browser build in CI); wgpu Spectral next |
 | hmmly-security | PR #2 merged; no CI workflow and no v0.7.0 tag yet |
 | fahrstuhlmusik | PR #48 merged (models and checkpoints in the shared artifact store; users select graphics cards; a finished job removes only the audio it trained on) |
 | scriptonait | PR #108 merged; paused |
