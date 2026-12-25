@@ -25,8 +25,13 @@ repository's default branch.
 - Own code carries no license field and no license file. Third-party notices
   and dependency license checks stay.
 - Open a PR only when all steps are cleared, committed and pushed and the gate
-  has approved the successful build. Do not ask the owner about it. The owner
-  merges; agents never merge.
+  has approved the successful build. Do not ask the owner about it. Agents never
+  merge by hand.
+- Where a repository requires the `approved` check (templates/gate-check.md)
+  and its other checks on the default branch, the agent switches on auto-merge
+  when it opens the PR and GitHub merges it. Elsewhere the owner merges.
+  There the gate allows a commit before the PR is opened, lists it in
+  `approved/<repo>`, and green checks are the build approval.
 - A web page is published only after the server image build succeeds.
 - No images are built on work branches. If a build on main or a work branch
   fails, the repository's agent picks it up and fixes it.
