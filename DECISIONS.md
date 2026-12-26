@@ -197,3 +197,4 @@
 | 2026-12-26 | gate | Sent fahrstuhlmusik the list in order (STATUS). No HE-AAC or Opus work. |
 | 2026-12-26 | owner (relayed by fahrstuhlmusik) | fahrstuhlmusik works only on the list: a commit after each fix, a PR only after five fixes. |
 | 2026-12-26 | owner | A PR after every five fixes: items 1-5, 6-10, 11-13. |
+| 2026-12-26 | gate | HOLD hmmly-media 4233973: refuses real low-rate AAC-LC; it must read it and report that the high band may be missing. |
