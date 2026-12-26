@@ -142,3 +142,5 @@
 | 2026-12-26 | owner (relayed by fahrstuhlmusik) | After the first list: recordings can be preprocessed on the server, on the GPU if faster, so that uploads are the original files and not the large processed audio. |
 | 2026-12-26 | owner | The app offers the choice to upload the original recordings or the processed data. |
 | 2026-12-26 | gate | HOLD fahrstuhlmusik 8d12e04 (tokenizing in the browser): the token receipt needs one atomic writer. |
+| 2026-12-26 | owner | Existing functionality is not removed. |
+| 2026-12-26 | owner | Training takes only as much of the recording library as keeps the GPU working continuously; the server does not have to store all the audio; server and client tell each other what is needed next and what has been trained on already. |

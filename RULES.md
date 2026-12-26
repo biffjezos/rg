@@ -14,6 +14,7 @@ repository's default branch.
 - The rules in this repository are the only source of truth. Where an agent's
   own rules contradict them, these apply.
 - No legacy code and no backwards compatibility. Never.
+- Existing functionality is not removed.
 - No working tokens or credentials ever in a repository (code, docs,
   templates, examples, CI, commit messages, history). A real one found: tell
   the gate at once without quoting it; it must be rotated.

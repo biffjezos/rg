@@ -16,6 +16,8 @@ Added since, in the owner's priority: tokenizing in the browser (library functio
 
 Also added: the training server sends each checkpoint to the generation server (not to be started for now).
 
+Also added: feed training from the client as needed, with server and client telling each other what is needed and what was trained (not started; open question to the owner: may training need the browser to stay open?).
+
 Also done: server status light, Libraries page with Models and Recordings, review findings (PRs #66 to #68), tunnel error messages (PR #72; the cause of the owner's tunnel failure is unknown).
 
 
