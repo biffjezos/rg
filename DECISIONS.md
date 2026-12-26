@@ -168,3 +168,4 @@
 | 2026-12-26 | owner | Recordings tab: the location choice comes first, then the list; processing never starts by itself; changing the location must not cause reading or processing errors. |
 | 2026-12-26 | owner | Each page shows its name once: the smaller heading is enlarged, the big inner one removed. |
 | 2026-12-26 | owner | A model can be loaded, not only exported. |
+| 2026-12-26 | owner | Copy in the model library puts the model into the Train settings. |
