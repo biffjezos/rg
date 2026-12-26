@@ -177,3 +177,4 @@
 | 2026-12-26 | owner | Generation is refused (409) although no job is visible: an earlier song keeps the device after the page lost it. Fix. |
 | 2026-12-26 | owner | With server processing of original files chosen, nothing is processed on the owner's machine. |
 | 2026-12-26 | gate | Recording processing is rebuilt as one flow: adding only lists; Start takes one recording at a time to its result at the chosen location; decoded audio of the library is never held; Train only trains. |
+| 2026-12-26 | owner | After each merge the gate presents the updated bug list: done struck through, being worked on marked. |
