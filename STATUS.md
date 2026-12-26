@@ -68,7 +68,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 - D-08: closed (scriptonait PR #111).
 - D-09: closed (scriptonait PR #111).
 - D-13: Miri is off (owner). Re-enable when fahrstuhlmusik works and run it over everything added meanwhile.
-- D-14: LLM generation must reuse the audio sampler (one shared one) when it moves to hmmly-ml.
+- D-14: one shared sampler for audio and the language model is in hmmly-ml; closes when scriptonait adopts it.
 - D-18: closed (fahrstuhlmusik PR #59).
 - D-19: closed (scriptonait PR #111).
 - D-21: closed (scriptonait PR #119, #120).
