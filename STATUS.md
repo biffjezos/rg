@@ -65,6 +65,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 - D-29: each GPU trainer repeats the mean, norm and clip arithmetic (being made one now). CUDA has two attention kernels (audio recomputes, the language model keeps a table): merge in step 5, timed on a card before and after, nothing slower.
 - D-30: closed (hmmly-ml PR #66, fsd-17 PR #7: one generator, in hmmly-pseudorandom).
 - D-31: scriptonait publishes its web page without waiting for the server image build (rule: publish after it succeeds).
+- D-32: fsd-17 server-image.yml builds an image from a work branch.
 
 ## Later (after everything else)
 - After the current plan: hmmly-security takes over bbn's message encryption and bbn uses it (existing messages need no reader).
