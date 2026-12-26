@@ -125,3 +125,4 @@
 | 2026-12-26 | owner | fahrstuhlmusik fixes the code review findings if it stays a small job, and merges browser WebGPU training if it exists (none is written). The owner deploys the image tag :latest when done. |
 | 2026-12-26 | owner | fahrstuhlmusik has one training path: both model types upload the same way and train as a server job; leaving the browser after the upload makes no difference. |
 | 2026-12-26 | owner | Tested fahrstuhlmusik cd4487a: unusable. Its agent fixes the owner's 14 findings and errors, in their order. RTX 3060 card check passed (CUDA cuBLAS fp32 303 frames/s, 1.6 s per step). |
+| 2026-12-26 | gate | Recording libraries (owner wish for fahrstuhlmusik): format, reading, writing and the already-present check live in hmmly-media as crate hmmly-library (one version, untrusted input bounded and digest-checked, wasm and native). The app only picks files and lists. |
