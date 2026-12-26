@@ -17,6 +17,8 @@ repository's default branch.
 - Existing functionality is not removed.
 - No artificial limits or hard-coded values: whatever the machine supports. Too
   large fails with a clear error. Security bounds against hostile input stay.
+- Never two different routes for the same job: none per file format, per trainer
+  or per model shape. Trainer-agnostic.
 - No working tokens or credentials ever in a repository (code, docs,
   templates, examples, CI, commit messages, history). A real one found: tell
   the gate at once without quoting it; it must be rotated.

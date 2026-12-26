@@ -12,7 +12,7 @@ The owner tested build cd4487a. Its points, by the owner's numbers:
 | 1 choose where training runs | open; browser generation done (PR #73), never run on a GPU |
 | 5, 6, 7, 10, 12, 13 | open |
 
-Added since, in the owner's priority: tokenizing in the browser (library function merged, hmmly-ml PR #73; server adopts it, PR #76 merged; browser part published as a09f646, WebGPU never run); saving recordings and libraries (hmmly-library merged, app part open); training pauses while generating on one GPU (merged, PR #74, not run on a GPU); parameter count and saving a new model before training (merged, PR #75); then preprocessing on the server (GPU if faster), with the choice to upload originals, processed audio or tokens, then feeding the server as needed (as an alternative to uploading everything), then stop (owner). Not to be started: default folder, button progress, browser training, one training path, checkpoint sending.
+Added since, in the owner's priority: tokenizing in the browser (library function merged, hmmly-ml PR #73; server adopts it, PR #76 merged; browser part published as a09f646, WebGPU never run); saving recordings and libraries (hmmly-library merged, app part open); training pauses while generating on one GPU (merged, PR #74, not run on a GPU); parameter count and saving a new model before training (merged, PR #75); then preprocessing on the server (GPU if faster), with the choice to upload originals, processed audio or tokens, then feeding the server as needed (as an alternative to uploading everything), then stop (owner). Not to be started: default folder, button progress, browser training, checkpoint sending.
 
 Next after browser tokenizing: upload of original files, tokenized on the server, before saving libraries (merged, PR #80; M4A and MP4 still go decoded).
 Now (owner): saving recording libraries to file, tokens included (started; builds on 3c3db99, not yet merged).
@@ -41,7 +41,8 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | Server tokenizing on CUDA, Vulkan or other supported backend, CPU | works; backend names open |
 | Upload everything and leave, or feed the server as needed | feeding open |
 | Training server sends checkpoints to the generation server | not to be started for now |
-| One training path; browser training | not to be started for now |
+| Browser training | not to be started for now |
+| Never two different routes: none per file format, trainer or model shape; trainer-agnostic | ordered; broken: Spectral and Transformer train differently, MP4/M4A decode differently |
 | Processing recordings can be stopped | merged (PR #81) |
 | Long albums are processed | broken; library fix merged (hmmly-media #34, 91360e2), app open |
 | A removed recording is never processed or sent | merged (PR #81) |
@@ -57,6 +58,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | A generation can always be seen and stopped; a new one is not refused | broken after a reload; ordered |
 | Original-file upload does no processing in the browser | merged (PR #81); MP4/M4A still decoded here |
 | Decoding place is a choice; one decoding path for all formats | ordered; after long albums |
+| Order of work: long albums, one decoding path, tokenizing during processing, one training path | gate; fahrstuhlmusik stopped by the owner, long-albums change unfinished |
 | Nothing existing is removed | rule |
 
 ## Order after that (owner)
