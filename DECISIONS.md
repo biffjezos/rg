@@ -115,3 +115,4 @@
 | 2026-12-26 | gate | Q (owner): should the download job and json.rs move to hmmly-media? Decision: no, they fetch and format, they do not prepare data. The page's choice of reading steps and its character-set decoding (scriptonait ingest.js) do move, as one library call. |
 | 2026-12-26 | gate | Q: browser generation in hmmly-ml uploads the model again for every reply. Close this before scriptonait adopts, and offer the debug comparison calls? Decision: yes, one uploaded model reused by many generations; debug calls are dropped (only tests use them). |
 | 2026-12-26 | owner | Every repository's ruleset requires the same two checks, `approved` and `ci`. |
+| 2026-12-26 | gate | Q (hmmly-ml): merge the two CUDA attention kernels now, when speed cannot be measured without a card? Decision: no, in step 5 with timings from a card before and after. The shared mean, norm and clip arithmetic is done now. |
