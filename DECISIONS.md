@@ -181,3 +181,4 @@
 | 2026-12-26 | gate | hmmly-ml 22ef147 allowed: no one-hour limit on decoding recordings. Generated songs still have the one-hour maximum (not a recording limit; told to the owner). |
 | 2026-12-26 | owner (relayed by hmmly-ml) | No limits or hard-coded values: whatever the machine supports. No artificial limits. |
 | 2026-12-26 | gate | That rule covers size and length caps in every repository. Guards against hostile input (claimed sizes in files, token and id lengths, lease lifetime) stay under the security rule. |
+| 2026-12-26 | gate | HOLD fahrstuhlmusik a899dd2 (freeze fix): original files are still decoded in the browser; hashing duplicated; a new shared stop flag. |
