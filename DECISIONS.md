@@ -195,4 +195,5 @@
 | 2026-12-26 | gate | HOLD hmmly-media 3868e33 (AAC): possible HE-AAC must be reported, not read with the high band silently missing. |
 | 2026-12-26 | owner (relayed by fahrstuhlmusik) | No new formats. Fix the bug list; work only on the list the gate gives. |
 | 2026-12-26 | gate | Sent fahrstuhlmusik the list in order (STATUS). No HE-AAC or Opus work. |
-| 2026-12-26 | owner (relayed by fahrstuhlmusik) | fahrstuhlmusik works only on the list: a commit after each fix, a PR only after five fixes (items 1-5 first). |
+| 2026-12-26 | owner (relayed by fahrstuhlmusik) | fahrstuhlmusik works only on the list: a commit after each fix, a PR only after five fixes. |
+| 2026-12-26 | owner | A PR after every five fixes: items 1-5, 6-10, 11-13. |
