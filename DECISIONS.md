@@ -209,3 +209,4 @@
 | 2026-12-26 | gate | fahrstuhlmusik: no-server fix 7ee056d correct; server tokenizing c15aa57 held (duplicated digest check; old tokens undeletable after a version change). Owner asked about an early PR for the fix. |
 | 2026-12-26 | gate | fahrstuhlmusik 4a1ebde: long albums accepted (with 7fdcb45). c15aa57 still held. |
 | 2026-12-26 | gate | fahrstuhlmusik eddc389: no-server fix, long albums and server tokenizing accepted (3 of 5). Waiting: owner on an early PR. |
+| 2026-12-26 | gate | fahrstuhlmusik 8ea7eec accepted (4 of 5). Browser CPU tokenizing no faster; WebGPU not measured. |
