@@ -158,3 +158,4 @@
 | 2026-12-26 | owner | Processing needs a stop button; long albums must be processed again (refused above one hour since PR code 06ee392). Fixed before further features. |
 | 2026-12-26 | owner | No length limit on recordings: albums over an hour are not refused. The owner never asked for one. |
 | 2026-12-26 | owner | Fix it (long albums) and finish the rest of fahrstuhlmusik's list. |
+| 2026-12-26 | owner | Fix the app freezing. |

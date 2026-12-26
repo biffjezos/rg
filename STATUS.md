@@ -28,7 +28,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | Agreed | State |
 |---|---|
 | 1 choose where training runs: server, this computer's CPU or WebGPU | open (browser training not started) |
-| 2 processing music does not freeze or lag the browser | open |
+| 2 processing music does not freeze or lag the browser | open; ordered with the long-album fix |
 | 3 Recordings tab; survives reloads with processing state; processed files can be saved to file; independent of any server | tab done; saving in work |
 | 4 model library with the same server twice; 8 published model; 9 counts; 11 and 14 training stage; both errors | done |
 | 5 parameter count and RAM/VRAM hint | done |
