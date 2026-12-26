@@ -12,7 +12,7 @@ The owner tested build cd4487a. Its points, by the owner's numbers:
 | 1 choose where training runs | open; browser generation done (PR #73), never run on a GPU |
 | 5, 6, 7, 10, 12, 13 | open |
 
-Added since, in the owner's priority: tokenizing in the browser (library function merged, hmmly-ml PR #73; server adopts it, PR #76 merged; browser part open); saving recordings and libraries (hmmly-library merged, app part open); training pauses while generating on one GPU (merged, PR #74, not run on a GPU); parameter count and saving a new model before training (merged, PR #75); then preprocessing on the server (GPU if faster), with the choice to upload originals or processed data, then stop (owner). Not to be started: default folder, button progress, browser training, one training path, checkpoint sending.
+Added since, in the owner's priority: tokenizing in the browser (library function merged, hmmly-ml PR #73; server adopts it, PR #76 merged; browser part on hold at the gate for a small fix); saving recordings and libraries (hmmly-library merged, app part open); training pauses while generating on one GPU (merged, PR #74, not run on a GPU); parameter count and saving a new model before training (merged, PR #75); then preprocessing on the server (GPU if faster), with the choice to upload originals or processed data, then stop (owner). Not to be started: default folder, button progress, browser training, one training path, checkpoint sending.
 
 Also added: the training server sends each checkpoint to the generation server (not to be started for now).
 

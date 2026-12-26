@@ -141,3 +141,4 @@
 | 2026-12-26 | gate | ALLOW fahrstuhlmusik a7c8816: the server tokenizes with hmmly-ml's Tokenization; its own loop is deleted. |
 | 2026-12-26 | owner (relayed by fahrstuhlmusik) | After the first list: recordings can be preprocessed on the server, on the GPU if faster, so that uploads are the original files and not the large processed audio. |
 | 2026-12-26 | owner | The app offers the choice to upload the original recordings or the processed data. |
+| 2026-12-26 | gate | HOLD fahrstuhlmusik 8d12e04 (tokenizing in the browser): the token receipt needs one atomic writer. |
