@@ -12,7 +12,7 @@ The owner tested build cd4487a. Its points, by the owner's numbers:
 | 1 choose where training runs | open; browser generation done (PR #73), never run on a GPU |
 | 5, 6, 7, 10, 12, 13 | open |
 
-Added since, in the owner's priority: tokenizing in the browser (waits on hmmly-ml); saving recordings and libraries (hmmly-library merged, app part open); training pauses while generating on one GPU (allowed, ea7480d, not run on a GPU); parameter count; saving a new model before training; then default folder, button progress, browser training, one training path.
+Added since, in the owner's priority: tokenizing in the browser (library function in hmmly-ml allowed, 1d57473; app part open); saving recordings and libraries (hmmly-library merged, app part open); training pauses while generating on one GPU (allowed, ea7480d, not run on a GPU); parameter count; saving a new model before training; then default folder, button progress, browser training, one training path.
 
 Also done: server status light, Libraries page with Models and Recordings, review findings (PRs #66 to #68), tunnel error messages (PR #72; the cause of the owner's tunnel failure is unknown).
 
