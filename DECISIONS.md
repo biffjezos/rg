@@ -96,3 +96,5 @@
 | 2026-12-26 | gate | Q: the shared PDF reader refuses files over 64 MiB and counts some limits over the whole file, the old page code did not. Decision: remove the size limit, count the limits per page; crash guards stay. |
 | 2026-12-26 | gate | Q: hmmly-corpus and scriptonait store window-pass progress differently. Decision: the library takes the app's two-number seeded form, replacing its list form; saves stay small and nothing saved is lost. |
 | 2026-12-26 | gate | Q: the fsd-17 agent starts the data preparation move only on the owner's direct yes. Decision: the gate lists the code itself, the move waits for the owner, and the other jobs go ahead. |
+| 2026-12-26 | gate | Q: move scriptonait's model and GPU code into hmmly-ml? Decision: yes, in hmmly-ml's order of nine PRs; scriptonait then adopts and deletes its crates. Checkpoints take hmmly-ml's model-file format; old scriptonait checkpoints are not read. The optimizer's beta2 becomes a setting. |
+| 2026-12-26 | gate | Q: held hmmly-ml work? Decision: the &T segment impls get their own small PR; multi-card wgpu training (11a065b) is dropped from the branch because no app uses it. |
