@@ -4,7 +4,7 @@ The default branch's ruleset requires exactly two checks in every repository:
 `approved` (templates/gate-check.md) and `ci`.
 
 `ci` is one job in one workflow, `.github/workflows/ci.yml`. It passes only when
-every other pull request job passed.
+every other pull request job passed. gate.yml stays separate: it is `approved`.
 
 - `ci.yml` runs on every pull request, with no path filter.
 - Jobs that live in other workflow files are called from `ci.yml`
