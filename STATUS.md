@@ -67,5 +67,6 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 - D-31: scriptonait publishes its web page without waiting for the server image build (rule: publish after it succeeds).
 
 ## Later (after everything else)
+- After the current plan: hmmly-security takes over bbn's message encryption and bbn uses it (existing messages need no reader).
 - Rust GPU code instead of CUDA C++. Candidates seen 2026-12-24: NVIDIA cuda-rust (cuTile Rust, cuda-oxide), both early stage; cuTile Rust needs Ampere or newer.
 - Once everything works: find a way to support cards that need CUDA below 13 and those that need 13 (or drop Pascal). Until then CUDA 12.9.x.
