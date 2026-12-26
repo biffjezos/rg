@@ -205,3 +205,4 @@
 | 2026-12-26 | owner | WebGPU tokenizing in the browser takes several seconds per second of audio (ba0bd6c). Gate: second on the list; hmmly-ml and fahrstuhlmusik look for the cause. |
 | 2026-12-26 | gate | hmmly-media 8ddf2c4 allowed (AAC-LC in MP4/M4A; possible HE-AAC is reported). |
 | 2026-12-26 | gate | HOLD fahrstuhlmusik 7fdcb45 (long albums): token upload checks the dataset before the body and not again. The no-server fix comes first. |
+| 2026-12-26 | gate | hmmly-ml e334b3c allowed (browser tokenizing: GPU buffers freed, dispatches batched). Speed on a real GPU not measured. |
