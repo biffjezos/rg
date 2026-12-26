@@ -14,7 +14,7 @@ The owner tested build cd4487a. Its points, by the owner's numbers:
 
 Added since, in the owner's priority: tokenizing in the browser (library function merged, hmmly-ml PR #73; server adopts it, PR #76 merged; browser part published as a09f646, WebGPU never run); saving recordings and libraries (hmmly-library merged, app part open); training pauses while generating on one GPU (merged, PR #74, not run on a GPU); parameter count and saving a new model before training (merged, PR #75); then preprocessing on the server (GPU if faster), with the choice to upload originals, processed audio or tokens, then feeding the server as needed (as an alternative to uploading everything), then stop (owner). Not to be started: default folder, button progress, browser training, one training path, checkpoint sending.
 
-Next after browser tokenizing: upload of original files, tokenized on the server, before saving libraries (allowed, 3c3db99; M4A and MP4 still go decoded).
+Next after browser tokenizing: upload of original files, tokenized on the server, before saving libraries (merged, PR #80; M4A and MP4 still go decoded).
 Now (owner): saving recording libraries to file, tokens included (started; builds on 3c3db99, not yet merged).
 Then: create and save a model in the browser without a server (the server way stays).
 
@@ -28,7 +28,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | Agreed | State |
 |---|---|
 | 1 choose where training runs: server, this computer's CPU or WebGPU | open (browser training not started) |
-| 2 processing music does not freeze or lag the browser | open; ordered with the long-album fix |
+| 2 processing music does not freeze or lag the browser | broken; before everything else |
 | 3 Recordings tab; survives reloads with processing state; processed files can be saved to file; independent of any server | tab done; saving in work |
 | 4 model library with the same server twice; 8 published model; 9 counts; 11 and 14 training stage; both errors | done |
 | 5 parameter count and RAM/VRAM hint | done |
@@ -37,7 +37,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | 10 starting training does not stop preprocessing | open (not reproduced) |
 | 12 default folder on the local disk | not to be started for now |
 | 13 button shows progress | not to be started for now |
-| Upload originals, processed audio or tokens; all stay | originals allowed, not merged |
+| Upload originals, processed audio or tokens; all stay | originals merged |
 | Server tokenizing on CUDA, Vulkan or other supported backend, CPU | works; backend names open |
 | Upload everything and leave, or feed the server as needed | feeding open |
 | Training server sends checkpoints to the generation server | not to be started for now |
@@ -88,7 +88,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | hmmly-media | PRs up to #33 merged |
 | hmmly-ml | PRs up to #73 merged |
 | hmmly-security | PRs up to #10 merged; no v0.7.0 tag yet |
-| fahrstuhlmusik | PRs up to #79 merged; image and web page for 74ee974 built and published |
+| fahrstuhlmusik | PRs up to #80 merged; image and web page for 74ee974 built and published |
 | scriptonait | PRs up to #127 merged |
 | fsd-17 | data preparation done (PRs #4 to #7); the rest waits |
 | bbn | PRs up to #160 merged |
