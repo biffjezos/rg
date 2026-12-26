@@ -4,8 +4,8 @@
 
 | # | Item | Who | State |
 |---|---|---|---|
-| 1 | scriptonait uses hmmly-ml and deletes its own copies (D-01, D-06, D-14) | scriptonait | PR #125 approved, waiting for merge |
-| 2 | Cleanup: D-28, D-29 | hmmly-ml | after 1 |
+| 1 | scriptonait uses hmmly-ml and deletes its own copies (D-01, D-06, D-14) | scriptonait | done (PR #125) |
+| 2 | Cleanup: D-28, D-29 | hmmly-ml | started |
 | 3 | All code for fahrstuhlmusik, small fixes included, before the owner tests | fahrstuhlmusik | after 2 |
 | 4 | Owner tests: a Pascal card and a remote RTX 5090, then a review of fahrstuhlmusik | owner, gate | after 3 |
 | 5 | Own kernels and FP8 | hmmly-ml | after 4 |
@@ -40,19 +40,19 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | hmmly-ml | PRs up to #70 merged; ready for scriptonait |
 | hmmly-security | PRs up to #10 merged; no v0.7.0 tag yet |
 | fahrstuhlmusik | data preparation done (PRs #58 to #60) |
-| scriptonait | PRs up to #124 merged |
+| scriptonait | PRs up to #125 merged |
 | fsd-17 | data preparation done (PRs #4 to #7); the rest waits |
 | bbn | PRs up to #160 merged |
 
 ## Known debts
-- D-01: scriptonait keeps copies of library code (for example bench.rs).
+- D-01: closed (scriptonait PR #125).
 - D-05: closed (hmmly-ml uses hmmly-tokenizer).
-- D-06: model configuration copy in hmmly-ml until scriptonait adopts it; scriptonait still keeps older copies of hmmly-ml crates (hmmly-compute, hmmly-compute-cuda, hmmly-ml-llm).
+- D-06: closed (scriptonait PR #125).
 - D-07: closed (scriptonait PR #112).
 - D-08: closed (scriptonait PR #111).
 - D-09: closed (scriptonait PR #111).
 - D-13: Miri is off (owner). Re-enable when fahrstuhlmusik works and run it over everything added meanwhile.
-- D-14: one shared sampler for audio and the language model is in hmmly-ml; closes when scriptonait adopts it.
+- D-14: closed (scriptonait PR #125).
 - D-18: closed (fahrstuhlmusik PR #59).
 - D-19: closed (scriptonait PR #111).
 - D-21: closed (scriptonait PR #119, #120).
