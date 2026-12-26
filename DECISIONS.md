@@ -207,3 +207,4 @@
 | 2026-12-26 | gate | HOLD fahrstuhlmusik 7fdcb45 (long albums): token upload checks the dataset before the body and not again. The no-server fix comes first. |
 | 2026-12-26 | gate | hmmly-ml e334b3c allowed (browser tokenizing: GPU buffers freed, dispatches batched). Speed on a real GPU not measured. |
 | 2026-12-26 | gate | fahrstuhlmusik: no-server fix 7ee056d correct; server tokenizing c15aa57 held (duplicated digest check; old tokens undeletable after a version change). Owner asked about an early PR for the fix. |
+| 2026-12-26 | gate | fahrstuhlmusik 4a1ebde: long albums accepted (with 7fdcb45). c15aa57 still held. |
