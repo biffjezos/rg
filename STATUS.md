@@ -1,18 +1,29 @@
 # Status (2026-12-26)
 
-## Next, in this order (owner, 2026-12-26)
+## Current priority: fahrstuhlmusik after the owner's test (2026-12-26)
+
+The owner tested build cd4487a. Its points, by the owner's numbers:
+
+| Points | State |
+|---|---|
+| 4 same server twice, 8 published model, 9 counts, 11 and 14 training stage, both errors | done (PR #70) |
+| 3 Recordings tab | done (PR #71); saving to disk open |
+| 2 processing lags the browser | open (one record per recording done) |
+| 1 choose where training runs | open; browser generation done (PR #73), never run on a GPU |
+| 5, 6, 7, 10, 12, 13 | open |
+
+Added since, in the owner's priority: tokenizing in the browser (waits on hmmly-ml); saving recordings and libraries (hmmly-library merged, app part open); training pauses while generating on one GPU; parameter count; saving a new model before training; then default folder, button progress, browser training, one training path.
+
+Also done: server status light, Libraries page with Models and Recordings, review findings (PRs #66 to #68), tunnel error messages (PR #72; the cause of the owner's tunnel failure is unknown).
+
+## Order after that (owner)
 
 | # | Item | Who | State |
 |---|---|---|---|
-| now | Half precision, saved training state, too-big warning, README and small fixes | fahrstuhlmusik | done (PRs #62 to #65) |
-| 0 | Rulesets changed in all projects | owner | done |
-| 1 | Code review of fahrstuhlmusik | gate | done; findings being fixed |
-| 2 | Owner tests fahrstuhlmusik | owner | open |
 | 3 | Miri back on | all | open |
 | 4 | fsd-17: shared libraries, GPU training and generation | fsd-17 | open |
 | 6 | Stop building images from a work branch | fsd-17 | open |
-| 7 | fahrstuhlmusik generation and training in the browser (WebGPU and CPU) | fahrstuhlmusik | open |
-| 8 | Own kernels and benchmarking | hmmly-ml | open |
+| 8 | Own kernels and benchmarking | hmmly-ml | on hold |
 | 9 | CUDA and Pascal cards | hmmly-ml | open |
 | 10 | bbn message encryption | hmmly-security, bbn | open |
 
@@ -40,10 +51,10 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 
 | Repository | Now |
 |---|---|
-| hmmly-media | PRs up to #32 merged |
+| hmmly-media | PRs up to #33 merged |
 | hmmly-ml | PRs up to #72 merged |
 | hmmly-security | PRs up to #10 merged; no v0.7.0 tag yet |
-| fahrstuhlmusik | data preparation done (PRs #58 to #60) |
+| fahrstuhlmusik | PRs up to #73 merged |
 | scriptonait | PRs up to #127 merged |
 | fsd-17 | data preparation done (PRs #4 to #7); the rest waits |
 | bbn | PRs up to #160 merged |
