@@ -204,3 +204,4 @@
 | 2026-12-26 | gate | Cause: since PR #81, Process asks for the server connection even in the browser. The gate allowed it and missed this. |
 | 2026-12-26 | owner | WebGPU tokenizing in the browser takes several seconds per second of audio (ba0bd6c). Gate: second on the list; hmmly-ml and fahrstuhlmusik look for the cause. |
 | 2026-12-26 | gate | hmmly-media 8ddf2c4 allowed (AAC-LC in MP4/M4A; possible HE-AAC is reported). |
+| 2026-12-26 | gate | HOLD fahrstuhlmusik 7fdcb45 (long albums): token upload checks the dataset before the body and not again. The no-server fix comes first. |
