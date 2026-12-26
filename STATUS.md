@@ -28,7 +28,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | Agreed | State |
 |---|---|
 | 1 choose where training runs: server, this computer's CPU or WebGPU | open (browser training not started) |
-| 2 processing music does not freeze or lag the browser | broken; before everything else |
+| 2 processing music does not freeze or lag the browser | merged (PR #81, longest stall 61 ms in test); owner to confirm |
 | 3 Recordings tab; survives reloads with processing state; processed files can be saved to file; independent of any server | tab done; saving in work |
 | 4 model library with the same server twice; 8 published model; 9 counts; 11 and 14 training stage; both errors | done |
 | 5 parameter count and RAM/VRAM hint | done |
@@ -42,20 +42,20 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | Upload everything and leave, or feed the server as needed | feeding open |
 | Training server sends checkpoints to the generation server | not to be started for now |
 | One training path; browser training | not to be started for now |
-| Processing recordings can be stopped | missing; ordered first |
+| Processing recordings can be stopped | merged (PR #81) |
 | Long albums are processed | broken; library fix merged (hmmly-media #34, 91360e2), app open |
-| A removed recording is never processed or sent | broken; ordered first |
-| A failed recording is not retried unasked and says why it failed | broken; ordered first |
-| MP3s that worked before are read | broken, many unreadable; ordered first |
-| Processing can be started again | missing; ordered first |
-| Location choice above the list; processing starts only when asked | open; with the freeze fix |
+| A removed recording is never processed or sent | merged (PR #81) |
+| A failed recording is not retried unasked and says why it failed | merged (PR #81) |
+| MP3s that worked before are read | not reproduced; each failure now says why |
+| Processing can be started again | merged (PR #81) |
+| Location choice above the list; processing starts only when asked | merged (PR #81) |
 | Page name shown once, in the enlarged smaller heading | open |
 | A model file can be loaded, also without a server | only with a server; ordered |
 | Copy puts the model into the Train settings (duplicating stays, renamed) | missing; ordered |
-| Processing includes tokenizing; Train only trains | broken: tokenizing starts with Train; with the freeze fix |
+| Processing includes tokenizing; Train only trains | browser options merged (PR #81); server options still tokenize at Train |
 | Browser tokenizing is fast enough to use | too slow on CPU; WebGPU never run |
 | A generation can always be seen and stopped; a new one is not refused | broken after a reload; ordered |
-| Original-file upload does no processing in the browser | broken: the browser still decodes everything; with the freeze fix |
+| Original-file upload does no processing in the browser | merged (PR #81); MP4/M4A still decoded here |
 | Nothing existing is removed | rule |
 
 ## Order after that (owner)
@@ -96,7 +96,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | hmmly-media | PRs up to #34 merged |
 | hmmly-ml | PRs up to #75 merged |
 | hmmly-security | PRs up to #10 merged; no v0.7.0 tag yet |
-| fahrstuhlmusik | PRs up to #80 merged; image and web page for 74ee974 built and published |
+| fahrstuhlmusik | PRs up to #81 merged; publication of ba0bd6c not yet confirmed |
 | scriptonait | PRs up to #127 merged |
 | fsd-17 | data preparation done (PRs #4 to #7); the rest waits |
 | bbn | PRs up to #160 merged |
