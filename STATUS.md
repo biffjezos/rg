@@ -26,7 +26,7 @@ Owner: agents not needed for the very next step are paused; the gate wakes them.
 | d | scriptonait: adopt the rest | done (PR #110 to #121) |
 | e | fsd-17: list and move | listed by the gate; move waits for the owner's yes to the agent |
 
-bbn has no data preparation to move. Its switch to hmmly-security (5b20e12) is allowed, merge open. Next: hmmly-ml compares what scriptonait still copies.
+bbn has no data preparation to move. Its switch to hmmly-security is merged (PR #159). Next: hmmly-ml compares what scriptonait still copies.
 
 Done, untested on a card: attention and audio encoding through cuBLAS; half precision for
 norms, position encoding, activation, loss, optimizers and stored weights on CUDA; server
@@ -54,7 +54,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | fahrstuhlmusik | PR #55 merged (server token via hmmly-security); data preparation next |
 | scriptonait | PRs up to #121 merged |
 | fsd-17 | data preparation only |
-| bbn | PRs #154-#156 merged |
+| bbn | PRs up to #159 merged |
 
 ## Waiting on the owner
 
