@@ -140,3 +140,4 @@
 | 2026-12-26 | owner (relayed by fahrstuhlmusik) | fahrstuhlmusik stops after the first list (tokenizing, saving libraries, pause while generating, parameter count, saving a new model). Default folder, button progress, browser training, one training path and checkpoint sending are not started. |
 | 2026-12-26 | gate | ALLOW fahrstuhlmusik a7c8816: the server tokenizes with hmmly-ml's Tokenization; its own loop is deleted. |
 | 2026-12-26 | owner (relayed by fahrstuhlmusik) | After the first list: recordings can be preprocessed on the server, on the GPU if faster, so that uploads are the original files and not the large processed audio. |
+| 2026-12-26 | owner | The app offers the choice to upload the original recordings or the processed data. |
