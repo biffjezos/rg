@@ -54,6 +54,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | Copy puts the model into the Train settings (duplicating stays, renamed) | missing; ordered |
 | Processing includes tokenizing; Train only trains | broken: tokenizing starts with Train; with the freeze fix |
 | Browser tokenizing is fast enough to use | too slow on CPU; WebGPU never run |
+| A generation can always be seen and stopped; a new one is not refused | broken after a reload; ordered |
 | Nothing existing is removed | rule |
 
 ## Order after that (owner)
