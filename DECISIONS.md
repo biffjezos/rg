@@ -167,3 +167,4 @@
 | 2026-12-26 | gate | Recording libraries (d972b1a) wait until the freeze fix is allowed. |
 | 2026-12-26 | owner | Recordings tab: the location choice comes first, then the list; processing never starts by itself; changing the location must not cause reading or processing errors. |
 | 2026-12-26 | owner | Each page shows its name once: the smaller heading is enlarged, the big inner one removed. |
+| 2026-12-26 | owner | A model can be loaded, not only exported. |

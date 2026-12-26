@@ -50,6 +50,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | Processing can be started again | missing; ordered first |
 | Location choice above the list; processing starts only when asked | open; with the freeze fix |
 | Page name shown once, in the enlarged smaller heading | open |
+| A model file can be loaded, also without a server | only with a server; ordered |
 | Nothing existing is removed | rule |
 
 ## Order after that (owner)
