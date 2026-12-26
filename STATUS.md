@@ -48,6 +48,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | A failed recording is not retried unasked and says why it failed | broken; ordered first |
 | MP3s that worked before are read | broken, many unreadable; ordered first |
 | Processing can be started again | missing; ordered first |
+| Location choice above the list; processing starts only when asked | open; with the freeze fix |
 | Nothing existing is removed | rule |
 
 ## Order after that (owner)
