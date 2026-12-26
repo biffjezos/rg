@@ -189,3 +189,4 @@
 | 2026-12-26 | gate | ALLOW fahrstuhlmusik 05effbb: freeze and processing fix. Open after it: server options tokenize during processing; long albums. |
 | 2026-12-26 | gate | hmmly-ml 3a9752b allowed (temperature and learning rate: any positive finite value). |
 | 2026-12-26 | owner (relayed by fahrstuhlmusik) | Where audio is decoded is its own choice, and there is one decoding path for all formats (hmmly-media's decoder, AAC added). Replaces the 2026-12-25 M4A/MP4 ruling. M4A keeps working meanwhile. |
+| 2026-12-26 | gate | For the one decoding path hmmly-media adds AAC-LC (MP4/M4A). HE-AAC and Opus are not in it; files in them keep working until the owner rules otherwise. |
