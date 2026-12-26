@@ -155,3 +155,4 @@
 | 2026-12-26 | gate | ALLOW fahrstuhlmusik 3c3db99: original files can be uploaded and tokenized on the server; M4A and MP4 go decoded, AAC decoding is not added now. |
 | 2026-12-26 | owner | fahrstuhlmusik now builds saving preprocessed audio (tokens) to file. |
 | 2026-12-26 | owner | Creating a model and saving it to file works without a server. |
+| 2026-12-26 | owner | Processing needs a stop button; long albums must be processed again (refused above one hour since PR code 06ee392). Fixed before further features. |

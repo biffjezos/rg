@@ -42,6 +42,8 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | Upload everything and leave, or feed the server as needed | feeding open |
 | Training server sends checkpoints to the generation server | not to be started for now |
 | One training path; browser training | not to be started for now |
+| Processing recordings can be stopped | missing; ordered first |
+| Long albums are processed | broken (over one hour refused); ordered first |
 | Nothing existing is removed | rule |
 
 ## Order after that (owner)
