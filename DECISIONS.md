@@ -187,3 +187,4 @@
 | 2026-12-26 | gate | HOLD fahrstuhlmusik 5df7d00: only the deletion of uploaded audio is left. |
 | 2026-12-26 | gate | HOLD fahrstuhlmusik 4e2bc18: deletion is fine; one duplicated manifest walk is left. |
 | 2026-12-26 | gate | ALLOW fahrstuhlmusik 05effbb: freeze and processing fix. Open after it: server options tokenize during processing; long albums. |
+| 2026-12-26 | gate | hmmly-ml 3a9752b allowed (temperature and learning rate: any positive finite value). |
