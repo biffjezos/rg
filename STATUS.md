@@ -12,7 +12,7 @@ The owner tested build cd4487a. Its points, by the owner's numbers:
 | 1 choose where training runs | open; browser generation done (PR #73), never run on a GPU |
 | 5, 6, 7, 10, 12, 13 | open |
 
-Added since, in the owner's priority: tokenizing in the browser (library function in hmmly-ml allowed, 1d57473; app part open); saving recordings and libraries (hmmly-library merged, app part open); training pauses while generating on one GPU (merged, PR #74, not run on a GPU); parameter count and saving a new model before training (allowed, b49e74b); then stop (owner). Not to be started: default folder, button progress, browser training, one training path, checkpoint sending.
+Added since, in the owner's priority: tokenizing in the browser (library function merged, hmmly-ml PR #73; app part open); saving recordings and libraries (hmmly-library merged, app part open); training pauses while generating on one GPU (merged, PR #74, not run on a GPU); parameter count and saving a new model before training (allowed, b49e74b); then stop (owner). Not to be started: default folder, button progress, browser training, one training path, checkpoint sending.
 
 Also added: the training server sends each checkpoint to the generation server (not to be started for now).
 
@@ -55,7 +55,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | Repository | Now |
 |---|---|
 | hmmly-media | PRs up to #33 merged |
-| hmmly-ml | PRs up to #72 merged |
+| hmmly-ml | PRs up to #73 merged |
 | hmmly-security | PRs up to #10 merged; no v0.7.0 tag yet |
 | fahrstuhlmusik | PRs up to #74 merged; image and web page for 74ee974 built and published |
 | scriptonait | PRs up to #127 merged |
