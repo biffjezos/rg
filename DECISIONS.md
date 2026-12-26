@@ -87,3 +87,8 @@
 | 2026-12-25 | owner | Extracted text shows what the reader sees: scriptonait takes hmmly-text's single decoding of HTML entities; no flag for the old behaviour. |
 | 2026-12-25 | owner | Agents not needed for the very next step are paused and woken when needed. One step after another. |
 | 2026-12-25 | owner | Web pages must be read correctly in all circumstances: no workarounds, no refused pages. hmmly-media moves to the current HTML parser before scriptonait adopts the HTML part; supersedes the readability 0.3 choice. |
+| 2026-12-26 | owner | Web page main content stays with dom_smoothie. MPL-2.0 is allowed for the crates it needs under it. A copy with the nesting crash fixed is used until upstream releases the fix; the fix is offered upstream. |
+| 2026-12-26 | owner | The gate decides open questions itself, records question and decision here, and reports when the consolidation plan and the other jobs are done. |
+| 2026-12-26 | gate | Q: How long may scriptonait spend reading one document? Decision: 60 s, one fixed constant, then the worker is stopped. |
+| 2026-12-26 | gate | Q: Accept scriptonait's differences from the shared code (line width counts characters; U+0085 and U+FEFF as white space)? Decision: yes, no visible text changes. |
+| 2026-12-26 | gate | Q: Where does the fixed dom_smoothie copy live? Decision: vendored in hmmly-media as a path dependency, only the recursion changed, so every app gets it from one place. |
