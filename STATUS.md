@@ -4,7 +4,7 @@
 
 | # | Item | Who | State |
 |---|---|---|---|
-| 1 | scriptonait uses hmmly-ml and deletes its own copies (D-01, D-06, D-14) | scriptonait | started |
+| 1 | scriptonait uses hmmly-ml and deletes its own copies (D-01, D-06, D-14) | scriptonait | PR #125 approved, waiting for merge |
 | 2 | Cleanup: D-28, D-29 | hmmly-ml | after 1 |
 | 3 | All code for fahrstuhlmusik, small fixes included, before the owner tests | fahrstuhlmusik | after 2 |
 | 4 | Owner tests: a Pascal card and a remote RTX 5090, then a review of fahrstuhlmusik | owner, gate | after 3 |
@@ -64,6 +64,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 - D-28: audio and the language model save the optimizer state in two formats; make it one after the nine moves.
 - D-29: CUDA has two attention kernels (audio recomputes, the language model keeps a table), and each GPU trainer repeats the mean, norm and clip arithmetic; make one of each after the moves, nothing slower.
 - D-30: closed (hmmly-ml PR #66, fsd-17 PR #7: one generator, in hmmly-pseudorandom).
+- D-31: scriptonait publishes its web page without waiting for the server image build (rule: publish after it succeeds).
 
 ## Later (after everything else)
 - Rust GPU code instead of CUDA C++. Candidates seen 2026-12-24: NVIDIA cuda-rust (cuTile Rust, cuda-oxide), both early stage; cuTile Rust needs Ampere or newer.
