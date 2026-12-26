@@ -22,8 +22,8 @@ Owner: agents not needed for the very next step are paused; the gate wakes them.
 |---|---|---|
 | a | hmmly-ml: pin of hmmly-media 038273c | done (PR #52) |
 | b | fahrstuhlmusik: dataset rules and spectral input | done (PR #58, #59, #60) |
-| c | hmmly-media: saved documents, adjustable page limit, PDF | done (PR #19, #20, #21) |
-| d | scriptonait: adopt the rest | active |
+| c | hmmly-media: saved documents, PDF, current HTML parser, no page or file limits | done (PR #19 to #24); optional page address open |
+| d | scriptonait: adopt the rest | active: PR #112, #113 merged; saved documents, PDF and web pages open |
 | e | fsd-17: list and move | paused; list not sent |
 
 bbn has no data preparation to move; bbn and hmmly-security are paused.
