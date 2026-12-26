@@ -182,3 +182,4 @@
 | 2026-12-26 | owner (relayed by hmmly-ml) | No limits or hard-coded values: whatever the machine supports. No artificial limits. |
 | 2026-12-26 | gate | That rule covers size and length caps in every repository. Guards against hostile input (claimed sizes in files, token and id lengths, lease lifetime) stay under the security rule. |
 | 2026-12-26 | gate | HOLD fahrstuhlmusik a899dd2 (freeze fix): original files are still decoded in the browser; hashing duplicated; a new shared stop flag. |
+| 2026-12-26 | gate | hmmly-ml d13391b allowed: audio size and length caps removed. Follow-up, low priority: learning-rate and temperature ranges become any positive finite value. Apps check that a model fits before creating or loading it (forward passes can still abort when memory runs out). |
