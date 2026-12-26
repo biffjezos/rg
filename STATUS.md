@@ -43,7 +43,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | Training server sends checkpoints to the generation server | not to be started for now |
 | One training path; browser training | not to be started for now |
 | Processing recordings can be stopped | missing; ordered first |
-| Long albums are processed | broken; library fix allowed (hmmly-media 147fca2), app open |
+| Long albums are processed | broken; library fix merged (hmmly-media #34, 91360e2), app open |
 | A removed recording is never processed or sent | broken; ordered first |
 | A failed recording is not retried unasked and says why it failed | broken; ordered first |
 | MP3s that worked before are read | broken, many unreadable; ordered first |
