@@ -20,8 +20,8 @@ Owner: agents not needed for the very next step are paused; the gate wakes them.
 
 Done, untested on a card: attention and audio encoding through cuBLAS; half precision for
 norms, position encoding, activation, loss, optimizers and stored weights on CUDA; server
-parts; more than one GPU on CUDA. Open in fahrstuhlmusik: it creates fp32 models only, so half
-storage for training is not used yet. The shared deployment approach is done in fahrstuhlmusik (deploy/README.md).
+parts; more than one GPU on CUDA. fahrstuhlmusik creates new models in half precision (PR #62).
+The shared deployment approach is done in fahrstuhlmusik (deploy/README.md).
 
 fsd-17 goals after the libraries: near real-time generation on a remote GPU; more detailed depth
 and segmentation maps and 3D world; fill holes and estimate unseen backsides of objects.
