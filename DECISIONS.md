@@ -151,3 +151,4 @@
 | 2026-12-26 | gate | Browser CPU tokenizing takes about twice the playing time, so uploading original files for server tokenizing comes before saving libraries. |
 | 2026-12-26 | gate | ALLOW fahrstuhlmusik 80c04e7: test-only fix for CI on main, which failed from PR #74 on. |
 | 2026-12-26 | owner | "Native" means Vulkan or whatever else the server's backend supports (DX12, Apple). |
+| 2026-12-26 | gate | ALLOW fahrstuhlmusik c22e20f: one worker loads the encoder once for all recordings tokenized in the browser. |
