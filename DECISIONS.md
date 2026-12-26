@@ -124,3 +124,4 @@
 | 2026-12-26 | owner | Order after fahrstuhlmusik's four steps: code review of fahrstuhlmusik; owner tests; Miri on; fsd-17 shared libraries and GPU; no images from work branches; fahrstuhlmusik in the browser; own kernels and benchmarking; CUDA and Pascal cards; bbn message encryption. After each step report what is open. Rulesets are changed in all projects. |
 | 2026-12-26 | owner | fahrstuhlmusik fixes the code review findings if it stays a small job, and merges browser WebGPU training if it exists (none is written). The owner deploys the image tag :latest when done. |
 | 2026-12-26 | owner | fahrstuhlmusik has one training path: both model types upload the same way and train as a server job; leaving the browser after the upload makes no difference. |
+| 2026-12-26 | owner | Tested fahrstuhlmusik cd4487a: unusable. Its agent fixes the owner's 14 findings and errors, in their order. RTX 3060 card check passed (CUDA cuBLAS fp32 303 frames/s, 1.6 s per step). |
