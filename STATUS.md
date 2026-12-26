@@ -61,7 +61,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 - D-24: closed (fahrstuhlmusik uses hmmly-ml's model-file code since PR #49).
 - D-26: closed (model code moved to hmmly-ml: hmmly-ml PRs #35-#37, fahrstuhlmusik PR #49).
 - D-27: closed (hmmly-media PR #23).
-- D-28: audio and the language model save the optimizer state in two formats; make it one after the nine moves.
+- D-28: closed (hmmly-ml 81ea67f, merge pending): one optimizer state format.
 - D-29: each GPU trainer repeats the mean, norm and clip arithmetic (being made one now). CUDA has two attention kernels (audio recomputes, the language model keeps a table): merge in step 5, timed on a card before and after, nothing slower.
 - D-30: closed (hmmly-ml PR #66, fsd-17 PR #7: one generator, in hmmly-pseudorandom).
 - D-31: scriptonait publishes its web page without waiting for the server image build (rule: publish after it succeeds).
