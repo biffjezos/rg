@@ -150,3 +150,4 @@
 | 2026-12-26 | owner | Browser tokenizing goes into the app to be tried; where it takes longer than uploading the MP3, tokenizing on the server (CPU, CUDA, native) must be available. |
 | 2026-12-26 | gate | Browser CPU tokenizing takes about twice the playing time, so uploading original files for server tokenizing comes before saving libraries. |
 | 2026-12-26 | gate | ALLOW fahrstuhlmusik 80c04e7: test-only fix for CI on main, which failed from PR #74 on. |
+| 2026-12-26 | owner | "Native" means Vulkan or whatever else the server's backend supports (DX12, Apple). |
