@@ -99,3 +99,4 @@
 | 2026-12-26 | gate | Q: move scriptonait's model and GPU code into hmmly-ml? Decision: yes, in hmmly-ml's order of nine PRs; scriptonait then adopts and deletes its crates. Checkpoints take hmmly-ml's model-file format; old scriptonait checkpoints are not read. The optimizer's beta2 becomes a setting. |
 | 2026-12-26 | gate | Q: held hmmly-ml work? Decision: the &T segment impls get their own small PR; multi-card wgpu training (11a065b) is dropped from the branch because no app uses it. |
 | 2026-12-26 | gate | Q: the language model's optimizer state gets its own file format beside audio's. Decision: allowed for now; after the nine moves audio and the language model share one format (debt D-28). |
+| 2026-12-26 | gate | Q: the shared graphics-card kernels are simpler than scriptonait's tuned ones. Decision: they take over scriptonait's speed tuning before scriptonait adopts them, so that nothing gets slower. |
