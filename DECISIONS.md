@@ -147,3 +147,5 @@
 | 2026-12-26 | owner | All options are possible: upload originals, processed audio or tokens; upload everything and close the browser, or feed the server as needed. |
 | 2026-12-26 | owner | Wants to try browser tokenizing out; asks whether WebGPU is faster than CPU for several MP3s (not measured). |
 | 2026-12-26 | gate | ALLOW fahrstuhlmusik 39ecb8a: recordings can be tokenized in the browser (CPU or WebGPU); WebGPU never run. |
+| 2026-12-26 | owner | Browser tokenizing goes into the app to be tried; where it takes longer than uploading the MP3, tokenizing on the server (CPU, CUDA, native) must be available. |
+| 2026-12-26 | gate | Browser CPU tokenizing takes about twice the playing time, so uploading original files for server tokenizing comes before saving libraries. |
