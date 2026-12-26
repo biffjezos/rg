@@ -109,3 +109,4 @@
 | 2026-12-26 | owner | The gate records the approvals of commits it has reviewed and allowed in approved/<repo> without asking each time, for all projects. |
 | 2026-12-26 | owner | One generator in hmmly-random, never for secrets. Replaces the 2026-12-23 rule that hmmly-media has none. |
 | 2026-12-26 | owner | The shared generator is named as pseudo-random (crate hmmly-pseudorandom), and its documentation says what it is for and what it is not for. |
+| 2026-12-26 | owner | scriptonait drops the loading of its old saved models: no reader or converter for the old formats when it adopts hmmly-ml. |

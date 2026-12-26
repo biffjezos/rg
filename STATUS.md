@@ -61,7 +61,6 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 ## Waiting on the owner
 
 - scriptonait: recover or drop the unpushed v25 work?
-- scriptonait: its saved models stop loading when it adopts hmmly-ml; drop them?
 
 ## Known debts
 - D-01: scriptonait keeps copies of library code (for example bench.rs).
