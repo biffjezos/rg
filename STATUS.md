@@ -16,6 +16,7 @@ Added since, in the owner's priority: tokenizing in the browser (library functio
 
 Next after browser tokenizing: upload of original files, tokenized on the server, before saving libraries (allowed, 3c3db99; M4A and MP4 still go decoded).
 Now (owner): saving recording libraries to file, tokens included (started; builds on 3c3db99, not yet merged).
+Then: create and save a model in the browser without a server (the server way stays).
 
 Also added: the training server sends each checkpoint to the generation server (not to be started for now).
 
