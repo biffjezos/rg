@@ -161,3 +161,4 @@
 | 2026-12-26 | owner | Fix the app freezing. |
 | 2026-12-26 | owner | Removed recordings must not be processed: clicking Train worked on MP3s already removed. |
 | 2026-12-26 | owner | A failed recording is processed again and again (seen at 15 of 38). |
+| 2026-12-26 | owner | Many MP3s are unreadable that worked before. Cause not yet known. |

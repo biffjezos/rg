@@ -46,6 +46,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | Long albums are processed | broken (over one hour refused); ordered first |
 | A removed recording is never processed or sent | broken; ordered first |
 | A failed recording is not retried unasked and says why it failed | broken; ordered first |
+| MP3s that worked before are read | broken, many unreadable; ordered first |
 | Nothing existing is removed | rule |
 
 ## Order after that (owner)
