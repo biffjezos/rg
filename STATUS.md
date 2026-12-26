@@ -11,7 +11,7 @@
 | 2 | Owner tests: a Pascal card and an RTX 5090 remote; a few local generation and training tests | owner | after 1 |
 | 3 | Go through fahrstuhlmusik once more with its agent for improvements in security, coupling and duplication | gate, fahrstuhlmusik | after 2 is ready |
 | 4 | Own kernels and FP8 | hmmly-ml | after 3 and the RTX 5090 test |
-| 5 | fsd-17: use the shared libraries (bearer tokens only from hmmly-security) | fsd-17 | waits for items 1-3 and the owner's tests; then the owner and the gate talk |
+| 5 | fsd-17: use the shared libraries (bearer tokens only from hmmly-security) | fsd-17 | data preparation started; the rest waits for items 1-3 and the owner's tests |
 | 6 | fsd-17: training and generation on a GPU | fsd-17 | same; data transfer to be discussed first |
 
 ## Item 0, one step after another
@@ -48,11 +48,11 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 
 | Repository | Now |
 |---|---|
-| hmmly-media | PRs up to #27 merged |
+| hmmly-media | PRs up to #28 merged |
 | hmmly-ml | PRs #48, #49 merged; then one codec interface, automatic precision, data preparation, several cards on wgpu |
 | hmmly-security | PR #6 merged; PR #7 open (moving bbn's security code here); no v0.7.0 tag yet |
 | fahrstuhlmusik | PR #55 merged (server token via hmmly-security); data preparation next |
-| scriptonait | PRs up to #121 merged |
+| scriptonait | PRs up to #123 merged (server token via hmmly-security, cargo-deny) |
 | fsd-17 | data preparation only |
 | bbn | PRs up to #159 merged |
 
