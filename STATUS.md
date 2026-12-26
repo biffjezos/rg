@@ -24,7 +24,7 @@ Owner: agents not needed for the very next step are paused; the gate wakes them.
 | b | fahrstuhlmusik: dataset rules and spectral input | done (PR #58, #59, #60) |
 | c | hmmly-media: saved documents, PDF, current HTML parser, no page or file limits | done (PR #19 to #24); optional page address open |
 | d | scriptonait: adopt the rest | done (PR #110 to #121) |
-| e | fsd-17: list and move | active |
+| e | fsd-17: list and move | listed by the gate; move waits for the owner's yes to the agent |
 
 bbn has no data preparation to move; bbn and hmmly-security are paused.
 
