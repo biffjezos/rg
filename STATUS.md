@@ -78,6 +78,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 - D-26: closed (model code moved to hmmly-ml: hmmly-ml PRs #35-#37, fahrstuhlmusik PR #49).
 - D-27: closed (hmmly-media PR #23).
 - D-28: audio and the language model save the optimizer state in two formats; make it one after the nine moves.
+- D-29: CUDA has two attention kernels (audio recomputes, the language model keeps a table), and each GPU trainer repeats the mean, norm and clip arithmetic; make one of each after the moves, nothing slower.
 
 ## Later (after everything else)
 - Rust GPU code instead of CUDA C++. Candidates seen 2026-12-24: NVIDIA cuda-rust (cuTile Rust, cuda-oxide), both early stage; cuTile Rust needs Ampere or newer.
