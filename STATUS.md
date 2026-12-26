@@ -4,15 +4,19 @@
 
 | # | Item | Who | State |
 |---|---|---|---|
-| 1 | scriptonait uses hmmly-ml and deletes its own copies (D-01, D-06, D-14) | scriptonait | done (PR #125) |
-| 2 | Cleanup: D-28, D-29 norm/clip | hmmly-ml | done (PR #72) |
-| 3 | All code for fahrstuhlmusik | fahrstuhlmusik | half precision, saved state, warning, README; stop before browser generation and training (owner) |
-| 4 | Own kernels and FP8 | hmmly-ml | on hold: kernels to be cross-checked, FP8 later (owner) |
-| 5 | fsd-17: shared libraries, then training and generation on a GPU | fsd-17 | after 3 |
-| 6 | Owner tests, once all code jobs are done: a Pascal card and a remote RTX 5090, then a review of fahrstuhlmusik | owner, gate | after 2 to 5 |
-| 7 | Miri on again (D-13) | all | once fahrstuhlmusik works |
+| now | Half precision, saved training state, too-big warning, README and small fixes | fahrstuhlmusik | half precision done (PR #62) |
+| 0 | Rulesets changed in all projects | owner | done |
+| 1 | Code review of fahrstuhlmusik | gate | open |
+| 2 | Owner tests fahrstuhlmusik | owner | open |
+| 3 | Miri back on | all | open |
+| 4 | fsd-17: shared libraries, GPU training and generation | fsd-17 | open |
+| 6 | Stop building images from a work branch | fsd-17 | open |
+| 7 | fahrstuhlmusik generation and training in the browser (WebGPU and CPU) | fahrstuhlmusik | open |
+| 8 | Own kernels and benchmarking | hmmly-ml | open |
+| 9 | CUDA and Pascal cards | hmmly-ml | open |
+| 10 | bbn message encryption | hmmly-security, bbn | open |
 
-Show the owner this plan after each item is done. Stop before the distillation / teacher job.
+The order is the owner's (numbering as given). After each step report to the owner what is open. Stop before the distillation / teacher job.
 
 Data preparation: done (2026-12-26). It lives in hmmly-media.
 
