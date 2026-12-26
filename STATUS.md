@@ -52,6 +52,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | Page name shown once, in the enlarged smaller heading | open |
 | A model file can be loaded, also without a server | only with a server; ordered |
 | Copy puts the model into the Train settings (duplicating stays, renamed) | missing; ordered |
+| Processing includes tokenizing; Train only trains | broken: tokenizing starts with Train; with the freeze fix |
 | Nothing existing is removed | rule |
 
 ## Order after that (owner)

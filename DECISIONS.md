@@ -172,3 +172,4 @@
 | 2026-12-26 | gate | No new fahrstuhlmusik features until every user flow has been run in the real page and what fails is fixed; reviews without that run are held. |
 | 2026-12-26 | owner | Todo list and bugs are worked through one after another, without questions; work and report. |
 | 2026-12-26 | gate | hmmly-media 147fca2 allowed: no length limit on recordings in the shared library. Apps bound server decoding by free storage, not by length. |
+| 2026-12-26 | owner | Processing and tokenizing are one step, done before Train. Train only trains. |
