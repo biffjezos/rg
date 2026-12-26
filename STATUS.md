@@ -6,7 +6,7 @@
 |---|---|---|---|
 | now | Half precision, saved training state, too-big warning, README and small fixes | fahrstuhlmusik | done (PRs #62 to #65) |
 | 0 | Rulesets changed in all projects | owner | done |
-| 1 | Code review of fahrstuhlmusik | gate | started |
+| 1 | Code review of fahrstuhlmusik | gate | done; asked owner what to fix |
 | 2 | Owner tests fahrstuhlmusik | owner | open |
 | 3 | Miri back on | all | open |
 | 4 | fsd-17: shared libraries, GPU training and generation | fsd-17 | open |
