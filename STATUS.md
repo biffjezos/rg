@@ -22,11 +22,11 @@ Owner: agents not needed for the very next step are paused; the gate wakes them.
 |---|---|---|
 | a | hmmly-ml: pin of hmmly-media 038273c | done (PR #52) |
 | b | fahrstuhlmusik: dataset rules and spectral input | done (PR #58, #59, #60) |
-| c | hmmly-media: saved documents, PDF, current HTML parser, no page or file limits | done (PR #19 to #24); optional page address open |
+| c | hmmly-media: saved documents, PDF, current HTML parser, no page or file limits | done (PR #19 to #27) |
 | d | scriptonait: adopt the rest | done (PR #110 to #121) |
 | e | fsd-17: list and move | listed by the gate; move waits for the owner's yes to the agent |
 
-bbn has no data preparation to move; bbn and hmmly-security are paused.
+bbn has no data preparation to move. Its switch to hmmly-security (5b20e12) is allowed, merge open. Next: hmmly-ml compares what scriptonait still copies.
 
 Done, untested on a card: attention and audio encoding through cuBLAS; half precision for
 norms, position encoding, activation, loss, optimizers and stored weights on CUDA; server
@@ -48,11 +48,11 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 
 | Repository | Now |
 |---|---|
-| hmmly-media | PR #13 merged; data-preparation parts next |
+| hmmly-media | PRs up to #27 merged |
 | hmmly-ml | PRs #48, #49 merged; then one codec interface, automatic precision, data preparation, several cards on wgpu |
 | hmmly-security | PR #6 merged; PR #7 open (moving bbn's security code here); no v0.7.0 tag yet |
 | fahrstuhlmusik | PR #55 merged (server token via hmmly-security); data preparation next |
-| scriptonait | PR #108 merged; data preparation only |
+| scriptonait | PRs up to #121 merged |
 | fsd-17 | data preparation only |
 | bbn | PRs #154-#156 merged |
 
