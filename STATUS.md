@@ -47,6 +47,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | A removed recording is never processed or sent | broken; ordered first |
 | A failed recording is not retried unasked and says why it failed | broken; ordered first |
 | MP3s that worked before are read | broken, many unreadable; ordered first |
+| Processing can be started again | missing; ordered first |
 | Nothing existing is removed | rule |
 
 ## Order after that (owner)
