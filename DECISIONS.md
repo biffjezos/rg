@@ -193,3 +193,5 @@
 | 2026-12-26 | owner (relayed by fahrstuhlmusik) | Never two different routes: none per file format, trainer or model shape (RULES.md). One training path is now ordered. fahrstuhlmusik was told to stop working. |
 | 2026-12-26 | gate | Order: long albums, one decoding path, tokenizing during processing, one training path. HE-AAC and Opus join the one decoder; the browser path for them stays only until then. |
 | 2026-12-26 | gate | HOLD hmmly-media 3868e33 (AAC): possible HE-AAC must be reported, not read with the high band silently missing. |
+| 2026-12-26 | owner (relayed by fahrstuhlmusik) | No new formats. Fix the bug list; work only on the list the gate gives. |
+| 2026-12-26 | gate | Sent fahrstuhlmusik the list in order (STATUS). No HE-AAC or Opus work. |
