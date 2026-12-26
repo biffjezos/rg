@@ -120,3 +120,4 @@
 | 2026-12-26 | owner | bbn's message encryption moves to hmmly-security after the current plan. |
 | 2026-12-26 | owner | fahrstuhlmusik's code starts beside the hmmly-ml cleanup. The owner tests once all code jobs are done. |
 | 2026-12-26 | owner (relayed by hmmly-ml) | Own kernels are on hold until cross-checked; FP8 comes later. hmmly-ml works on what fahrstuhlmusik needs to finish its jobs, own kernels excepted. |
+| 2026-12-26 | owner | fahrstuhlmusik order: finish half precision, adopt the new optimizer state, the too-big-model warning, README and small fixes; then stop before browser generation and training. The README reads as if the app is ready and may describe unimplemented features (e.g. own kernels, benchmarking) as implemented. |

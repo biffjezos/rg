@@ -6,7 +6,7 @@
 |---|---|---|---|
 | 1 | scriptonait uses hmmly-ml and deletes its own copies (D-01, D-06, D-14) | scriptonait | done (PR #125) |
 | 2 | Cleanup: D-28, D-29 norm/clip | hmmly-ml | done (PR #72) |
-| 3 | All code for fahrstuhlmusik, small fixes included (beside item 2, owner) | fahrstuhlmusik | started |
+| 3 | All code for fahrstuhlmusik | fahrstuhlmusik | half precision, saved state, warning, README; stop before browser generation and training (owner) |
 | 4 | Own kernels and FP8 | hmmly-ml | on hold: kernels to be cross-checked, FP8 later (owner) |
 | 5 | fsd-17: shared libraries, then training and generation on a GPU | fsd-17 | after 3 |
 | 6 | Owner tests, once all code jobs are done: a Pascal card and a remote RTX 5090, then a review of fahrstuhlmusik | owner, gate | after 2 to 5 |
@@ -37,10 +37,10 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | Repository | Now |
 |---|---|
 | hmmly-media | PRs up to #32 merged |
-| hmmly-ml | PRs up to #70 merged; ready for scriptonait |
+| hmmly-ml | PRs up to #72 merged |
 | hmmly-security | PRs up to #10 merged; no v0.7.0 tag yet |
 | fahrstuhlmusik | data preparation done (PRs #58 to #60) |
-| scriptonait | PRs up to #125 merged |
+| scriptonait | PRs up to #127 merged |
 | fsd-17 | data preparation done (PRs #4 to #7); the rest waits |
 | bbn | PRs up to #160 merged |
 
@@ -62,9 +62,9 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 - D-26: closed (model code moved to hmmly-ml: hmmly-ml PRs #35-#37, fahrstuhlmusik PR #49).
 - D-27: closed (hmmly-media PR #23).
 - D-28: closed (hmmly-ml PR #72): one optimizer state format.
-- D-29: each GPU trainer repeats the mean, norm and clip arithmetic (being made one now). CUDA has two attention kernels (audio recomputes, the language model keeps a table): merge in step 5, timed on a card before and after, nothing slower.
+- D-29: mean, norm and clip arithmetic made one (hmmly-ml PR #72). Open: CUDA has two attention kernels (audio recomputes, the language model keeps a table): merge with own kernels (on hold), timed on a card before and after, nothing slower.
 - D-30: closed (hmmly-ml PR #66, fsd-17 PR #7: one generator, in hmmly-pseudorandom).
-- D-31: closed (scriptonait 72675ca, merge pending): scriptonait publishes its web page without waiting for the server image build (rule: publish after it succeeds).
+- D-31: closed (scriptonait PR #127): scriptonait publishes its web page without waiting for the server image build (rule: publish after it succeeds).
 - D-32: fsd-17 server-image.yml builds an image from a work branch.
 
 ## Later (after everything else)
