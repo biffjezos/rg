@@ -188,3 +188,4 @@
 | 2026-12-26 | gate | HOLD fahrstuhlmusik 4e2bc18: deletion is fine; one duplicated manifest walk is left. |
 | 2026-12-26 | gate | ALLOW fahrstuhlmusik 05effbb: freeze and processing fix. Open after it: server options tokenize during processing; long albums. |
 | 2026-12-26 | gate | hmmly-ml 3a9752b allowed (temperature and learning rate: any positive finite value). |
+| 2026-12-26 | owner (relayed by fahrstuhlmusik) | Where audio is decoded is its own choice, and there is one decoding path for all formats (hmmly-media's decoder, AAC added). Replaces the 2026-12-25 M4A/MP4 ruling. M4A keeps working meanwhile. |

@@ -56,6 +56,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | Browser tokenizing is fast enough to use | too slow on CPU; WebGPU never run |
 | A generation can always be seen and stopped; a new one is not refused | broken after a reload; ordered |
 | Original-file upload does no processing in the browser | merged (PR #81); MP4/M4A still decoded here |
+| Decoding place is a choice; one decoding path for all formats | ordered; after long albums |
 | Nothing existing is removed | rule |
 
 ## Order after that (owner)
