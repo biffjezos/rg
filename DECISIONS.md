@@ -93,3 +93,4 @@
 | 2026-12-26 | gate | Q: Accept scriptonait's differences from the shared code (line width counts characters; U+0085 and U+FEFF as white space)? Decision: yes, no visible text changes. |
 | 2026-12-26 | gate | Q: Where does the fixed dom_smoothie copy live? Decision: vendored in hmmly-media as a path dependency, only the recursion changed, so every app gets it from one place. |
 | 2026-12-26 | gate | Q: hmmly-docfile refuses files over 64 MiB, the old page code had no limit. Decision: remove the file limit (no refused files); header and depth limits stay. |
+| 2026-12-26 | gate | Q: the shared PDF reader refuses files over 64 MiB and counts some limits over the whole file, the old page code did not. Decision: remove the size limit, count the limits per page; crash guards stay. |
