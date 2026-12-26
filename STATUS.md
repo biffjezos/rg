@@ -23,8 +23,8 @@ Owner: agents not needed for the very next step are paused; the gate wakes them.
 | a | hmmly-ml: pin of hmmly-media 038273c | done (PR #52) |
 | b | fahrstuhlmusik: dataset rules and spectral input | done (PR #58, #59, #60) |
 | c | hmmly-media: saved documents, PDF, current HTML parser, no page or file limits | done (PR #19 to #24); optional page address open |
-| d | scriptonait: adopt the rest | active: PR #112, #113 merged; saved documents, PDF and web pages open |
-| e | fsd-17: list and move | paused; list not sent |
+| d | scriptonait: adopt the rest | done (PR #110 to #121) |
+| e | fsd-17: list and move | active |
 
 bbn has no data preparation to move; bbn and hmmly-security are paused.
 
@@ -63,7 +63,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 ## Known debts
 - D-01: scriptonait keeps copies of library code (for example bench.rs).
 - D-05: closed (hmmly-ml uses hmmly-tokenizer).
-- D-06: model configuration copy in hmmly-ml until scriptonait adopts it.
+- D-06: model configuration copy in hmmly-ml until scriptonait adopts it; scriptonait still keeps older copies of hmmly-ml crates (hmmly-compute, hmmly-compute-cuda, hmmly-ml-llm).
 - D-07: closed (scriptonait PR #112).
 - D-08: closed (scriptonait PR #111).
 - D-09: closed (scriptonait PR #111).
@@ -71,12 +71,12 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 - D-14: LLM generation must reuse the audio sampler (one shared one) when it moves to hmmly-ml.
 - D-18: closed (fahrstuhlmusik PR #59).
 - D-19: closed (scriptonait PR #111).
-- D-21: scriptonait keeps its instruction-format code until it adopts hmmly-instruct.
-- D-22: scriptonait keeps its corpus code until it adopts hmmly-corpus.
-- D-23: PDF text and the other scriptonait document preparation move to hmmly-media, PDF with bounded recursion; BSD-3 is allowed for encoding_rs only (DECISIONS).
+- D-21: closed (scriptonait PR #119, #120).
+- D-22: closed (scriptonait PR #121).
+- D-23: closed (scriptonait PR #113 to #118).
 - D-24: closed (fahrstuhlmusik uses hmmly-ml's model-file code since PR #49).
 - D-26: closed (model code moved to hmmly-ml: hmmly-ml PRs #35-#37, fahrstuhlmusik PR #49).
-- D-27: hmmly-doc drops text after a stray </p> inside an unclosed <svg> (html5ever 0.26). Not accepted (owner): fix before scriptonait adopts the HTML part.
+- D-27: closed (hmmly-media PR #23).
 
 ## Later (after everything else)
 - Rust GPU code instead of CUDA C++. Candidates seen 2026-12-24: NVIDIA cuda-rust (cuTile Rust, cuda-oxide), both early stage; cuTile Rust needs Ampere or newer.
