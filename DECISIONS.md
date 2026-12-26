@@ -146,3 +146,4 @@
 | 2026-12-26 | owner | Training takes only as much of the recording library as keeps the GPU working continuously; the server does not have to store all the audio; server and client tell each other what is needed next and what has been trained on already. |
 | 2026-12-26 | owner | All options are possible: upload originals, processed audio or tokens; upload everything and close the browser, or feed the server as needed. |
 | 2026-12-26 | owner | Wants to try browser tokenizing out; asks whether WebGPU is faster than CPU for several MP3s (not measured). |
+| 2026-12-26 | gate | ALLOW fahrstuhlmusik 39ecb8a: recordings can be tokenized in the browser (CPU or WebGPU); WebGPU never run. |
