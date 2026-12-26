@@ -23,6 +23,27 @@ Also added: the training server sends each checkpoint to the generation server (
 Also done: server status light, Libraries page with Models and Recordings, review findings (PRs #66 to #68), tunnel error messages (PR #72; the cause of the owner's tunnel failure is unknown).
 
 
+## Agreed with the owner (the gate checks every review against this list)
+
+| Agreed | State |
+|---|---|
+| 1 choose where training runs: server, this computer's CPU or WebGPU | open (browser training not started) |
+| 2 processing music does not freeze or lag the browser | open |
+| 3 Recordings tab; survives reloads with processing state; processed files can be saved to file; independent of any server | tab done; saving in work |
+| 4 model library with the same server twice; 8 published model; 9 counts; 11 and 14 training stage; both errors | done |
+| 5 parameter count and RAM/VRAM hint | done |
+| 6 save a new model to file before training, without a server | only through a server; ordered |
+| 7 prepare recordings on WebGPU if faster | built; never run on WebGPU |
+| 10 starting training does not stop preprocessing | open (not reproduced) |
+| 12 default folder on the local disk | not to be started for now |
+| 13 button shows progress | not to be started for now |
+| Upload originals, processed audio or tokens; all stay | originals allowed, not merged |
+| Server tokenizing on CUDA, Vulkan or other supported backend, CPU | works; backend names open |
+| Upload everything and leave, or feed the server as needed | feeding open |
+| Training server sends checkpoints to the generation server | not to be started for now |
+| One training path; browser training | not to be started for now |
+| Nothing existing is removed | rule |
+
 ## Order after that (owner)
 
 | # | Item | Who | State |
