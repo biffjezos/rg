@@ -35,6 +35,7 @@ repository's default branch.
   when it opens the PR and GitHub merges it. Elsewhere the owner merges.
   There the gate allows a commit before the PR is opened, lists it in
   `approved/<repo>`, and green checks are the build approval.
+- All repositories use the same ruleset approach.
 - A web page is published only after the server image build succeeds.
 - No images are built on work branches. If a build on main or a work branch
   fails, the repository's agent picks it up and fixes it.
