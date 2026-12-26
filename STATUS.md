@@ -58,10 +58,6 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | fsd-17 | data preparation done; the rest waits |
 | bbn | PRs up to #160 merged |
 
-## Waiting on the owner
-
-- scriptonait: recover or drop the unpushed v25 work?
-
 ## Known debts
 - D-01: scriptonait keeps copies of library code (for example bench.rs).
 - D-05: closed (hmmly-ml uses hmmly-tokenizer).
