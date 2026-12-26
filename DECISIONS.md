@@ -169,3 +169,4 @@
 | 2026-12-26 | owner | Each page shows its name once: the smaller heading is enlarged, the big inner one removed. |
 | 2026-12-26 | owner | A model can be loaded, not only exported. |
 | 2026-12-26 | owner | Copy in the model library puts the model into the Train settings. |
+| 2026-12-26 | gate | No new fahrstuhlmusik features until every user flow has been run in the real page and what fails is fixed; reviews without that run are held. |
