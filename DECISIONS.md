@@ -144,3 +144,4 @@
 | 2026-12-26 | gate | HOLD fahrstuhlmusik 8d12e04 (tokenizing in the browser): the token receipt needs one atomic writer. |
 | 2026-12-26 | owner | Existing functionality is not removed. |
 | 2026-12-26 | owner | Training takes only as much of the recording library as keeps the GPU working continuously; the server does not have to store all the audio; server and client tell each other what is needed next and what has been trained on already. |
+| 2026-12-26 | owner | All options are possible: upload originals, processed audio or tokens; upload everything and close the browser, or feed the server as needed. |
