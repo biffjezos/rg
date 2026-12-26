@@ -192,3 +192,4 @@
 | 2026-12-26 | gate | For the one decoding path hmmly-media adds AAC-LC (MP4/M4A). HE-AAC and Opus are not in it; files in them keep working until the owner rules otherwise. |
 | 2026-12-26 | owner (relayed by fahrstuhlmusik) | Never two different routes: none per file format, trainer or model shape (RULES.md). One training path is now ordered. fahrstuhlmusik was told to stop working. |
 | 2026-12-26 | gate | Order: long albums, one decoding path, tokenizing during processing, one training path. HE-AAC and Opus join the one decoder; the browser path for them stays only until then. |
+| 2026-12-26 | gate | HOLD hmmly-media 3868e33 (AAC): possible HE-AAC must be reported, not read with the high band silently missing. |
