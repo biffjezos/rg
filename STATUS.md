@@ -93,8 +93,8 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 
 | Repository | Now |
 |---|---|
-| hmmly-media | PRs up to #33 merged |
-| hmmly-ml | PRs up to #73 merged |
+| hmmly-media | PRs up to #34 merged |
+| hmmly-ml | PRs up to #74 merged |
 | hmmly-security | PRs up to #10 merged; no v0.7.0 tag yet |
 | fahrstuhlmusik | PRs up to #80 merged; image and web page for 74ee974 built and published |
 | scriptonait | PRs up to #127 merged |
