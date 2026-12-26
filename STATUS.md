@@ -12,7 +12,7 @@ The owner tested build cd4487a. Its points, by the owner's numbers:
 | 1 choose where training runs | open; browser generation done (PR #73), never run on a GPU |
 | 5, 6, 7, 10, 12, 13 | open |
 
-Added since, in the owner's priority: tokenizing in the browser (library function merged, hmmly-ml PR #73; server adopts it, PR #76 merged; browser part allowed, 39ecb8a, WebGPU never run); saving recordings and libraries (hmmly-library merged, app part open); training pauses while generating on one GPU (merged, PR #74, not run on a GPU); parameter count and saving a new model before training (merged, PR #75); then preprocessing on the server (GPU if faster), with the choice to upload originals, processed audio or tokens, then feeding the server as needed (as an alternative to uploading everything), then stop (owner). Not to be started: default folder, button progress, browser training, one training path, checkpoint sending.
+Added since, in the owner's priority: tokenizing in the browser (library function merged, hmmly-ml PR #73; server adopts it, PR #76 merged; browser part merged, PR #77, WebGPU never run); saving recordings and libraries (hmmly-library merged, app part open); training pauses while generating on one GPU (merged, PR #74, not run on a GPU); parameter count and saving a new model before training (merged, PR #75); then preprocessing on the server (GPU if faster), with the choice to upload originals, processed audio or tokens, then feeding the server as needed (as an alternative to uploading everything), then stop (owner). Not to be started: default folder, button progress, browser training, one training path, checkpoint sending.
 
 Next after browser tokenizing: upload of original files, tokenized on the server, before saving libraries.
 
@@ -59,7 +59,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | hmmly-media | PRs up to #33 merged |
 | hmmly-ml | PRs up to #73 merged |
 | hmmly-security | PRs up to #10 merged; no v0.7.0 tag yet |
-| fahrstuhlmusik | PRs up to #76 merged; image and web page for 74ee974 built and published |
+| fahrstuhlmusik | PRs up to #77 merged; image and web page for 74ee974 built and published |
 | scriptonait | PRs up to #127 merged |
 | fsd-17 | data preparation done (PRs #4 to #7); the rest waits |
 | bbn | PRs up to #160 merged |
