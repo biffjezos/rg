@@ -14,7 +14,7 @@ The owner tested build cd4487a. Its points, by the owner's numbers:
 
 Added since, in the owner's priority: tokenizing in the browser (library function merged, hmmly-ml PR #73; server adopts it, PR #76 merged; browser part published as a09f646, WebGPU never run); saving recordings and libraries (hmmly-library merged, app part open); training pauses while generating on one GPU (merged, PR #74, not run on a GPU); parameter count and saving a new model before training (merged, PR #75); then preprocessing on the server (GPU if faster), with the choice to upload originals, processed audio or tokens, then feeding the server as needed (as an alternative to uploading everything), then stop (owner). Not to be started: default folder, button progress, browser training, one training path, checkpoint sending.
 
-Next after browser tokenizing: upload of original files, tokenized on the server, before saving libraries (started).
+Next after browser tokenizing: upload of original files, tokenized on the server, before saving libraries (allowed, 3c3db99; M4A and MP4 still go decoded).
 
 Also added: the training server sends each checkpoint to the generation server (not to be started for now).
 

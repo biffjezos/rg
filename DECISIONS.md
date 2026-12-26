@@ -152,3 +152,4 @@
 | 2026-12-26 | gate | ALLOW fahrstuhlmusik 80c04e7: test-only fix for CI on main, which failed from PR #74 on. |
 | 2026-12-26 | owner | "Native" means Vulkan or whatever else the server's backend supports (DX12, Apple). |
 | 2026-12-26 | gate | ALLOW fahrstuhlmusik c22e20f: one worker loads the encoder once for all recordings tokenized in the browser. |
+| 2026-12-26 | gate | ALLOW fahrstuhlmusik 3c3db99: original files can be uploaded and tokenized on the server; M4A and MP4 go decoded, AAC decoding is not added now. |
