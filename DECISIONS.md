@@ -131,3 +131,4 @@
 | 2026-12-26 | owner (relayed by fahrstuhlmusik) | fahrstuhlmusik order: tokenizing in the browser; saving recordings and libraries; training pauses while generating; parameter count; saving a new model; then default folder, button progress, browser training, one training path. |
 | 2026-12-26 | owner (relayed by fahrstuhlmusik) | An app asks for missing core-library functions through the gate. |
 | 2026-12-26 | gate | The tokenizing loop (PCM to token file) lives in hmmly-ml; the Spectral model uses only recordings whose audio is in the browser. |
+| 2026-12-26 | gate | ALLOW fahrstuhlmusik ea7480d: training pauses while audio is generated on its device. Not run on a GPU; paused training keeps its GPU memory, so generation on a full card can fail. |
