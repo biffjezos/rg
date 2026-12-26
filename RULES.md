@@ -15,6 +15,8 @@ repository's default branch.
   own rules contradict them, these apply.
 - No legacy code and no backwards compatibility. Never.
 - Existing functionality is not removed.
+- No artificial limits or hard-coded values: whatever the machine supports. Too
+  large fails with a clear error. Security bounds against hostile input stay.
 - No working tokens or credentials ever in a repository (code, docs,
   templates, examples, CI, commit messages, history). A real one found: tell
   the gate at once without quoting it; it must be rotated.

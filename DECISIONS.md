@@ -179,3 +179,5 @@
 | 2026-12-26 | gate | Recording processing is rebuilt as one flow: adding only lists; Start takes one recording at a time to its result at the chosen location; decoded audio of the library is never held; Train only trains. |
 | 2026-12-26 | owner | After each merge the gate presents the updated bug list: done struck through, being worked on marked. |
 | 2026-12-26 | gate | hmmly-ml 22ef147 allowed: no one-hour limit on decoding recordings. Generated songs still have the one-hour maximum (not a recording limit; told to the owner). |
+| 2026-12-26 | owner (relayed by hmmly-ml) | No limits or hard-coded values: whatever the machine supports. No artificial limits. |
+| 2026-12-26 | gate | That rule covers size and length caps in every repository. Guards against hostile input (claimed sizes in files, token and id lengths, lease lifetime) stay under the security rule. |
