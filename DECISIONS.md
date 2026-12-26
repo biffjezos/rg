@@ -156,3 +156,4 @@
 | 2026-12-26 | owner | fahrstuhlmusik now builds saving preprocessed audio (tokens) to file. |
 | 2026-12-26 | owner | Creating a model and saving it to file works without a server. |
 | 2026-12-26 | owner | Processing needs a stop button; long albums must be processed again (refused above one hour since PR code 06ee392). Fixed before further features. |
+| 2026-12-26 | owner | No length limit on recordings: albums over an hour are not refused. The owner never asked for one. |
