@@ -166,3 +166,4 @@
 | 2026-12-26 | owner | The app freezes all the time during processing and is unusable: fixed before everything else. |
 | 2026-12-26 | gate | Recording libraries (d972b1a) wait until the freeze fix is allowed. |
 | 2026-12-26 | owner | Recordings tab: the location choice comes first, then the list; processing never starts by itself; changing the location must not cause reading or processing errors. |
+| 2026-12-26 | owner | Each page shows its name once: the smaller heading is enlarged, the big inner one removed. |

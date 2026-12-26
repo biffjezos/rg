@@ -49,6 +49,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | MP3s that worked before are read | broken, many unreadable; ordered first |
 | Processing can be started again | missing; ordered first |
 | Location choice above the list; processing starts only when asked | open; with the freeze fix |
+| Page name shown once, in the enlarged smaller heading | open |
 | Nothing existing is removed | rule |
 
 ## Order after that (owner)
