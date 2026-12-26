@@ -16,7 +16,6 @@ Added since, in the owner's priority: tokenizing in the browser (library functio
 
 Also done: server status light, Libraries page with Models and Recordings, review findings (PRs #66 to #68), tunnel error messages (PR #72; the cause of the owner's tunnel failure is unknown).
 
-Open question to the owner: send each checkpoint from the training server to the generation server, through the browser while the page is open?
 
 ## Order after that (owner)
 

@@ -133,3 +133,4 @@
 | 2026-12-26 | gate | The tokenizing loop (PCM to token file) lives in hmmly-ml; the Spectral model uses only recordings whose audio is in the browser. |
 | 2026-12-26 | gate | ALLOW fahrstuhlmusik ea7480d: training pauses while audio is generated on its device. Not run on a GPU; paused training keeps its GPU memory, so generation on a full card can fail. |
 | 2026-12-26 | gate | ALLOW hmmly-ml 1d57473: recordings are tokenized by the library (codec::Tokenization); not run in a browser or on a GPU. |
+| 2026-12-26 | owner | fahrstuhlmusik does not get an option that sends each new checkpoint to the generation server through the browser. |
