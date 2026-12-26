@@ -5,9 +5,9 @@
 | # | Item | Who | State |
 |---|---|---|---|
 | 1 | scriptonait uses hmmly-ml and deletes its own copies (D-01, D-06, D-14) | scriptonait | done (PR #125) |
-| 2 | Cleanup: D-28, D-29 norm/clip | hmmly-ml | started |
+| 2 | Cleanup: D-28, D-29 norm/clip | hmmly-ml | done (PR #72) |
 | 3 | All code for fahrstuhlmusik, small fixes included (beside item 2, owner) | fahrstuhlmusik | started |
-| 4 | Own kernels and FP8 | hmmly-ml | after 2 |
+| 4 | Own kernels and FP8 | hmmly-ml | after 3 and the code review (owner, 2026-12-25); asked owner whether to start now |
 | 5 | fsd-17: shared libraries, then training and generation on a GPU | fsd-17 | after 3 |
 | 6 | Owner tests, once all code jobs are done: a Pascal card and a remote RTX 5090, then a review of fahrstuhlmusik | owner, gate | after 2 to 5 |
 | 7 | Miri on again (D-13) | all | once fahrstuhlmusik works |
@@ -61,7 +61,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 - D-24: closed (fahrstuhlmusik uses hmmly-ml's model-file code since PR #49).
 - D-26: closed (model code moved to hmmly-ml: hmmly-ml PRs #35-#37, fahrstuhlmusik PR #49).
 - D-27: closed (hmmly-media PR #23).
-- D-28: closed (hmmly-ml 81ea67f, merge pending): one optimizer state format.
+- D-28: closed (hmmly-ml PR #72): one optimizer state format.
 - D-29: each GPU trainer repeats the mean, norm and clip arithmetic (being made one now). CUDA has two attention kernels (audio recomputes, the language model keeps a table): merge in step 5, timed on a card before and after, nothing slower.
 - D-30: closed (hmmly-ml PR #66, fsd-17 PR #7: one generator, in hmmly-pseudorandom).
 - D-31: closed (scriptonait 72675ca, merge pending): scriptonait publishes its web page without waiting for the server image build (rule: publish after it succeeds).
