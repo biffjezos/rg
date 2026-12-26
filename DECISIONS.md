@@ -111,3 +111,4 @@
 | 2026-12-26 | owner | The shared generator is named as pseudo-random (crate hmmly-pseudorandom), and its documentation says what it is for and what it is not for. |
 | 2026-12-26 | owner | scriptonait drops the loading of its old saved models: no reader or converter for the old formats when it adopts hmmly-ml. |
 | 2026-12-26 | owner | scriptonait's unpushed v25 change is dropped. During the switch to hmmly-ml, add its one missing part: a clear message when browser training or a new stage is asked for a model that lives on the server. |
+| 2026-12-26 | gate | Q: hmmly-compute has an unused benchmark result type beside scriptonait's differently shaped one. Which is the one shape? Decision: scriptonait's, in hmmly-compute; the unused types are deleted. |
