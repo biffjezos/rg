@@ -4,7 +4,7 @@
 
 | # | Item | Who | State |
 |---|---|---|---|
-| now | Half precision, saved training state, too-big warning, README and small fixes | fahrstuhlmusik | half precision done (PR #62) |
+| now | Half precision, saved training state, too-big warning, README and small fixes | fahrstuhlmusik | half precision (PR #62) and saved training state (PR #63) done |
 | 0 | Rulesets changed in all projects | owner | done |
 | 1 | Code review of fahrstuhlmusik | gate | open |
 | 2 | Owner tests fahrstuhlmusik | owner | open |
