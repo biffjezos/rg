@@ -7,7 +7,7 @@
 | 1 | scriptonait uses hmmly-ml and deletes its own copies (D-01, D-06, D-14) | scriptonait | done (PR #125) |
 | 2 | Cleanup: D-28, D-29 norm/clip | hmmly-ml | done (PR #72) |
 | 3 | All code for fahrstuhlmusik, small fixes included (beside item 2, owner) | fahrstuhlmusik | started |
-| 4 | Own kernels and FP8 | hmmly-ml | after 3 and the code review (owner, 2026-12-25); asked owner whether to start now |
+| 4 | Own kernels and FP8 | hmmly-ml | on hold: kernels to be cross-checked, FP8 later (owner) |
 | 5 | fsd-17: shared libraries, then training and generation on a GPU | fsd-17 | after 3 |
 | 6 | Owner tests, once all code jobs are done: a Pascal card and a remote RTX 5090, then a review of fahrstuhlmusik | owner, gate | after 2 to 5 |
 | 7 | Miri on again (D-13) | all | once fahrstuhlmusik works |
