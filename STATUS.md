@@ -58,6 +58,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | A generation can always be seen and stopped; a new one is not refused | broken after a reload; ordered |
 | Original-file upload does no processing in the browser | merged (PR #81); MP4/M4A still decoded here |
 | Decoding place is a choice; one decoding path for all formats | ordered; after long albums |
+| Processed recordings (tokens or processed audio) can be saved to a file and loaded again, without a server | ordered; part of saving recordings (item 13) |
 | Order of work: long albums, tokenizing during processing, generation 409, load model, create model, Copy, one heading, tokenizing speed, one decoding path, one training path, WebGPU run, training pauses preprocessing, saving recordings | ordered (fix the bug list) |
 | Nothing existing is removed | rule |
 
