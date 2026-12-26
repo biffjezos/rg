@@ -159,3 +159,4 @@
 | 2026-12-26 | owner | No length limit on recordings: albums over an hour are not refused. The owner never asked for one. |
 | 2026-12-26 | owner | Fix it (long albums) and finish the rest of fahrstuhlmusik's list. |
 | 2026-12-26 | owner | Fix the app freezing. |
+| 2026-12-26 | owner | Removed recordings must not be processed: clicking Train worked on MP3s already removed. |

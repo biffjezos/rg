@@ -44,6 +44,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | One training path; browser training | not to be started for now |
 | Processing recordings can be stopped | missing; ordered first |
 | Long albums are processed | broken (over one hour refused); ordered first |
+| A removed recording is never processed or sent | broken; ordered first |
 | Nothing existing is removed | rule |
 
 ## Order after that (owner)
