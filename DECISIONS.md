@@ -200,3 +200,4 @@
 | 2026-12-26 | gate | HOLD hmmly-media 4233973: refuses real low-rate AAC-LC; it must read it and report that the high band may be missing. |
 | 2026-12-26 | owner | Add to the list: processed recordings can be saved to a file and loaded again without a server (item 13). |
 | 2026-12-26 | owner | Removes the addition to item 13. Wanted: audio can be processed without a remote server. |
+| 2026-12-26 | owner | On ba0bd6c, audio cannot be processed without a remote server. First on the list. |
