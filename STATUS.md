@@ -24,7 +24,7 @@ Owner: agents not needed for the very next step are paused; the gate wakes them.
 | b | fahrstuhlmusik: dataset rules and spectral input | done (PR #58, #59, #60) |
 | c | hmmly-media: saved documents, PDF, current HTML parser, no page or file limits | done (PR #19 to #27) |
 | d | scriptonait: adopt the rest | done (PR #110 to #121) |
-| e | fsd-17: list and move | steps 1 and 2 reviewed (picture functions, decoding); next: the three picture formats in hmmly-media |
+| e | fsd-17: list and move | steps 1 and 2 merged; step 3 (hmmly-wire) started; then the training dataset |
 
 bbn has no data preparation to move. Its switch to hmmly-security is merged (PR #159). Next: hmmly-ml compares what scriptonait still copies.
 
