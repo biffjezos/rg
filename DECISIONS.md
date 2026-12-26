@@ -126,3 +126,8 @@
 | 2026-12-26 | owner | fahrstuhlmusik has one training path: both model types upload the same way and train as a server job; leaving the browser after the upload makes no difference. |
 | 2026-12-26 | owner | Tested fahrstuhlmusik cd4487a: unusable. Its agent fixes the owner's 14 findings and errors, in their order. RTX 3060 card check passed (CUDA cuBLAS fp32 303 frames/s, 1.6 s per step). |
 | 2026-12-26 | gate | Recording libraries (owner wish for fahrstuhlmusik): format, reading, writing and the already-present check live in hmmly-media as crate hmmly-library (one version, untrusted input bounded and digest-checked, wasm and native). The app only picks files and lists. |
+| 2026-12-26 | owner | fahrstuhlmusik: recordings are processed in a tab of their own and independently of any server; "Model Library" is "Libraries" with a Models and a Recordings view; a status light follows the server health; dashboard and libraries show figures on the recordings; training and generation share one GPU, training pausing while music is generated; generation in the browser on WebGPU, this computer first. |
+| 2026-12-26 | owner (relayed by fahrstuhlmusik) | Preparing recordings includes tokenizing in the browser. |
+| 2026-12-26 | owner (relayed by fahrstuhlmusik) | fahrstuhlmusik order: tokenizing in the browser; saving recordings and libraries; training pauses while generating; parameter count; saving a new model; then default folder, button progress, browser training, one training path. |
+| 2026-12-26 | owner (relayed by fahrstuhlmusik) | An app asks for missing core-library functions through the gate. |
+| 2026-12-26 | gate | The tokenizing loop (PCM to token file) lives in hmmly-ml; the Spectral model uses only recordings whose audio is in the browser. |
