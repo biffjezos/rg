@@ -185,3 +185,4 @@
 | 2026-12-26 | gate | hmmly-ml d13391b allowed: audio size and length caps removed. Follow-up, low priority: learning-rate and temperature ranges become any positive finite value. Apps check that a model fits before creating or loading it (forward passes can still abort when memory runs out). |
 | 2026-12-26 | gate | HOLD fahrstuhlmusik 5e0bb39: uploaded audio cannot be deleted from the app; stop flag still shared state. The rest is accepted. Next: server options tokenize during processing. |
 | 2026-12-26 | gate | HOLD fahrstuhlmusik 5df7d00: only the deletion of uploaded audio is left. |
+| 2026-12-26 | gate | HOLD fahrstuhlmusik 4e2bc18: deletion is fine; one duplicated manifest walk is left. |
