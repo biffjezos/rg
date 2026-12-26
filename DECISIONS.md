@@ -112,3 +112,4 @@
 | 2026-12-26 | owner | scriptonait drops the loading of its old saved models: no reader or converter for the old formats when it adopts hmmly-ml. |
 | 2026-12-26 | owner | scriptonait's unpushed v25 change is dropped. During the switch to hmmly-ml, add its one missing part: a clear message when browser training or a new stage is asked for a model that lives on the server. |
 | 2026-12-26 | gate | Q: hmmly-compute has an unused benchmark result type beside scriptonait's differently shaped one. Which is the one shape? Decision: scriptonait's, in hmmly-compute; the unused types are deleted. |
+| 2026-12-26 | gate | Q (owner): should the download job and json.rs move to hmmly-media? Decision: no, they fetch and format, they do not prepare data. The page's choice of reading steps and its character-set decoding (scriptonait ingest.js) do move, as one library call. |

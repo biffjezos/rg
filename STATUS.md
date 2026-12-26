@@ -25,8 +25,11 @@ Owner: agents not needed for the very next step are paused; the gate wakes them.
 | c | hmmly-media: saved documents, PDF, current HTML parser, no page or file limits | done (PR #19 to #27) |
 | d | scriptonait: adopt the rest | done (PR #110 to #121) |
 | e | fsd-17: list and move | done (PRs #4 to #7, merged 2026-12-26) |
+| f | hmmly-media, then scriptonait: one library call that turns a document into plain text (the page still picks the steps and decodes character sets) | hmmly-media, scriptonait | started 2026-12-26 |
 
-Item 0 is done: all five steps are merged.
+Item 0 closes with step f. Then its section here is removed and every agent deletes its own copies of the data-preparation plan. The download job and `llm-core/src/json.rs` stay in scriptonait: they are not data preparation.
+
+Owner (2026-12-26): show the updated plan in order after each item is done, and stop before the distillation / teacher job.
 
 bbn has no data preparation to move. Its switch to hmmly-security is merged (PR #159). Next: hmmly-ml compares what scriptonait still copies.
 
