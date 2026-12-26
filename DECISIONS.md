@@ -108,3 +108,4 @@
 | 2026-12-26 | gate | Order of the parts hmmly-ml still lacks (reported by hmmly-ml from the owner: they come after the data-preparation move and the consolidation plan). What scriptonait already does (PLE models on the GPU, supports check, benchmark, profiling) is needed for it to switch, so it counts as part of the plan and follows the data-preparation move. The new CUDA teacher for distillation comes after the plan. No CUDA decoder. |
 | 2026-12-26 | owner | The gate records the approvals of commits it has reviewed and allowed in approved/<repo> without asking each time, for all projects. |
 | 2026-12-26 | owner | One generator in hmmly-random, never for secrets. Replaces the 2026-12-23 rule that hmmly-media has none. |
+| 2026-12-26 | owner | The shared generator is named as pseudo-random (crate hmmly-pseudorandom), and its documentation says what it is for and what it is not for. |
