@@ -186,3 +186,4 @@
 | 2026-12-26 | gate | HOLD fahrstuhlmusik 5e0bb39: uploaded audio cannot be deleted from the app; stop flag still shared state. The rest is accepted. Next: server options tokenize during processing. |
 | 2026-12-26 | gate | HOLD fahrstuhlmusik 5df7d00: only the deletion of uploaded audio is left. |
 | 2026-12-26 | gate | HOLD fahrstuhlmusik 4e2bc18: deletion is fine; one duplicated manifest walk is left. |
+| 2026-12-26 | gate | ALLOW fahrstuhlmusik 05effbb: freeze and processing fix. Open after it: server options tokenize during processing; long albums. |
