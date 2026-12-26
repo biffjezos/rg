@@ -14,6 +14,8 @@ The owner tested build cd4487a. Its points, by the owner's numbers:
 
 Added since, in the owner's priority: tokenizing in the browser (library function in hmmly-ml allowed, 1d57473; app part open); saving recordings and libraries (hmmly-library merged, app part open); training pauses while generating on one GPU (allowed, ea7480d, not run on a GPU); parameter count and saving a new model before training (done by the agent, not yet reviewed); then default folder, button progress, browser training, one training path.
 
+Also added: the training server sends each checkpoint to the generation server (open; after tokenizing and libraries).
+
 Also done: server status light, Libraries page with Models and Recordings, review findings (PRs #66 to #68), tunnel error messages (PR #72; the cause of the owner's tunnel failure is unknown).
 
 
