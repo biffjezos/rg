@@ -210,3 +210,4 @@
 | 2026-12-26 | gate | fahrstuhlmusik 4a1ebde: long albums accepted (with 7fdcb45). c15aa57 still held. |
 | 2026-12-26 | gate | fahrstuhlmusik eddc389: no-server fix, long albums and server tokenizing accepted (3 of 5). Waiting: owner on an early PR. |
 | 2026-12-26 | gate | fahrstuhlmusik 8ea7eec accepted (4 of 5). Browser CPU tokenizing no faster; WebGPU not measured. |
+| 2026-12-26 | owner | Order: 4, 5, 6, 13, 7, 11, 12, 9, 10. Gate: 3 and 8 were not named and come after. |

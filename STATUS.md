@@ -59,7 +59,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | Original-file upload does no processing in the browser | merged (PR #81); MP4/M4A still decoded here |
 | Decoding place is a choice; one decoding path for all formats | ordered; after long albums |
 | Audio can be processed without a remote server | broken since PR #81: without a server Process ends silently (owner; cause found); first |
-| Order of work: processing without a server, browser tokenizing speed, long albums, tokenizing during processing, generation 409, load model, create model, Copy, one heading, one decoding path, one training path, WebGPU, training pauses preprocessing, saving recordings | ordered (fix the bug list) |
+| Order of work (list numbers): 4 load model, 5 create model, 6 Copy, 13 saving recordings, 7 one heading, 11 WebGPU, 12 training pauses preprocessing, 9 one decoding path, 10 one training path; then 3 (409) and 8 (speed), not named in the new order | ordered by the owner |
 | Nothing existing is removed | rule |
 
 ## Order after that (owner)
