@@ -4,9 +4,9 @@
 
 | # | Item | Who | State |
 |---|---|---|---|
-| now | Half precision, saved training state, too-big warning, README and small fixes | fahrstuhlmusik | half precision (PR #62) and saved training state (PR #63) done |
+| now | Half precision, saved training state, too-big warning, README and small fixes | fahrstuhlmusik | done (PRs #62 to #65) |
 | 0 | Rulesets changed in all projects | owner | done |
-| 1 | Code review of fahrstuhlmusik | gate | open |
+| 1 | Code review of fahrstuhlmusik | gate | started |
 | 2 | Owner tests fahrstuhlmusik | owner | open |
 | 3 | Miri back on | all | open |
 | 4 | fsd-17: shared libraries, GPU training and generation | fsd-17 | open |
@@ -70,6 +70,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 - D-30: closed (hmmly-ml PR #66, fsd-17 PR #7: one generator, in hmmly-pseudorandom).
 - D-31: closed (scriptonait PR #127): scriptonait publishes its web page without waiting for the server image build (rule: publish after it succeeds).
 - D-32: fsd-17 server-image.yml builds an image from a work branch.
+- D-33: fahrstuhlmusik still reads and writes the float WAV between decoding and tokenizing with hound; hmmly-audio has no streaming WAV writer or reader.
 
 ## Later (after everything else)
 - After the current plan: hmmly-security takes over bbn's message encryption and bbn uses it (existing messages need no reader).
