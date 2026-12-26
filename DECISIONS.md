@@ -136,3 +136,4 @@
 | 2026-12-26 | owner | fahrstuhlmusik does not get an option that sends each new checkpoint to the generation server through the browser. |
 | 2026-12-26 | owner (relayed by fahrstuhlmusik) | Checkpoints reach the generation server either by manual download and import, or sent by the training server itself; not through the browser. |
 | 2026-12-26 | gate | Checkpoint sending: the training server never gets the generation server's token, only an expiring upload grant for one model, kept in memory; https; no redirects. |
+| 2026-12-26 | gate | ALLOW fahrstuhlmusik b49e74b: Train shows a model's parameter count and memory estimate; a new model can be saved to a file. |
