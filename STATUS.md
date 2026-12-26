@@ -55,6 +55,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | Processing includes tokenizing; Train only trains | broken: tokenizing starts with Train; with the freeze fix |
 | Browser tokenizing is fast enough to use | too slow on CPU; WebGPU never run |
 | A generation can always be seen and stopped; a new one is not refused | broken after a reload; ordered |
+| Original-file upload does no processing in the browser | broken: the browser still decodes everything; with the freeze fix |
 | Nothing existing is removed | rule |
 
 ## Order after that (owner)

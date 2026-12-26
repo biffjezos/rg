@@ -175,3 +175,4 @@
 | 2026-12-26 | owner | Processing and tokenizing are one step, done before Train. Train only trains. |
 | 2026-12-26 | owner | Browser CPU tokenizing is too slow (230 for one song). |
 | 2026-12-26 | owner | Generation is refused (409) although no job is visible: an earlier song keeps the device after the page lost it. Fix. |
+| 2026-12-26 | owner | With server processing of original files chosen, nothing is processed on the owner's machine. |
