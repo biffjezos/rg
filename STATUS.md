@@ -5,11 +5,11 @@
 | # | Item | Who | State |
 |---|---|---|---|
 | 1 | scriptonait uses hmmly-ml and deletes its own copies (D-01, D-06, D-14) | scriptonait | done (PR #125) |
-| 2 | Cleanup: D-28, D-29 | hmmly-ml | started |
-| 3 | All code for fahrstuhlmusik, small fixes included, before the owner tests | fahrstuhlmusik | after 2 |
-| 4 | Owner tests: a Pascal card and a remote RTX 5090, then a review of fahrstuhlmusik | owner, gate | after 3 |
-| 5 | Own kernels and FP8 | hmmly-ml | after 4 |
-| 6 | fsd-17: shared libraries, then training and generation on a GPU | fsd-17 | after 4 |
+| 2 | Cleanup: D-28, D-29 norm/clip | hmmly-ml | started |
+| 3 | All code for fahrstuhlmusik, small fixes included (beside item 2, owner) | fahrstuhlmusik | started |
+| 4 | Own kernels and FP8 | hmmly-ml | after 2 |
+| 5 | fsd-17: shared libraries, then training and generation on a GPU | fsd-17 | after 3 |
+| 6 | Owner tests, once all code jobs are done: a Pascal card and a remote RTX 5090, then a review of fahrstuhlmusik | owner, gate | after 2 to 5 |
 | 7 | Miri on again (D-13) | all | once fahrstuhlmusik works |
 
 Show the owner this plan after each item is done. Stop before the distillation / teacher job.
