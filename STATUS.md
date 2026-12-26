@@ -24,7 +24,9 @@ Owner: agents not needed for the very next step are paused; the gate wakes them.
 | b | fahrstuhlmusik: dataset rules and spectral input | done (PR #58, #59, #60) |
 | c | hmmly-media: saved documents, PDF, current HTML parser, no page or file limits | done (PR #19 to #27) |
 | d | scriptonait: adopt the rest | done (PR #110 to #121) |
-| e | fsd-17: list and move | steps 1 to 3 merged; step 4 (training data and the shared generator, hmmly-media 8ddced3) started |
+| e | fsd-17: list and move | done (PRs #4 to #7, merged 2026-12-26) |
+
+Item 0 is done: all five steps are merged.
 
 bbn has no data preparation to move. Its switch to hmmly-security is merged (PR #159). Next: hmmly-ml compares what scriptonait still copies.
 
@@ -48,17 +50,18 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 
 | Repository | Now |
 |---|---|
-| hmmly-media | PRs up to #28 merged |
+| hmmly-media | PRs up to #31 merged |
 | hmmly-ml | PRs #48, #49 merged; then one codec interface, automatic precision, data preparation, several cards on wgpu |
-| hmmly-security | PR #6 merged; PR #7 open (moving bbn's security code here); no v0.7.0 tag yet |
-| fahrstuhlmusik | PR #55 merged (server token via hmmly-security); data preparation next |
+| hmmly-security | PRs up to #10 merged; no v0.7.0 tag yet |
+| fahrstuhlmusik | data preparation done (PRs #58 to #60) |
 | scriptonait | PRs up to #123 merged (server token via hmmly-security, cargo-deny) |
-| fsd-17 | data preparation only |
-| bbn | PRs up to #159 merged |
+| fsd-17 | data preparation done; the rest waits |
+| bbn | PRs up to #160 merged |
 
 ## Waiting on the owner
 
 - scriptonait: recover or drop the unpushed v25 work?
+- scriptonait: its saved models stop loading when it adopts hmmly-ml; drop them?
 
 ## Known debts
 - D-01: scriptonait keeps copies of library code (for example bench.rs).
