@@ -54,6 +54,9 @@ repository's default branch.
 - hmmly-ml: models and everything that runs or trains them.
 - hmmly-ml may depend on hmmly-media, never the reverse.
 - hmmly-security: authentication, keys, verification.
+- Random numbers that are not secrets come from the one generator in
+  hmmly-random. Passwords, keys and tokens never do: they use the operating
+  system's secure source.
 - Apps import from the libraries. Missing ML or media code is requested from
   the library's agent, not written in the app. A local copy is deleted in the
   same change that adopts the library.
