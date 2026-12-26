@@ -138,3 +138,4 @@
 | 2026-12-26 | gate | Checkpoint sending: the training server never gets the generation server's token, only an expiring upload grant for one model, kept in memory; https; no redirects. |
 | 2026-12-26 | gate | ALLOW fahrstuhlmusik b49e74b: Train shows a model's parameter count and memory estimate; a new model can be saved to a file. |
 | 2026-12-26 | owner (relayed by fahrstuhlmusik) | fahrstuhlmusik stops after the first list (tokenizing, saving libraries, pause while generating, parameter count, saving a new model). Default folder, button progress, browser training, one training path and checkpoint sending are not started. |
+| 2026-12-26 | gate | ALLOW fahrstuhlmusik a7c8816: the server tokenizes with hmmly-ml's Tokenization; its own loop is deleted. |
