@@ -262,3 +262,4 @@
 | 2026-12-27 | gate | fahrstuhlmusik 6647b20 (shared-device warning) held: the new route does not check the card lists. |
 | 2026-12-27 | gate | fahrstuhlmusik 1409f83 allowed: warning when two steps are set to one device. |
 | 2026-12-27 | owner | fahrstuhlmusik: no processing option may disappear. Every former choice (server with original files or decoded audio, browser CPU, browser WebGPU) stays visible, or says why it cannot be used. |
+| 2026-12-27 | gate | hmmly-ml 143c278 allowed: pin hmmly-media 6d725c2. |
