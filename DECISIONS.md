@@ -233,3 +233,4 @@
 | 2026-12-27 | gate | 10 (one training path) design: one route and job for both trainers; tokens and spectral frames are made by Process (browser or server), training reads only processed data, no source audio kept longer than today; frame cap per file removed. |
 | 2026-12-27 | gate | hmmly-ml 9b52709 allowed: hmmly-media pin to 8d5e948 (for item 9). |
 | 2026-12-27 | gate | hmmly-media b8a73b6 allowed: spectral frames piece by piece, no length cap, one implementation (for item 10). |
+| 2026-12-27 | gate | fahrstuhlmusik fdb43d0 (9, part two) held: with original files chosen, whole videos would be uploaded; only their audio may leave the browser. |
