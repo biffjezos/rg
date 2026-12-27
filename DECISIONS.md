@@ -237,3 +237,4 @@
 | 2026-12-27 | gate | hmmly-ml 0b8c755 allowed: hmmly-media pin to ce0f082 (for item 10). |
 | 2026-12-27 | gate | hmmly-media f45e16f allowed: tells whether a file holds video; says no only when certain (for item 9). |
 | 2026-12-27 | gate | fahrstuhlmusik 5510314 (item 10) held: two duplicated helpers, Spectral training inside the Transformer module, batches above the chosen size, repeated sending with library recordings. |
+| 2026-12-27 | gate | hmmly-ml d9bd25b allowed: hmmly-media pin to eacf492 (video check, for item 9). |
