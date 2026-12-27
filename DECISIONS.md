@@ -218,3 +218,4 @@
 | 2026-12-27 | gate | fahrstuhlmusik a7e7f72 allowed: five fixes (processing without a server, long albums, server tokenizing, generation 409, loading a model without a server). PR with auto-merge. |
 | 2026-12-27 | gate | fahrstuhlmusik PR #82 merged (647a119): five fixes. |
 | 2026-12-27 | gate | fahrstuhlmusik cc6cef3 (create a model without a server) accepted, 1 of the next 5. |
+| 2026-12-27 | owner (relayed by fahrstuhlmusik) | No rule changes without the owner's permission. The gate had added two lines to .claude/CLAUDE.md unasked (634198b, 87e424b); waiting on the owner. |
