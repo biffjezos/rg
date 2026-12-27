@@ -226,3 +226,4 @@
 | 2026-12-27 | gate | fahrstuhlmusik c1c3ff1 (Copy fills Train, item 6) accepted, 2 of the next 5. |
 | 2026-12-27 | gate | fahrstuhlmusik defe7b5 (saving recordings, item 13) accepted, 3 of the next 5. |
 | 2026-12-27 | gate | fahrstuhlmusik 9fd05f3 (page name once) accepted, 4 of 5. 12 is the fifth; 11 waits for the owner's card result (no GPU for the agent). |
+| 2026-12-27 | gate | fahrstuhlmusik 03c5c02 allowed: create model, Copy, saving recordings, page name once, CPU tokenizing on all cores (120-136 s to 16 s per minute of audio on 4 cores). PR with auto-merge. WebGPU speed unmeasured; 12 goes into the next five. |
