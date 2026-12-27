@@ -243,3 +243,5 @@
 | 2026-12-27 | gate | fahrstuhlmusik PR #84 merged (5ec6df9): items 9 and 10. |
 | 2026-12-27 | owner (relayed by fahrstuhlmusik) | fahrstuhlmusik streamlines the compute workflow before the owner's test (UI and workflow only, no new backends or formats): one server list, Where and Backend per step, performance test picks the fastest settings, warning for two jobs on one device. No browser training now. Gate's order: server list, Where/Backend, warning, performance test, automatic settings. |
 | 2026-12-27 | gate | fahrstuhlmusik 223e85a allowed: compute workflow step 1 (server list). PR after all five steps. |
+| 2026-12-27 | owner (relayed by fahrstuhlmusik) | fahrstuhlmusik: push and merge after each update: one PR for each allowed update, auto-merge. |
+| 2026-12-27 | gate | fahrstuhlmusik 20aa29a (Where/Backend and lost-connection fix) held: status light misses a failed training job, a repeated rule, the download is not retried. |
