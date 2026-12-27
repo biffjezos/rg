@@ -212,3 +212,4 @@
 | 2026-12-26 | gate | fahrstuhlmusik 8ea7eec accepted (4 of 5). Browser CPU tokenizing no faster; WebGPU not measured. |
 | 2026-12-26 | owner | Order: 4, 5, 6, 13, 7, 11, 12, 9, 10. Gate: 3 and 8 were not named and come after. |
 | 2026-12-26 | owner | 8 is being worked on; 3 comes last. |
+| 2026-12-27 | gate | fahrstuhlmusik 8bf183f (409) accepted. Fixes ready: 4 of 5; item 4 is the fifth. 8 is still in work. |
