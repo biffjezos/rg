@@ -229,3 +229,4 @@
 | 2026-12-27 | gate | fahrstuhlmusik 03c5c02 allowed: create model, Copy, saving recordings, page name once, CPU tokenizing on all cores (120-136 s to 16 s per minute of audio on 4 cores). PR with auto-merge. WebGPU speed unmeasured; 12 goes into the next five. |
 | 2026-12-27 | gate | 12 (training stops preprocessing) not reproducible on 03c5c02, not claimed fixed. 9: one decoder on both sides; HE-AAC and Opus keep today's decoding until the owner decides. |
 | 2026-12-27 | gate | fahrstuhlmusik PR #83 merged (4c4f589): 5, 6, 13, 7 and CPU speed. 9 started. |
+| 2026-12-27 | gate | fahrstuhlmusik 9c1187c (9, part one: one decoder in browser and server) accepted; part two follows. |
