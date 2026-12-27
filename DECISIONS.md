@@ -252,3 +252,4 @@
 | 2026-12-27 | gate | fahrstuhlmusik 770fec4 allowed: a server processes recordings in parallel (one per core or per chosen CUDA card). |
 | 2026-12-27 | gate | hmmly-media PR 38 merged (6d725c2). fahrstuhlmusik PR 86 merged (c1e1803). |
 | 2026-12-27 | owner | fahrstuhlmusik: a setting to keep training, or stop it once the connection between page and server has been idle for N minutes (0 = off). After the Train lost-connection fix. |
+| 2026-12-27 | gate | fahrstuhlmusik c1e1803 image published. Order: Train lost-connection fix, idle-connection stop setting, then compute step 3. |
