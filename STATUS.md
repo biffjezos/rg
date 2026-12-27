@@ -59,7 +59,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | Original-file upload does no processing in the browser | merged (PR #81); MP4/M4A still decoded here |
 | Decoding place is a choice; one decoding path for all formats | ordered; after long albums |
 | Audio can be processed without a remote server | merged (PR #82); owner to confirm |
-| Order of work (list numbers): 0-8 and 13 merged (PR #82, #83); 9, 10 allowed, PR being opened; then 12, then 11 (needs the owner's WebGPU result) | ordered by the owner |
+| Order of work (list numbers): 0-8 and 13 merged (PR #82, #83); 9, 10 merged (PR #84); then 12, then 11 (needs the owner's WebGPU result) | ordered by the owner |
 | Nothing existing is removed | rule |
 
 ## Order after that (owner)
@@ -100,7 +100,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | hmmly-media | PRs up to #37 merged |
 | hmmly-ml | PRs up to #82 merged |
 | hmmly-security | PRs up to #10 merged; no v0.7.0 tag yet |
-| fahrstuhlmusik | PRs up to #83 merged |
+| fahrstuhlmusik | PRs up to #84 merged |
 | scriptonait | PRs up to #127 merged |
 | fsd-17 | data preparation done (PRs #4 to #7); the rest waits |
 | bbn | PRs up to #160 merged |

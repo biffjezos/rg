@@ -240,3 +240,4 @@
 | 2026-12-27 | gate | hmmly-ml d9bd25b allowed: hmmly-media pin to eacf492 (video check, for item 9). |
 | 2026-12-27 | gate | fahrstuhlmusik 3a67c0fb allowed: items 9 (one decoding path) and 10 (one training path). PR when the batch of five is complete. |
 | 2026-12-27 | owner | Open a PR for items 9 and 10 now, without waiting for five fixes. |
+| 2026-12-27 | gate | fahrstuhlmusik PR #84 merged (5ec6df9): items 9 and 10. |
