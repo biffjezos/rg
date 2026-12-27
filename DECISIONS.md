@@ -251,3 +251,4 @@
 | 2026-12-27 | gate | fahrstuhlmusik PR 85 merged (d7bd449), image published. 5ab06fb (processing in parallel) held: only one card can be chosen for processing. |
 | 2026-12-27 | gate | fahrstuhlmusik 770fec4 allowed: a server processes recordings in parallel (one per core or per chosen CUDA card). |
 | 2026-12-27 | gate | hmmly-media PR 38 merged (6d725c2). fahrstuhlmusik PR 86 merged (c1e1803). |
+| 2026-12-27 | owner | fahrstuhlmusik: a setting to keep training, or stop it once the connection between page and server has been idle for N minutes (0 = off). After the Train lost-connection fix. |
