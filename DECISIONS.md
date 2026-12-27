@@ -263,3 +263,4 @@
 | 2026-12-27 | gate | fahrstuhlmusik 1409f83 allowed: warning when two steps are set to one device. |
 | 2026-12-27 | owner | fahrstuhlmusik: no processing option may disappear. Every former choice (server with original files or decoded audio, browser CPU, browser WebGPU) stays visible, or says why it cannot be used. |
 | 2026-12-27 | gate | hmmly-ml 143c278 allowed: pin hmmly-media 6d725c2. |
+| 2026-12-27 | gate | hmmly-ml PR 83 merged (8803f72). |
