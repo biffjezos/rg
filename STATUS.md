@@ -53,12 +53,12 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | Page name shown once, in the enlarged smaller heading | open |
 | A model file can be loaded, also without a server | only with a server; ordered |
 | Copy puts the model into the Train settings (duplicating stays, renamed) | missing; ordered |
-| Processing includes tokenizing; Train only trains | browser options merged (PR #81); server options still tokenize at Train |
+| Processing includes tokenizing; Train only trains | merged (PR #81, server options PR #82) |
 | Browser tokenizing is fast enough to use | too slow on CPU; WebGPU never run |
 | A generation can always be seen and stopped; a new one is not refused | broken after a reload; ordered |
 | Original-file upload does no processing in the browser | merged (PR #81); MP4/M4A still decoded here |
 | Decoding place is a choice; one decoding path for all formats | ordered; after long albums |
-| Audio can be processed without a remote server | broken since PR #81: without a server Process ends silently (owner; cause found); first |
+| Audio can be processed without a remote server | merged (PR #82); owner to confirm |
 | Order of work (list numbers): 8 speed (being worked on), 4 load model, 5 create model, 6 Copy, 13 saving recordings, 7 one heading, 11 WebGPU, 12 training pauses preprocessing, 9 one decoding path, 10 one training path, 3 (409) last | ordered by the owner |
 | Nothing existing is removed | rule |
 
@@ -100,7 +100,7 @@ All 6 checks passed. Generation 103 frames/s (real time needs 150). Training 24.
 | hmmly-media | PRs up to #35 merged |
 | hmmly-ml | PRs up to #78 merged |
 | hmmly-security | PRs up to #10 merged; no v0.7.0 tag yet |
-| fahrstuhlmusik | PRs up to #81 merged; publication of ba0bd6c not yet confirmed |
+| fahrstuhlmusik | PRs up to #82 merged |
 | scriptonait | PRs up to #127 merged |
 | fsd-17 | data preparation done (PRs #4 to #7); the rest waits |
 | bbn | PRs up to #160 merged |
