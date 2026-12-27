@@ -254,3 +254,4 @@
 | 2026-12-27 | owner | fahrstuhlmusik: a setting to keep training, or stop it once the connection between page and server has been idle for N minutes (0 = off). After the Train lost-connection fix. |
 | 2026-12-27 | gate | fahrstuhlmusik c1e1803 image published. Order: Train lost-connection fix, idle-connection stop setting, then compute step 3. |
 | 2026-12-27 | gate | fahrstuhlmusik 4a120f6 (Train survives a lost connection) held: Stop can say Stopped while the job still runs. |
+| 2026-12-27 | gate | fahrstuhlmusik 2c39558 allowed: Train survives a lost connection; a job stays visible and stoppable. |
