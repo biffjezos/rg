@@ -235,3 +235,4 @@
 | 2026-12-27 | gate | hmmly-media b8a73b6 allowed: spectral frames piece by piece, no length cap, one implementation (for item 10). |
 | 2026-12-27 | gate | fahrstuhlmusik fdb43d0 (9, part two) held: with original files chosen, whole videos would be uploaded; only their audio may leave the browser. |
 | 2026-12-27 | gate | hmmly-ml 0b8c755 allowed: hmmly-media pin to ce0f082 (for item 10). |
+| 2026-12-27 | gate | hmmly-media f45e16f allowed: tells whether a file holds video; says no only when certain (for item 9). |
