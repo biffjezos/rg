@@ -59,7 +59,7 @@ Also done: server status light, Libraries page with Models and Recordings, revie
 | Original-file upload does no processing in the browser | merged (PR #81); MP4/M4A still decoded here |
 | Decoding place is a choice; one decoding path for all formats | ordered; after long albums |
 | Audio can be processed without a remote server | merged (PR #82); owner to confirm |
-| Order of work (list numbers): 8 speed (being worked on), 4 load model, 5 create model, 6 Copy, 13 saving recordings, 7 one heading, 11 WebGPU, 12 training pauses preprocessing, 9 one decoding path, 10 one training path, 3 (409) last | ordered by the owner |
+| Order of work (list numbers): 8, 4, 5, 6, 13, 7 merged; 9, 10 allowed, not yet in a PR; then 12, 11 (needs the owner's WebGPU result), 3 (409) last | ordered by the owner |
 | Nothing existing is removed | rule |
 
 ## Order after that (owner)
