@@ -259,3 +259,4 @@
 | 2026-12-27 | gate | fahrstuhlmusik 62fe9e3 (idle stop) held: job states listed a second time. |
 | 2026-12-27 | gate | fahrstuhlmusik 75c14c4 allowed: stop training after N minutes without a connection (0 = keep training). |
 | 2026-12-27 | gate | fahrstuhlmusik PR 88 merged (143274e), image published. |
+| 2026-12-27 | gate | fahrstuhlmusik 6647b20 (shared-device warning) held: the new route does not check the card lists. |
