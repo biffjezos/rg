@@ -58,5 +58,7 @@ The owner's words. Where a later instruction differs, the later one wins.
 - Read every changed file, deletions and lock files included.
 - Write what the owner says as a rule, not as a quote. Add nothing to it.
 - Only work toward the current priority.
+- Report every check to the owner, briefly: result, duplication, de-coupling,
+  security.
 - The bug list always has one format: one list in the order of work, original
   numbers, merged struck through, 🔧 being worked on, no mark waiting.
