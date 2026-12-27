@@ -247,3 +247,4 @@
 | 2026-12-27 | gate | fahrstuhlmusik 20aa29a (Where/Backend and lost-connection fix) held: status light misses a failed training job, a repeated rule, the download is not retried. |
 | 2026-12-27 | owner (relayed by fahrstuhlmusik) | hmmly-media: copy the AAC track out of MP4/M4V without decoding, so that only the audio is uploaded. Gate: go. |
 | 2026-12-27 | gate | fahrstuhlmusik 2e9661e allowed: server list, Where/Backend per step, lost-connection fix. PR with auto-merge. |
+| 2026-12-27 | gate | hmmly-media efad772 allowed: copy a video's AAC track without decoding; fixes longer .aac files refused as damaged. |
