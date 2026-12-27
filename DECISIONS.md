@@ -222,3 +222,4 @@
 | 2026-12-27 | gate | hmmly-ml a0405ff allowed: helper for one tokenizing worker per core, same token file, one path. |
 | 2026-12-27 | gate | fahrstuhlmusik bff794c accepted: without a server the user chooses the precision of a new model. |
 | 2026-12-27 | gate | fahrstuhlmusik ed65ce1 (Copy fills Train) held: field map written twice; Copy can empty saved sizes. |
+| 2026-12-27 | gate | fahrstuhlmusik 09aa250 (saving recordings) held: format size written twice; name limited to 64 characters. |
