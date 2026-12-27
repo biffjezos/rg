@@ -231,3 +231,4 @@
 | 2026-12-27 | gate | fahrstuhlmusik PR #83 merged (4c4f589): 5, 6, 13, 7 and CPU speed. 9 started. |
 | 2026-12-27 | gate | fahrstuhlmusik 9c1187c (9, part one: one decoder in browser and server) accepted; part two follows. |
 | 2026-12-27 | gate | 10 (one training path) design: one route and job for both trainers; tokens and spectral frames are made by Process (browser or server), training reads only processed data, no source audio kept longer than today; frame cap per file removed. |
+| 2026-12-27 | gate | hmmly-ml 9b52709 allowed: hmmly-media pin to 8d5e948 (for item 9). |
