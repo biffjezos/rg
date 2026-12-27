@@ -220,3 +220,4 @@
 | 2026-12-27 | gate | fahrstuhlmusik cc6cef3 (create a model without a server) accepted, 1 of the next 5. |
 | 2026-12-27 | owner (relayed by fahrstuhlmusik) | No rule changes without the owner's permission. The gate had added two lines to .claude/CLAUDE.md unasked (634198b, 87e424b); waiting on the owner. |
 | 2026-12-27 | gate | hmmly-ml a0405ff allowed: helper for one tokenizing worker per core, same token file, one path. |
+| 2026-12-27 | gate | fahrstuhlmusik bff794c accepted: without a server the user chooses the precision of a new model. |
