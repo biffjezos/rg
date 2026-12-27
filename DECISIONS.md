@@ -214,3 +214,4 @@
 | 2026-12-26 | owner | 8 is being worked on; 3 comes last. |
 | 2026-12-27 | gate | fahrstuhlmusik 8bf183f (409) accepted. Fixes ready: 4 of 5; item 4 is the fifth. 8 is still in work. |
 | 2026-12-27 | gate | hmmly-ml 8184935 allowed (CPU tokenizing about three times faster with simd128, measured in node, same tokens). Next: a helper so the app can use one worker per core. |
+| 2026-12-27 | gate | fahrstuhlmusik e7bb694 (load a model without a server) held: an old kept copy can replace the server's trained model, and failing browser storage blocks server import and training. |
