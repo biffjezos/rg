@@ -266,3 +266,4 @@
 | 2026-12-27 | gate | hmmly-ml PR 83 merged (8803f72). |
 | 2026-12-27 | gate | fahrstuhlmusik PR 89 merged (833f4cd). 1252c37 allowed: every way of processing is listed, with why not where it is off. |
 | 2026-12-27 | gate | fahrstuhlmusik PR 90 merged (6037eb4), deployed. 21bed9e allowed: a video uploads only its copied AAC track. |
+| 2026-12-27 | owner | fahrstuhlmusik, top priority: all work on recordings before an upload runs without a server, its result is kept, and nothing is checked again. Each file uploads as soon as it is ready. |
