@@ -241,3 +241,4 @@
 | 2026-12-27 | gate | fahrstuhlmusik 3a67c0fb allowed: items 9 (one decoding path) and 10 (one training path). PR when the batch of five is complete. |
 | 2026-12-27 | owner | Open a PR for items 9 and 10 now, without waiting for five fixes. |
 | 2026-12-27 | gate | fahrstuhlmusik PR #84 merged (5ec6df9): items 9 and 10. |
+| 2026-12-27 | owner (relayed by fahrstuhlmusik) | fahrstuhlmusik streamlines the compute workflow before the owner's test (UI and workflow only, no new backends or formats): one server list, Where and Backend per step, performance test picks the fastest settings, warning for two jobs on one device. No browser training now. Gate's order: server list, Where/Backend, warning, performance test, automatic settings. |
