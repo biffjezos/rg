@@ -217,3 +217,4 @@
 | 2026-12-27 | gate | fahrstuhlmusik e7bb694 (load a model without a server) held: an old kept copy can replace the server's trained model, and failing browser storage blocks server import and training. |
 | 2026-12-27 | gate | fahrstuhlmusik a7e7f72 allowed: five fixes (processing without a server, long albums, server tokenizing, generation 409, loading a model without a server). PR with auto-merge. |
 | 2026-12-27 | gate | fahrstuhlmusik PR #82 merged (647a119): five fixes. |
+| 2026-12-27 | gate | fahrstuhlmusik cc6cef3 (create a model without a server) accepted, 1 of the next 5. |
