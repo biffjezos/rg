@@ -245,3 +245,4 @@
 | 2026-12-27 | gate | fahrstuhlmusik 223e85a allowed: compute workflow step 1 (server list). PR after all five steps. |
 | 2026-12-27 | owner (relayed by fahrstuhlmusik) | fahrstuhlmusik: push and merge after each update: one PR for each allowed update, auto-merge. |
 | 2026-12-27 | gate | fahrstuhlmusik 20aa29a (Where/Backend and lost-connection fix) held: status light misses a failed training job, a repeated rule, the download is not retried. |
+| 2026-12-27 | owner (relayed by fahrstuhlmusik) | hmmly-media: copy the AAC track out of MP4/M4V without decoding, so that only the audio is uploaded. Gate: go. |
