@@ -256,3 +256,4 @@
 | 2026-12-27 | gate | fahrstuhlmusik 4a120f6 (Train survives a lost connection) held: Stop can say Stopped while the job still runs. |
 | 2026-12-27 | gate | fahrstuhlmusik 2c39558 allowed: Train survives a lost connection; a job stays visible and stoppable. |
 | 2026-12-27 | gate | fahrstuhlmusik PR 87 merged (3f4821b). |
+| 2026-12-27 | gate | fahrstuhlmusik 62fe9e3 (idle stop) held: job states listed a second time. |
