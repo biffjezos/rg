@@ -248,3 +248,4 @@
 | 2026-12-27 | owner (relayed by fahrstuhlmusik) | hmmly-media: copy the AAC track out of MP4/M4V without decoding, so that only the audio is uploaded. Gate: go. |
 | 2026-12-27 | gate | fahrstuhlmusik 2e9661e allowed: server list, Where/Backend per step, lost-connection fix. PR with auto-merge. |
 | 2026-12-27 | gate | hmmly-media efad772 allowed: copy a video's AAC track without decoding; fixes longer .aac files refused as damaged. |
+| 2026-12-27 | gate | fahrstuhlmusik PR 85 merged (d7bd449), image published. 5ab06fb (processing in parallel) held: only one card can be chosen for processing. |
